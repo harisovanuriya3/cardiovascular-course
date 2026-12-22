@@ -8,8 +8,8 @@
   "totalPatient": 150,
   "validQuestions": 1000,
   "exactDuplicatesWithinBanks": 0,
-  "exactOverlapBetweenBanks": 20,
-  "identicalOptionsAndExplanationAcrossBanks": 370,
+  "exactOverlapBetweenBanks": 0,
+  "identicalOptionsAndExplanationAcrossBanks": 350,
   "stateChecks": 27027,
   "result": [
     {

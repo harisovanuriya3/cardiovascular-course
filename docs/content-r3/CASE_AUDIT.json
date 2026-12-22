@@ -1,12 +1,13 @@
 {
-  "checkpoint": "R3-CP1",
+  "checkpoint": "R3-CP2",
   "newCases": 78,
   "retainedCasesTranslated": 22,
-  "trilingualCases": 100,
-  "localizedCaseVersions": 300,
+  "rewrittenCases": 20,
+  "trilingualCases": 120,
+  "localizedCaseVersions": 360,
   "activeCases": 500,
   "quantitativeCaseShortfalls": 0,
-  "remainingTestDerivedCases": 370,
+  "remainingTestDerivedCases": 350,
   "fullCourseTranslationComplete": false,
   "rows": [
     {
@@ -17,7 +18,8 @@
         "EN",
         "KZ"
       ],
-      "newCases": 16
+      "newCases": 16,
+      "rewrittenCases": 0
     },
     {
       "module": 2,
@@ -27,7 +29,8 @@
         "EN",
         "KZ"
       ],
-      "newCases": 16
+      "newCases": 16,
+      "rewrittenCases": 0
     },
     {
       "module": 3,
@@ -37,7 +40,8 @@
         "EN",
         "KZ"
       ],
-      "newCases": 16
+      "newCases": 16,
+      "rewrittenCases": 0
     },
     {
       "module": 4,
@@ -47,7 +51,8 @@
         "EN",
         "KZ"
       ],
-      "newCases": 16
+      "newCases": 16,
+      "rewrittenCases": 0
     },
     {
       "module": 5,
@@ -57,7 +62,19 @@
         "EN",
         "KZ"
       ],
-      "newCases": 14
+      "newCases": 14,
+      "rewrittenCases": 0
+    },
+    {
+      "module": 23,
+      "activeCases": 20,
+      "languages": [
+        "RU",
+        "EN",
+        "KZ"
+      ],
+      "newCases": 0,
+      "rewrittenCases": 20
     }
   ]
 }

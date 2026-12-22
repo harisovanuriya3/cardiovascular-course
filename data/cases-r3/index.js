@@ -1,3 +1,4 @@
+import reworked23 from './module-23.js';
 import {moduleOne} from '../module-one.js';
 import {moduleTwo} from '../module-two.js';
 import {moduleThree} from '../module-three.js';
@@ -12,7 +13,7 @@ import translations from './legacy-translations.js';
 import {localizedCase} from './schema.js';
 const originals=[moduleOne,moduleTwo,moduleThree,moduleFour,moduleFive];
 const additions=[added1,added2,added3,added4,added5];
-export const localizedCaseModules=Object.fromEntries(originals.map((source,index)=>{
+const foundationModules=Object.fromEntries(originals.map((source,index)=>{
  const module=index+1;
  const retained=source.cases.map((item,i)=>{
   const [en,kz,enOptions,kzOptions,enWhy,kzWhy]=translations[module][i];
@@ -20,6 +21,7 @@ export const localizedCaseModules=Object.fromEntries(originals.map((source,index
  });
  return [module,[...retained,...additions[index].map(x=>({...x,origin:'authored-r3'}))]];
 }));
+export const localizedCaseModules={...foundationModules,23:reworked23.map(x=>({...x,origin:'rewritten-r3'}))};
 export function casesForLanguage(module,language='RU'){
  const records=localizedCaseModules[module];
  return records?records.map(x=>localizedCase(x,language)):null;
