@@ -2,6 +2,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import {localizedCaseModules,casesForLanguage} from '../data/cases-r3/index.js';
 import {completeModule} from '../data/audit-supplements.js';
+import {lessonTranslations} from '../data/lesson-translations-r3.js';
 const normalize=s=>s.normalize('NFKC').toLowerCase().replace(/\s+/g,' ').trim();
 const rows=[],ids=new Set(),prompts=[new Set(),new Set(),new Set()];
 let added=0,retained=0,rewritten=0,records=0;
@@ -25,7 +26,7 @@ for(const [module,items] of Object.entries(localizedCaseModules)){
  }
  rows.push({module:+module,activeCases:20,languages:['RU','EN','KZ'],newCases:items.filter(x=>x.origin==='authored-r3').length,rewrittenCases:items.filter(x=>x.origin==='rewritten-r3').length});
 }
-assert.equal(added,78);assert.equal(retained,22);assert.equal(records,120);assert.equal(rewritten,20);
+assert.equal(added,78);assert.equal(retained,22);assert.equal(records,160);assert.equal(rewritten,60);
 // Independent numerical anchors: the correct answer must remain the computed quantity.
 const find=id=>Object.values(localizedCaseModules).flat().find(x=>x.id===id);
 const anchor=(id,index,fragment)=>{const r=find(id);assert.equal(r.correct,index);assert.ok(r.options[1][index].includes(fragment));};
@@ -42,12 +43,35 @@ anchor('CV5-16',1,'80');assert.equal(60/.75,80);
 anchor('CV5-18',3,'50');assert.ok(Math.abs(.005/.1*1000-50)<1e-10);
 anchor('CV23-03',2,'1.5');assert.equal(15/10,1.5);
 anchor('CV23-10',1,'210');assert.equal((1*15+.3*20)*10,210);
+anchor('CV7-05',1,'0.70');assert.ok(Math.abs(60/100-.30-.30)<1e-10);
+anchor('CV7-11',2,'80');assert.equal(135-55,80);
+anchor('CV7-12',3,'50 and 80');assert.equal(.5*160,80);
+anchor('CV8-07',2,'6 L/min');assert.equal(240/40,6);
+anchor('CV8-08',1,'4.8');assert.equal(3*20*80/1000,4.8);
+anchor('CV8-11',1,'0.93');assert.ok(Math.abs(100*70*.000133-.93)<.002);
+anchor('CV8-14',2,'95');assert.equal(5+2.5*36,95);assert.equal(5+5*18,95);
+anchor('CV8-17',1,'40');assert.equal(4.8*1000/120,40);
+const translatedText=[];
+for(const [module,languages] of Object.entries(lessonTranslations)){
+ for(const L of ['EN','KZ']){
+  const t=languages[L];assert.equal(t.theory.length,10);assert.equal(t.objectives.length,5);assert.equal(t.summary.length,5);
+  assert.ok(t.theory.every(x=>x.h.length>5&&x.p.length>60));
+  const content=JSON.stringify(t);if(L==='EN')assert.ok(!/[А-Яа-яӘәҒғҚқҢңӨөҰұҮүІі]/.test(content));
+  assert.equal(new Set(t.theory.map(x=>normalize(x.p))).size,10);
+  translatedText.push({module:+module,language:L,theoryBlocks:10,objectives:5,summaryItems:5});
+ }
+}
 // All 25 active module banks must remain available after enrichment.
 const words=['one','two','three','four','five','six','seven','eight','nine','ten','eleven','twelve','thirteen','fourteen','fifteen','sixteen','seventeen','eighteen','nineteen','twenty','twenty-one','twenty-two','twenty-three','twenty-four','twenty-five'];
-let activeCases=0;
-for(const [i,name] of words.entries())activeCases+=completeModule(Object.values(await import('../data/module-'+name+'.js'))[0],i+1).cases.length;
+let activeCases=0,remainingTestDerivedCases=0;const remainingByModule=[];
+for(const [i,name] of words.entries()){
+ const cases=completeModule(Object.values(await import('../data/module-'+name+'.js'))[0],i+1).cases;
+ const tests=JSON.parse(fs.readFileSync(new URL('../data/module-'+name+'-tests.json',import.meta.url)));
+ const count=cases.filter(q=>tests.some(v=>q.a.slice().sort().join('|')===v.a.slice().sort().join('|')&&q.why===v.why)).length;
+ activeCases+=cases.length;remainingTestDerivedCases+=count;remainingByModule.push({module:i+1,remainingTestDerivedCases:count});
+}
 assert.equal(activeCases,500);
-const result={checkpoint:'R3-CP2',newCases:added,retainedCasesTranslated:retained,rewrittenCases:rewritten,trilingualCases:records,localizedCaseVersions:records*3,activeCases,quantitativeCaseShortfalls:0,remainingTestDerivedCases:350,fullCourseTranslationComplete:false,rows};
+const result={checkpoint:'R3-CP3',newCases:added,retainedCasesTranslated:retained,rewrittenCases:rewritten,trilingualCases:records,localizedCaseVersions:records*3,activeCases,quantitativeCaseShortfalls:0,remainingTestDerivedCases,remainingByModule,translatedText,fullCourseTranslationComplete:false,rows};
 fs.mkdirSync('docs/content-r3',{recursive:true});
 fs.writeFileSync('docs/content-r3/CASE_AUDIT.json',JSON.stringify(result,null,2)+'\n');
 console.log(JSON.stringify(result,null,2));

@@ -1,13 +1,145 @@
 {
-  "checkpoint": "R3-CP2",
+  "checkpoint": "R3-CP3",
   "newCases": 78,
   "retainedCasesTranslated": 22,
-  "rewrittenCases": 20,
-  "trilingualCases": 120,
-  "localizedCaseVersions": 360,
+  "rewrittenCases": 60,
+  "trilingualCases": 160,
+  "localizedCaseVersions": 480,
   "activeCases": 500,
   "quantitativeCaseShortfalls": 0,
-  "remainingTestDerivedCases": 350,
+  "remainingTestDerivedCases": 320,
+  "remainingByModule": [
+    {
+      "module": 1,
+      "remainingTestDerivedCases": 0
+    },
+    {
+      "module": 2,
+      "remainingTestDerivedCases": 0
+    },
+    {
+      "module": 3,
+      "remainingTestDerivedCases": 0
+    },
+    {
+      "module": 4,
+      "remainingTestDerivedCases": 0
+    },
+    {
+      "module": 5,
+      "remainingTestDerivedCases": 0
+    },
+    {
+      "module": 6,
+      "remainingTestDerivedCases": 0
+    },
+    {
+      "module": 7,
+      "remainingTestDerivedCases": 0
+    },
+    {
+      "module": 8,
+      "remainingTestDerivedCases": 0
+    },
+    {
+      "module": 9,
+      "remainingTestDerivedCases": 20
+    },
+    {
+      "module": 10,
+      "remainingTestDerivedCases": 20
+    },
+    {
+      "module": 11,
+      "remainingTestDerivedCases": 20
+    },
+    {
+      "module": 12,
+      "remainingTestDerivedCases": 20
+    },
+    {
+      "module": 13,
+      "remainingTestDerivedCases": 20
+    },
+    {
+      "module": 14,
+      "remainingTestDerivedCases": 20
+    },
+    {
+      "module": 15,
+      "remainingTestDerivedCases": 20
+    },
+    {
+      "module": 16,
+      "remainingTestDerivedCases": 20
+    },
+    {
+      "module": 17,
+      "remainingTestDerivedCases": 20
+    },
+    {
+      "module": 18,
+      "remainingTestDerivedCases": 20
+    },
+    {
+      "module": 19,
+      "remainingTestDerivedCases": 20
+    },
+    {
+      "module": 20,
+      "remainingTestDerivedCases": 20
+    },
+    {
+      "module": 21,
+      "remainingTestDerivedCases": 20
+    },
+    {
+      "module": 22,
+      "remainingTestDerivedCases": 20
+    },
+    {
+      "module": 23,
+      "remainingTestDerivedCases": 0
+    },
+    {
+      "module": 24,
+      "remainingTestDerivedCases": 20
+    },
+    {
+      "module": 25,
+      "remainingTestDerivedCases": 20
+    }
+  ],
+  "translatedText": [
+    {
+      "module": 7,
+      "language": "EN",
+      "theoryBlocks": 10,
+      "objectives": 5,
+      "summaryItems": 5
+    },
+    {
+      "module": 7,
+      "language": "KZ",
+      "theoryBlocks": 10,
+      "objectives": 5,
+      "summaryItems": 5
+    },
+    {
+      "module": 8,
+      "language": "EN",
+      "theoryBlocks": 10,
+      "objectives": 5,
+      "summaryItems": 5
+    },
+    {
+      "module": 8,
+      "language": "KZ",
+      "theoryBlocks": 10,
+      "objectives": 5,
+      "summaryItems": 5
+    }
+  ],
   "fullCourseTranslationComplete": false,
   "rows": [
     {
@@ -64,6 +196,28 @@
       ],
       "newCases": 14,
       "rewrittenCases": 0
+    },
+    {
+      "module": 7,
+      "activeCases": 20,
+      "languages": [
+        "RU",
+        "EN",
+        "KZ"
+      ],
+      "newCases": 0,
+      "rewrittenCases": 20
+    },
+    {
+      "module": 8,
+      "activeCases": 20,
+      "languages": [
+        "RU",
+        "EN",
+        "KZ"
+      ],
+      "newCases": 0,
+      "rewrittenCases": 20
     },
     {
       "module": 23,

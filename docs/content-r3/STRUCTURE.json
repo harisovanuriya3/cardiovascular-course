@@ -9,7 +9,7 @@
   "validQuestions": 1000,
   "exactDuplicatesWithinBanks": 0,
   "exactOverlapBetweenBanks": 0,
-  "identicalOptionsAndExplanationAcrossBanks": 350,
+  "identicalOptionsAndExplanationAcrossBanks": 320,
   "stateChecks": 27027,
   "result": [
     {

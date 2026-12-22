@@ -1,0 +1,7 @@
+{
+  "checkpoint": "R3-CP3",
+  "status": "BLOCKED",
+  "checks": 0,
+  "reason": "Chromium executable unavailable",
+  "details": "/usr/bin/chromium: 9: [: 5225701376: unexpected operator\n/usr/bin/chromium: 153: exec: /usr/lib/chromium/chromium: not found"
+}
