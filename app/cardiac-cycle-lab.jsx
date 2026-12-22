@@ -8,9 +8,9 @@ const clamp=(v,a,b)=>Math.max(a,Math.min(b,v));
 const phases=[
   {id:"fill",from:0,to:0.36,ru:"Наполнение желудочков",en:"Ventricular filling",kz:"Қарыншалардың толуы",av:true,sem:false,explain:"Давление в предсердиях выше давления в желудочках: АВ-клапаны открыты, объём растёт."},
   {id:"atrial",from:0.36,to:0.44,ru:"Систола предсердий",en:"Atrial systole",kz:"Жүрекшелер систоласы",av:true,sem:false,explain:"Зубец P предшествует сокращению предсердий; завершается наполнение желудочков."},
-  {id:"isoC",from:0.44,to:0.54,ru:"Изоволюмическое сокращение",en:"Isovolumetric contraction",kz:"Изоволюметриялық жиырылу",av:false,sem:false,explain:"После QRS закрываются АВ-клапаны (S1). Все клапаны закрыты: давление быстро растёт, объём постоянен."},
+  {id:"isoC",from:0.44,to:0.54,ru:"Изоволюмическое сокращение",en:"Isovolumetric contraction",kz:"Изоволюметриялық жиырылу",av:false,sem:false,explain:"После начала QRS закрываются АВ-клапаны (S1). Все клапаны закрыты: давление быстро растёт, объём постоянен."},
   {id:"eject",from:0.54,to:0.78,ru:"Изгнание крови",en:"Ventricular ejection",kz:"Қанды айдау",av:false,sem:true,explain:"Давление желудочка превышает аортальное: полулунные клапаны открыты, объём уменьшается."},
-  {id:"isoR",from:0.78,to:0.88,ru:"Изоволюмическое расслабление",en:"Isovolumetric relaxation",kz:"Изоволюметриялық босаңсу",av:false,sem:false,explain:"После T закрываются полулунные клапаны (S2). Все клапаны закрыты: давление падает, объём постоянен."},
+  {id:"isoR",from:0.78,to:0.88,ru:"Изоволюмическое расслабление",en:"Isovolumetric relaxation",kz:"Изоволюметриялық босаңсу",av:false,sem:false,explain:"В конце изгнания закрываются полулунные клапаны (S2). Все клапаны закрыты: давление падает, объём постоянен."},
   {id:"rapid",from:0.88,to:1,ru:"Быстрое наполнение",en:"Rapid filling",kz:"Жылдам толу",av:true,sem:false,explain:"Давление желудочка становится ниже предсердного: АВ-клапаны открываются и начинается новый цикл."}
 ];
 
@@ -28,12 +28,12 @@ function Trace({t,settings,label}){
     <rect x="42" y="20" width="708" height="310" rx="8" fill="#fff" stroke="#cadfe2"/>
     {[.44,.54,.78,.88].map(v=><line key={v} x1={x+v*w} x2={x+v*w} y1="20" y2="330" stroke="#d9e5e7" strokeDasharray="4 4"/>)}
     <text x="7" y="35">mmHg</text><text x="7" y="196">mL</text><text x="7" y="294">ECG</text>
-    <path d={pathFor(points,x,28,w,130,0,140,"ventricular")} className="trace vent"/>
-    <path d={pathFor(points,x,28,w,130,0,140,"aortic")} className="trace aorta"/>
-    <path d={pathFor(points,x,28,w,130,0,140,"atrial")} className="trace atrium"/>
+    <path d={pathFor(points,x,28,w,130,0,165,"ventricular")} className="trace vent"/>
+    <path d={pathFor(points,x,28,w,130,0,165,"aortic")} className="trace aorta"/>
+    <path d={pathFor(points,x,28,w,130,0,165,"atrial")} className="trace atrium"/>
     <path d={pathFor(points,x,175,w,75,35,145,"volume")} className="trace vol"/>
     <path d={pathFor(points,x,270,w,42,-.45,1.05,"ecg")} className="trace ecg"/>
-    {[.46,.79].map((v,i)=><g key={v}><line x1={x+v*w} x2={x+v*w} y1="315" y2="327" stroke="#40204c" strokeWidth={i?4:7}/><text x={x+v*w-9} y="345">S{i+1}</text></g>)}
+    {[.44,.78].map((v,i)=><g key={v}><line x1={x+v*w} x2={x+v*w} y1="315" y2="327" stroke="#40204c" strokeWidth={i?4:7}/><text x={x+v*w-9} y="345">S{i+1}</text></g>)}
     <line x1={x+t*w} x2={x+t*w} y1="20" y2="330" className="cursor"/>
     <g className="legend"><text x="55" y="17" className="vent-label">● ЛЖ</text><text x="115" y="17" className="aorta-label">● Аорта</text><text x="190" y="17" className="atrium-label">● Предсердие</text><text x="290" y="17" className="vol-label">● Объём</text></g>
   </svg>
@@ -67,9 +67,9 @@ export function CardiacCycleLab(){
     <div className="cycle-toolbar"><button onClick={()=>setRunning(v=>!v)} aria-pressed={running}>{running?W.pause:W.play}</button><button onClick={next}>{W.step}</button>{phases.map(p=><button className="phase-chip" aria-pressed={p.id===phase.id} onClick={()=>{setRunning(false);setT(p.from+.002)}} key={p.id}>{p[lang]}</button>)}</div>
     <label className="timeline"><strong>{W.phase}: {phaseName}</strong><input type="range" min="0" max="1000" value={Math.round(t*1000)} onChange={e=>{setRunning(false);setT(Number(e.target.value)/1000)}}/></label>
     <div className="cycle-stage"><div><Heart phase={phase} state={state}/><div className="valve-status"><span className={phase.av?"is-open":"is-closed"}>{W.av}: {phase.av?W.open:W.closed}</span><span className={phase.sem?"is-open":"is-closed"}>{W.sem}: {phase.sem?W.open:W.closed}</span></div></div><div className="cycle-readout"><h4>{phaseName}</h4><p>{phase.explain}</p><dl><div><dt>{W.pressure} ЛЖ</dt><dd>{state.ventricular.toFixed(0)} mmHg</dd></div><div><dt>{W.volume}</dt><dd>{state.volume.toFixed(0)} mL</dd></div><div><dt>EDV / ESV</dt><dd>{state.edv.toFixed(0)} / {state.esv.toFixed(0)} mL</dd></div><div><dt>SV / EF</dt><dd>{state.stroke.toFixed(0)} mL / {(state.stroke/state.edv*100).toFixed(0)}%</dd></div></dl></div></div>
-    <Trace t={t} settings={settings} label={`${W.pressure}, ${W.volume}, ${W.ecg}, ${W.sounds}`}/>
+    <div className="chart-scroll"><Trace t={t} settings={settings} label={`${W.pressure}, ${W.volume}, ${W.ecg}, ${W.sounds}`}/></div>
     <p className="graph-help">Красный: давление ЛЖ · синий: аорта · зелёный: левое предсердие · оранжевый: объём ЛЖ · фиолетовый: ЭКГ. S1 — закрытие АВ-клапанов, S2 — закрытие полулунных.</p>
-    <details className="model-settings"><summary>{W.settings}</summary><div className="lab-controls">{[["hr",W.hr,40,140,"/min"],["preload",W.preload,0,100,"%"],["afterload",W.afterload,0,100,"%"],["contractility",W.contractility,0,100,"%"]].map(([key,name,min,max,unit])=><label key={key}>{name}: <strong>{settings[key]} {unit}</strong><input type="range" min={min} max={max} value={settings[key]} onChange={e=>setSettings(v=>({...v,[key]:Number(e.target.value)}))}/></label>)}</div><button onClick={()=>setSettings({hr:75,preload:50,afterload:50,contractility:50})}>{W.reset}</button><p className="muted">Зависимости направленные и учебные: ↑преднагрузки → ↑EDV; ↑постнагрузки → ↑ESV; ↑сократимости → ↓ESV. Они не заменяют калиброванную модель эластичности и сосудистого импеданса.</p></details>
+    <details className="model-settings"><summary>{W.settings}</summary><div className="lab-controls">{[["hr",W.hr,40,140,"/min"],["preload",W.preload,0,100,"%"],["afterload",W.afterload,0,100,"%"],["contractility",W.contractility,0,100,"%"]].map(([key,name,min,max,unit])=><label key={key}>{name}: <strong>{settings[key]} {unit}</strong><input type="range" min={min} max={max} value={settings[key]} onChange={e=>setSettings(v=>({...v,[key]:Number(e.target.value)}))}/></label>)}</div><button onClick={()=>setSettings({hr:75,preload:50,afterload:50,contractility:50})}>{W.reset}</button><p className="muted">Зависимости направленные и учебные: ↑преднагрузки → ↑EDV; ↑постнагрузки → ↑ESV; ↑сократимости → ↓ESV. ЧСС меняет длительность всего нормированного цикла; перераспределение длительности отдельных фаз не моделируется. Они не заменяют калиброванную модель эластичности и сосудистого импеданса.</p></details>
     <section className="lab-task"><h4>{W.task}</h4><p>При повышении постнагрузки без изменения сократимости какой показатель сначала увеличится?</p><div className="toolbuttons">{["Конечный систолический объём","Фракция выброса","Скорость наполнения"].map(v=><button key={v} aria-pressed={answer===v} onClick={()=>{setAnswer(v);setFeedback("")}}>{v}</button>)}<button disabled={!answer} onClick={()=>setFeedback(answer==="Конечный систолический объём"?"✓ Верно: желудочку труднее изгнать кровь, поэтому ESV растёт, а ударный объём и фракция выброса снижаются.":"Попробуйте ещё раз: проследите, сколько крови останется после изгнания против большего давления.")}>{W.check}</button></div>{feedback?<p className={feedback.startsWith("✓")?"right":"wrong"} aria-live="polite">{feedback}</p>:null}</section>
   </section>
 }

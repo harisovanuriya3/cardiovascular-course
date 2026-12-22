@@ -10,3 +10,27 @@ a{color:#126274}.lightlink{color:#d5fcff;font-weight:600}.module-grid{display:gr
 .sim-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:18px 0}.sim-card{border:1px solid #c0dddd;background:#f5fbfa;border-radius:12px;padding:12px;text-align:center}.pulse-dot{width:45px;height:45px;border-radius:100%;background:#aec6c6;margin:18px auto}.pulse-dot.pulsing{background:#cc3d5a;animation:cardiacPulse 1s ease-in-out infinite}@keyframes cardiacPulse{0%,100%{transform:scale(.82)}20%{transform:scale(1.18)}42%{transform:scale(.82)}}@media(prefers-reduced-motion:reduce){.pulse-dot.pulsing{animation:none}}@media(max-width:600px){.sim-grid{grid-template-columns:1fr}}.material select{margin:10px;padding:10px;max-width:100%}.material button:disabled{opacity:.4;cursor:not-allowed}
 
 .visual-lab{background:#f8fcfc;border:1px solid #bedbdc;border-radius:15px;padding:18px;margin:18px 0}.visual-lab svg{width:100%;height:auto;display:block;margin:15px 0}.visual-lab .toolbuttons button{white-space:normal}.lab-controls{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;padding:14px 0}.lab-controls label{display:flex;flex-direction:column;gap:6px}.lab-controls input{width:100%}@media(max-width:600px){.visual-lab{padding:10px}}
+
+/* R1 audit: fit the browser viewport without scaling the document. */
+body{font-size:17px;line-height:1.55}
+.container{width:100%;max-width:1600px;padding:24px clamp(12px,3vw,44px) 80px}
+.layout{grid-template-columns:minmax(240px,290px) minmax(0,1fr)}
+.main,.side,.lesson-body,.visual-lab{min-width:0;max-width:100%;overflow-wrap:anywhere}
+h1,h2,h3{line-height:1.25}
+.author-panel{display:grid;grid-template-columns:minmax(124px,200px) minmax(0,1fr);gap:18px;background:#fff;border:1px solid #b4d9d4;border-radius:16px;padding:16px;margin:16px 0;align-items:start;min-width:0}
+.author-picture video{display:block;width:100%;max-height:340px;aspect-ratio:9/16;object-fit:contain;background:#edf3f2;border-radius:10px}
+.author-content h2{margin:0 0 8px;color:#175867;font-size:1.35rem}
+.author-content p{margin:10px 0;line-height:1.52}
+.language-tabs,.author-actions,.voice-settings{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px;align-items:center}
+.language-tabs button{flex:1 1 auto}
+.author-actions button{flex:1 1 145px;font-size:15px}
+.primary-action{background:#116675;color:white}
+.voice-settings label{max-width:100%;min-width:0;font-size:14px}
+.voice-settings select{max-width:min(100%,260px);min-width:0;padding:8px}
+.avatar-note{font-size:.84rem;color:#48636a}
+.side .module{padding:8px 10px;border-radius:8px}
+.h-nav{max-width:100%;margin-right:0}
+button:focus-visible,a:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #e6b357;outline-offset:3px}
+@media(max-width:850px){.layout{grid-template-columns:1fr}.side{max-height:190px}.main{padding:16px}.module-grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr))}.container{padding:16px 12px 80px}}
+@media(max-width:540px){body{font-size:16px}header{padding:23px 16px}.author-panel{grid-template-columns:minmax(0,1fr);padding:12px;gap:10px}.author-picture video{width:min(100%,170px);margin:auto;max-height:275px}.author-content h2{font-size:1.2rem}.main{padding:12px}.lab-controls{grid-template-columns:minmax(0,1fr)}.toolsearch input{min-width:0;width:100%}.toolbuttons button,.tool-link{min-height:44px}.side{max-height:146px}}
+button:disabled{cursor:not-allowed}.option:disabled{opacity:.84}.option[aria-pressed=true]:disabled{opacity:1}
