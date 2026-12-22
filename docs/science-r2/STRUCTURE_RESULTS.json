@@ -1,0 +1,216 @@
+{
+  "modules": 25,
+  "sections": 17,
+  "routes": 425,
+  "avatarGuides": 1275,
+  "totalTests": 500,
+  "totalCases": 422,
+  "totalPatient": 150,
+  "validQuestions": 922,
+  "exactDuplicatesWithinBanks": 0,
+  "exactOverlapBetweenBanks": 20,
+  "identicalOptionsAndExplanationAcrossBanks": 370,
+  "stateChecks": 27027,
+  "result": [
+    {
+      "module": 1,
+      "theory": 7,
+      "tests": 20,
+      "cases": 4,
+      "patient": 6,
+      "refs": 4
+    },
+    {
+      "module": 2,
+      "theory": 8,
+      "tests": 20,
+      "cases": 4,
+      "patient": 6,
+      "refs": 2
+    },
+    {
+      "module": 3,
+      "theory": 8,
+      "tests": 20,
+      "cases": 4,
+      "patient": 6,
+      "refs": 2
+    },
+    {
+      "module": 4,
+      "theory": 8,
+      "tests": 20,
+      "cases": 4,
+      "patient": 6,
+      "refs": 1
+    },
+    {
+      "module": 5,
+      "theory": 10,
+      "tests": 20,
+      "cases": 6,
+      "patient": 6,
+      "refs": 2
+    },
+    {
+      "module": 6,
+      "theory": 10,
+      "tests": 20,
+      "cases": 20,
+      "patient": 6,
+      "refs": 1
+    },
+    {
+      "module": 7,
+      "theory": 10,
+      "tests": 20,
+      "cases": 20,
+      "patient": 6,
+      "refs": 1
+    },
+    {
+      "module": 8,
+      "theory": 10,
+      "tests": 20,
+      "cases": 20,
+      "patient": 6,
+      "refs": 1
+    },
+    {
+      "module": 9,
+      "theory": 12,
+      "tests": 20,
+      "cases": 20,
+      "patient": 6,
+      "refs": 1
+    },
+    {
+      "module": 10,
+      "theory": 12,
+      "tests": 20,
+      "cases": 20,
+      "patient": 6,
+      "refs": 2
+    },
+    {
+      "module": 11,
+      "theory": 12,
+      "tests": 20,
+      "cases": 20,
+      "patient": 6,
+      "refs": 2
+    },
+    {
+      "module": 12,
+      "theory": 12,
+      "tests": 20,
+      "cases": 20,
+      "patient": 6,
+      "refs": 2
+    },
+    {
+      "module": 13,
+      "theory": 12,
+      "tests": 20,
+      "cases": 20,
+      "patient": 6,
+      "refs": 1
+    },
+    {
+      "module": 14,
+      "theory": 17,
+      "tests": 20,
+      "cases": 20,
+      "patient": 6,
+      "refs": 1
+    },
+    {
+      "module": 15,
+      "theory": 17,
+      "tests": 20,
+      "cases": 20,
+      "patient": 6,
+      "refs": 2
+    },
+    {
+      "module": 16,
+      "theory": 17,
+      "tests": 20,
+      "cases": 20,
+      "patient": 6,
+      "refs": 2
+    },
+    {
+      "module": 17,
+      "theory": 17,
+      "tests": 20,
+      "cases": 20,
+      "patient": 6,
+      "refs": 2
+    },
+    {
+      "module": 18,
+      "theory": 17,
+      "tests": 20,
+      "cases": 20,
+      "patient": 6,
+      "refs": 1
+    },
+    {
+      "module": 19,
+      "theory": 17,
+      "tests": 20,
+      "cases": 20,
+      "patient": 6,
+      "refs": 3
+    },
+    {
+      "module": 20,
+      "theory": 17,
+      "tests": 20,
+      "cases": 20,
+      "patient": 6,
+      "refs": 1
+    },
+    {
+      "module": 21,
+      "theory": 17,
+      "tests": 20,
+      "cases": 20,
+      "patient": 6,
+      "refs": 2
+    },
+    {
+      "module": 22,
+      "theory": 17,
+      "tests": 20,
+      "cases": 20,
+      "patient": 6,
+      "refs": 2
+    },
+    {
+      "module": 23,
+      "theory": 17,
+      "tests": 20,
+      "cases": 20,
+      "patient": 6,
+      "refs": 2
+    },
+    {
+      "module": 24,
+      "theory": 17,
+      "tests": 20,
+      "cases": 20,
+      "patient": 6,
+      "refs": 1
+    },
+    {
+      "module": 25,
+      "theory": 17,
+      "tests": 20,
+      "cases": 20,
+      "patient": 6,
+      "refs": 2
+    }
+  ]
+}

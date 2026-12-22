@@ -1,0 +1,16 @@
+{
+  "baseline": "524201deca7d68f60d47a091efda24b75be0bf90",
+  "publicFiles": 7,
+  "allPublicFilesByteIdentical": true,
+  "protectedFilesByteIdentical": [
+    "data/avatar-guide.js",
+    "app/lecturer-video.jsx",
+    "app/StudyTimer.jsx",
+    "app/widgets.jsx",
+    "app/drawing/page.jsx"
+  ],
+  "patientObjectsPreserved": 25,
+  "patientStepsPreserved": 150,
+  "theoryBlocksPreserved": 335,
+  "patientSupplementFileUnchanged": true
+}

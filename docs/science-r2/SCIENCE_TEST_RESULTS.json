@@ -1,0 +1,15 @@
+{
+  "reviewedConcepts": 100,
+  "independentlyCheckedBankRecords": 200,
+  "displayRotations": 800,
+  "correctedKeys": 150,
+  "explanationsRewritten": 40,
+  "coronaryStates": 91,
+  "ecgPaperSpeeds": [
+    25,
+    50
+  ],
+  "sharedCaseChecks": 370,
+  "totalCases": 422,
+  "passed": true
+}

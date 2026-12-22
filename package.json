@@ -5,11 +5,18 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
-    "start": "next start"
+    "start": "next start",
+    "audit:structure": "node scripts/audit-course.mjs",
+    "test:science": "node scripts/test-science-r2.mjs",
+    "verify": "npm run audit:structure && npm run test:science && npm run build"
   },
   "dependencies": {
     "next": "^15.5.0",
     "react": "^19.1.0",
     "react-dom": "^19.1.0"
+  },
+  "type": "module",
+  "overrides": {
+    "postcss": "8.5.35"
   }
 }

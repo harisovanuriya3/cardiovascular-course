@@ -1,0 +1,703 @@
+[
+  {
+    "module": 17,
+    "item": 1,
+    "question": "Какой механизм усиливает выброс при росте наполнения в физиологических пределах?",
+    "answer": "Закон Франка—Старлинга",
+    "review_basis": "Semantic review of prompt, every option, mechanism and original explanation; an index pattern alone is not evidence."
+  },
+  {
+    "module": 17,
+    "item": 2,
+    "question": "Что относится к гетерометрической регуляции?",
+    "answer": "Зависимость силы от начальной длины",
+    "review_basis": "Semantic review of prompt, every option, mechanism and original explanation; an index pattern alone is not evidence."
+  },
+  {
+    "module": 17,
+    "item": 3,
+    "question": "Как изменяется ударный объём при росте КСО и постоянном КДО?",
+    "answer": "Уменьшается",
+    "review_basis": "Semantic review of prompt, every option, mechanism and original explanation; an index pattern alone is not evidence."
+  },
+  {
+    "module": 17,
+    "item": 4,
+    "question": "Какой механизм связывают с медленной адаптацией к повышенной постнагрузке?",
+    "answer": "Эффект Анрепа",
+    "review_basis": "Semantic review of prompt, every option, mechanism and original explanation; an index pattern alone is not evidence."
+  },
+  {
+    "module": 17,
+    "item": 5,
+    "question": "Что называют лестницей Боудича?",
+    "answer": "Сила-частотную зависимость",
+    "review_basis": "Semantic review of prompt, every option, mechanism and original explanation; an index pattern alone is not evidence."
+  },
+  {
+    "module": 17,
+    "item": 6,
+    "question": "Что может лежать в основе усиления после экстрасистолы?",
+    "answer": "Изменение загрузки SR кальцием",
+    "review_basis": "Semantic review of prompt, every option, mechanism and original explanation; an index pattern alone is not evidence."
+  },
+  {
+    "module": 17,
+    "item": 7,
+    "question": "Какой ион непосредственно участвует в связи возбуждения и сокращения?",
+    "answer": "Ca²⁺",
+    "review_basis": "Semantic review of prompt, every option, mechanism and original explanation; an index pattern alone is not evidence."
+  },
+  {
+    "module": 17,
+    "item": 8,
+    "question": "Какой белок переносит Ca²⁺ в саркоплазматический ретикулум?",
+    "answer": "SERCA",
+    "review_basis": "Semantic review of prompt, every option, mechanism and original explanation; an index pattern alone is not evidence."
+  },
+  {
+    "module": 17,
+    "item": 9,
+    "question": "Что является примером постнагрузки?",
+    "answer": "Нагрузка при изгнании крови в аорту",
+    "review_basis": "Semantic review of prompt, every option, mechanism and original explanation; an index pattern alone is not evidence."
+  },
+  {
+    "module": 17,
+    "item": 10,
+    "question": "Что определяет преднагрузку ближе всего?",
+    "answer": "Исходное растяжение миокарда",
+    "review_basis": "Semantic review of prompt, every option, mechanism and original explanation; an index pattern alone is not evidence."
+  },
+  {
+    "module": 17,
+    "item": 11,
+    "question": "Какая структура участвует в механическом взаимодействии желудочков?",
+    "answer": "Межжелудочковая перегородка",
+    "review_basis": "Semantic review of prompt, every option, mechanism and original explanation; an index pattern alone is not evidence."
+  },
+  {
+    "module": 17,
+    "item": 12,
+    "question": "Какую роль играет титин?",
+    "answer": "Участвует в пассивных механических свойствах саркомера",
+    "review_basis": "Semantic review of prompt, every option, mechanism and original explanation; an index pattern alone is not evidence."
+  },
+  {
+    "module": 17,
+    "item": 13,
+    "question": "Для устойчивого состояния средний выброс правого и левого желудочков",
+    "answer": "Одинаков",
+    "review_basis": "Semantic review of prompt, every option, mechanism and original explanation; an index pattern alone is not evidence."
+  },
+  {
+    "module": 17,
+    "item": 14,
+    "question": "Чему равен УО при КДО 140 и КСО 60 мл?",
+    "answer": "80 мл",
+    "review_basis": "Semantic review of prompt, every option, mechanism and original explanation; an index pattern alone is not evidence."
+  },
+  {
+    "module": 17,
+    "item": 15,
+    "question": "Какова роль RyR2?",
+    "answer": "Высвобождение Ca²⁺ из SR",
+    "review_basis": "Semantic review of prompt, every option, mechanism and original explanation; an index pattern alone is not evidence."
+  },
+  {
+    "module": 17,
+    "item": 16,
+    "question": "Чем гомеометрическая регуляция отличается от гетерометрической?",
+    "answer": "Не требует обязательного роста исходной длины волокон",
+    "review_basis": "Semantic review of prompt, every option, mechanism and original explanation; an index pattern alone is not evidence."
+  },
+  {
+    "module": 17,
+    "item": 17,
+    "question": "Что важно учитывать при росте частоты стимуляции?",
+    "answer": "Вид, кальциевый цикл и диапазон частоты",
+    "review_basis": "Semantic review of prompt, every option, mechanism and original explanation; an index pattern alone is not evidence."
+  },
+  {
+    "module": 17,
+    "item": 18,
+    "question": "Что произойдёт при резком увеличении постнагрузки без немедленной компенсации?",
+    "answer": "УО может снизиться",
+    "review_basis": "Semantic review of prompt, every option, mechanism and original explanation; an index pattern alone is not evidence."
+  },
+  {
+    "module": 17,
+    "item": 19,
+    "question": "Какой параметр связан с силой актино-миозинового взаимодействия?",
+    "answer": "Связывание Ca²⁺ с тропонином C",
+    "review_basis": "Semantic review of prompt, every option, mechanism and original explanation; an index pattern alone is not evidence."
+  },
+  {
+    "module": 17,
+    "item": 20,
+    "question": "Почему эффект Франка—Старлинга имеет пределы?",
+    "answer": "Существуют механические и метаболические ограничения",
+    "review_basis": "Semantic review of prompt, every option, mechanism and original explanation; an index pattern alone is not evidence."
+  },
+  {
+    "module": 18,
+    "item": 1,
+    "question": "Какой рецептор преобладает в положительном хронотропном эффекте симпатической системы?",
+    "answer": "β1-адренорецептор",
+    "review_basis": "Semantic review of prompt, every option, mechanism and original explanation; an index pattern alone is not evidence."
+  },
+  {
+    "module": 18,
+    "item": 2,
+    "question": "Какой медиатор высвобождают окончания вагуса в сердце?",
+    "answer": "Ацетилхолин",
+    "review_basis": "Semantic review of prompt, every option, mechanism and original explanation; an index pattern alone is not evidence."
+  },
+  {
+    "module": 18,
+    "item": 3,
+    "question": "Какие рецепторы участвуют в вагусном замедлении SA-узла?",
+    "answer": "M2",
+    "review_basis": "Semantic review of prompt, every option, mechanism and original explanation; an index pattern alone is not evidence."
+  },
+  {
+    "module": 18,
+    "item": 4,
+    "question": "Какой нерв проводит большую часть афферентации каротидного синуса?",
+    "answer": "IX",
+    "review_basis": "Semantic review of prompt, every option, mechanism and original explanation; an index pattern alone is not evidence."
+  },
+  {
+    "module": 18,
+    "item": 5,
+    "question": "Какой нерв проводит барорецепторные сигналы от дуги аорты?",
+    "answer": "X",
+    "review_basis": "Semantic review of prompt, every option, mechanism and original explanation; an index pattern alone is not evidence."
+  },
+  {
+    "module": 18,
+    "item": 6,
+    "question": "Где первично интегрируется большая часть бароафферентной информации?",
+    "answer": "Ядро одиночного пути",
+    "review_basis": "Semantic review of prompt, every option, mechanism and original explanation; an index pattern alone is not evidence."
+  },
+  {
+    "module": 18,
+    "item": 7,
+    "question": "Что происходит с импульсацией барорецепторов при росте давления?",
+    "answer": "Обычно увеличивается",
+    "review_basis": "Semantic review of prompt, every option, mechanism and original explanation; an index pattern alone is not evidence."
+  },
+  {
+    "module": 18,
+    "item": 8,
+    "question": "Какой ответ обычно следует за повышением бароафферентации?",
+    "answer": "Снижение симпатического выхода",
+    "review_basis": "Semantic review of prompt, every option, mechanism and original explanation; an index pattern alone is not evidence."
+  },
+  {
+    "module": 18,
+    "item": 9,
+    "question": "Что делает симпатическая активация с венозной ёмкостью?",
+    "answer": "Обычно уменьшает",
+    "review_basis": "Semantic review of prompt, every option, mechanism and original explanation; an index pattern alone is not evidence."
+  },
+  {
+    "module": 18,
+    "item": 10,
+    "question": "Как меняется ЧСС в типичной компенсации после вставания?",
+    "answer": "Обычно увеличивается",
+    "review_basis": "Semantic review of prompt, every option, mechanism and original explanation; an index pattern alone is not evidence."
+  },
+  {
+    "module": 18,
+    "item": 11,
+    "question": "Какие рецепторы часто обеспечивают сужение артериол под действием норадреналина?",
+    "answer": "α1",
+    "review_basis": "Semantic review of prompt, every option, mechanism and original explanation; an index pattern alone is not evidence."
+  },
+  {
+    "module": 18,
+    "item": 12,
+    "question": "Чем объясняется основной эффект вагуса на AV-узел?",
+    "answer": "Замедлением проведения",
+    "review_basis": "Semantic review of prompt, every option, mechanism and original explanation; an index pattern alone is not evidence."
+  },
+  {
+    "module": 18,
+    "item": 13,
+    "question": "Какие рецепторы реагируют на гипоксемию?",
+    "answer": "Периферические хеморецепторы",
+    "review_basis": "Semantic review of prompt, every option, mechanism and original explanation; an index pattern alone is not evidence."
+  },
+  {
+    "module": 18,
+    "item": 14,
+    "question": "Какую роль выполняет барорефлекс преимущественно?",
+    "answer": "Быструю регуляцию АД",
+    "review_basis": "Semantic review of prompt, every option, mechanism and original explanation; an index pattern alone is not evidence."
+  },
+  {
+    "module": 18,
+    "item": 15,
+    "question": "Какое воздействие обычно повышает сократимость миокарда?",
+    "answer": "Симпатическая β1-активация",
+    "review_basis": "Semantic review of prompt, every option, mechanism and original explanation; an index pattern alone is not evidence."
+  },
+  {
+    "module": 18,
+    "item": 16,
+    "question": "Почему барорефлекс не объясняет полностью долговременную регуляцию?",
+    "answer": "Возможна перестройка рабочей точки рефлекса",
+    "review_basis": "Semantic review of prompt, every option, mechanism and original explanation; an index pattern alone is not evidence."
+  },
+  {
+    "module": 18,
+    "item": 17,
+    "question": "Что может участвовать в рефлексе Бейнбриджа?",
+    "answer": "Растяжение предсердий",
+    "review_basis": "Semantic review of prompt, every option, mechanism and original explanation; an index pattern alone is not evidence."
+  },
+  {
+    "module": 18,
+    "item": 18,
+    "question": "Что описывает вариабельность RR?",
+    "answer": "Изменения длительности интервалов между сердечными циклами",
+    "review_basis": "Semantic review of prompt, every option, mechanism and original explanation; an index pattern alone is not evidence."
+  },
+  {
+    "module": 18,
+    "item": 19,
+    "question": "Почему сосуды работающей мышцы не всегда сильно сужаются при симпатической активации?",
+    "answer": "Локальные метаболические факторы противодействуют сужению",
+    "review_basis": "Semantic review of prompt, every option, mechanism and original explanation; an index pattern alone is not evidence."
+  },
+  {
+    "module": 18,
+    "item": 20,
+    "question": "При падении АД какой ответ может поддержать венозный возврат?",
+    "answer": "Симпатическая веноконстрикция",
+    "review_basis": "Semantic review of prompt, every option, mechanism and original explanation; an index pattern alone is not evidence."
+  },
+  {
+    "module": 20,
+    "item": 1,
+    "question": "Какая система быстрее всего компенсирует внезапное изменение АД?",
+    "answer": "Барорефлекс",
+    "review_basis": "Semantic review of prompt, every option, mechanism and original explanation; an index pattern alone is not evidence."
+  },
+  {
+    "module": 20,
+    "item": 2,
+    "question": "Как меняется частота бароафферентации при росте АД?",
+    "answer": "Обычно увеличивается",
+    "review_basis": "Semantic review of prompt, every option, mechanism and original explanation; an index pattern alone is not evidence."
+  },
+  {
+    "module": 20,
+    "item": 3,
+    "question": "Какой нерв переносит сигналы каротидного синуса?",
+    "answer": "IX",
+    "review_basis": "Semantic review of prompt, every option, mechanism and original explanation; an index pattern alone is not evidence."
+  },
+  {
+    "module": 20,
+    "item": 4,
+    "question": "Какой нерв проводит сигналы от дуги аорты?",
+    "answer": "X",
+    "review_basis": "Semantic review of prompt, every option, mechanism and original explanation; an index pattern alone is not evidence."
+  },
+  {
+    "module": 20,
+    "item": 5,
+    "question": "Какой стволовой центр получает бароафферентацию?",
+    "answer": "Ядро одиночного пути",
+    "review_basis": "Semantic review of prompt, every option, mechanism and original explanation; an index pattern alone is not evidence."
+  },
+  {
+    "module": 20,
+    "item": 6,
+    "question": "Что типично при увеличении бароафферентации?",
+    "answer": "Усиление вагусного влияния",
+    "review_basis": "Semantic review of prompt, every option, mechanism and original explanation; an index pattern alone is not evidence."
+  },
+  {
+    "module": 20,
+    "item": 7,
+    "question": "Почему вставание временно снижает УО?",
+    "answer": "Уменьшается центральное наполнение",
+    "review_basis": "Semantic review of prompt, every option, mechanism and original explanation; an index pattern alone is not evidence."
+  },
+  {
+    "module": 20,
+    "item": 8,
+    "question": "Что помогает венозному возврату в вертикальном положении?",
+    "answer": "Мышечная помпа",
+    "review_basis": "Semantic review of prompt, every option, mechanism and original explanation; an index pattern alone is not evidence."
+  },
+  {
+    "module": 20,
+    "item": 9,
+    "question": "Какое влияние симпатической α1-активации на многие артериолы?",
+    "answer": "Вазоконстрикция",
+    "review_basis": "Semantic review of prompt, every option, mechanism and original explanation; an index pattern alone is not evidence."
+  },
+  {
+    "module": 20,
+    "item": 10,
+    "question": "Какой орган ключевой для устойчивого баланса натрия?",
+    "answer": "Почки",
+    "review_basis": "Semantic review of prompt, every option, mechanism and original explanation; an index pattern alone is not evidence."
+  },
+  {
+    "module": 20,
+    "item": 11,
+    "question": "Что означает давление–натрийурез?",
+    "answer": "Увеличение выведения Na⁺ при росте почечного давления при прочих равных",
+    "review_basis": "Semantic review of prompt, every option, mechanism and original explanation; an index pattern alone is not evidence."
+  },
+  {
+    "module": 20,
+    "item": 12,
+    "question": "Что стимулирует высвобождение ренина?",
+    "answer": "Снижение почечной перфузии",
+    "review_basis": "Semantic review of prompt, every option, mechanism and original explanation; an index pattern alone is not evidence."
+  },
+  {
+    "module": 20,
+    "item": 13,
+    "question": "Через какой рецептор Ang II обычно суживает сосуды?",
+    "answer": "AT1",
+    "review_basis": "Semantic review of prompt, every option, mechanism and original explanation; an index pattern alone is not evidence."
+  },
+  {
+    "module": 20,
+    "item": 14,
+    "question": "Какой гормон усиливает задержку Na⁺ в дистальном нефроне?",
+    "answer": "Альдостерон",
+    "review_basis": "Semantic review of prompt, every option, mechanism and original explanation; an index pattern alone is not evidence."
+  },
+  {
+    "module": 20,
+    "item": 15,
+    "question": "Какой рецептор вазопрессина связан с удержанием воды?",
+    "answer": "V2",
+    "review_basis": "Semantic review of prompt, every option, mechanism and original explanation; an index pattern alone is not evidence."
+  },
+  {
+    "module": 20,
+    "item": 16,
+    "question": "Что обычно делает ANP?",
+    "answer": "Способствует натрийурезу",
+    "review_basis": "Semantic review of prompt, every option, mechanism and original explanation; an index pattern alone is not evidence."
+  },
+  {
+    "module": 20,
+    "item": 17,
+    "question": "Почему барорефлекс не единственный долговременный механизм?",
+    "answer": "Его рабочая точка может перестраиваться",
+    "review_basis": "Semantic review of prompt, every option, mechanism and original explanation; an index pattern alone is not evidence."
+  },
+  {
+    "module": 20,
+    "item": 18,
+    "question": "Что происходит при долговременном положительном балансе Na⁺ и воды?",
+    "answer": "Внеклеточный объём может увеличиться",
+    "review_basis": "Semantic review of prompt, every option, mechanism and original explanation; an index pattern alone is not evidence."
+  },
+  {
+    "module": 20,
+    "item": 19,
+    "question": "Какой фактор влияет на пульсовое давление?",
+    "answer": "Податливость крупных артерий",
+    "review_basis": "Semantic review of prompt, every option, mechanism and original explanation; an index pattern alone is not evidence."
+  },
+  {
+    "module": 20,
+    "item": 20,
+    "question": "Почему нельзя предсказать MAP по одному уровню Ang II?",
+    "answer": "Действуют другие механизмы объёма, потока и сопротивления",
+    "review_basis": "Semantic review of prompt, every option, mechanism and original explanation; an index pattern alone is not evidence."
+  },
+  {
+    "module": 21,
+    "item": 1,
+    "question": "Когда наиболее выражена перфузия левого миокарда?",
+    "answer": "Во время диастолы",
+    "review_basis": "Semantic review of prompt, every option, mechanism and original explanation; an index pattern alone is not evidence."
+  },
+  {
+    "module": 21,
+    "item": 2,
+    "question": "Почему систола уменьшает поток в интрамуральных сосудах левого желудочка?",
+    "answer": "Из-за механического сдавления",
+    "review_basis": "Semantic review of prompt, every option, mechanism and original explanation; an index pattern alone is not evidence."
+  },
+  {
+    "module": 21,
+    "item": 3,
+    "question": "Как приближённо оценить перфузионный градиент левого желудочка?",
+    "answer": "Диастолическое давление аорты−КДД левого желудочка",
+    "review_basis": "Semantic review of prompt, every option, mechanism and original explanation; an index pattern alone is not evidence."
+  },
+  {
+    "module": 21,
+    "item": 4,
+    "question": "Какой слой стенки уязвим при выраженном сдавлении?",
+    "answer": "Субэндокард",
+    "review_basis": "Semantic review of prompt, every option, mechanism and original explanation; an index pattern alone is not evidence."
+  },
+  {
+    "module": 21,
+    "item": 5,
+    "question": "Какие сосуды сильнее регулируют коронарное сопротивление?",
+    "answer": "Артериолы",
+    "review_basis": "Semantic review of prompt, every option, mechanism and original explanation; an index pattern alone is not evidence."
+  },
+  {
+    "module": 21,
+    "item": 6,
+    "question": "При росте потребности миокарда в O₂ коронарный поток обычно",
+    "answer": "Увеличивается",
+    "review_basis": "Semantic review of prompt, every option, mechanism and original explanation; an index pattern alone is not evidence."
+  },
+  {
+    "module": 21,
+    "item": 7,
+    "question": "Почему миокарду при нагрузке нужно увеличить поток?",
+    "answer": "Экстракция O₂ в покое уже высока",
+    "review_basis": "Semantic review of prompt, every option, mechanism and original explanation; an index pattern alone is not evidence."
+  },
+  {
+    "module": 21,
+    "item": 8,
+    "question": "Что означает ауторегуляция коронарного кровотока?",
+    "answer": "Компенсационное изменение сосудистого сопротивления",
+    "review_basis": "Semantic review of prompt, every option, mechanism and original explanation; an index pattern alone is not evidence."
+  },
+  {
+    "module": 21,
+    "item": 9,
+    "question": "Как действует эндотелиальный NO на гладкие мышцы коронарных артерий?",
+    "answer": "Обычно способствует расслаблению",
+    "review_basis": "Semantic review of prompt, every option, mechanism and original explanation; an index pattern alone is not evidence."
+  },
+  {
+    "module": 21,
+    "item": 10,
+    "question": "Почему симпатическая стимуляция может повысить коронарный кровоток?",
+    "answer": "Повышает потребность миокарда и местную дилатацию",
+    "review_basis": "Semantic review of prompt, every option, mechanism and original explanation; an index pattern alone is not evidence."
+  },
+  {
+    "module": 21,
+    "item": 11,
+    "question": "Как влияет тахикардия на диастолу?",
+    "answer": "Обычно сокращает её длительность",
+    "review_basis": "Semantic review of prompt, every option, mechanism and original explanation; an index pattern alone is not evidence."
+  },
+  {
+    "module": 21,
+    "item": 12,
+    "question": "Что называют коронарным резервом?",
+    "answer": "Отношение максимального потока к потоку покоя",
+    "review_basis": "Semantic review of prompt, every option, mechanism and original explanation; an index pattern alone is not evidence."
+  },
+  {
+    "module": 21,
+    "item": 13,
+    "question": "Чем коллатерали могут быть полезны?",
+    "answer": "Создают альтернативные пути кровотока",
+    "review_basis": "Semantic review of prompt, every option, mechanism and original explanation; an index pattern alone is not evidence."
+  },
+  {
+    "module": 21,
+    "item": 14,
+    "question": "От чего зависит коронарная доставка O₂?",
+    "answer": "От потока и содержания O₂ в артериальной крови",
+    "review_basis": "Semantic review of prompt, every option, mechanism and original explanation; an index pattern alone is not evidence."
+  },
+  {
+    "module": 21,
+    "item": 15,
+    "question": "Что увеличивается во время обычной физической нагрузки?",
+    "answer": "Потребность миокарда в кислороде",
+    "review_basis": "Semantic review of prompt, every option, mechanism and original explanation; an index pattern alone is not evidence."
+  },
+  {
+    "module": 21,
+    "item": 16,
+    "question": "Что означает доминантность коронарного кровоснабжения?",
+    "answer": "Происхождение задней межжелудочковой ветви",
+    "review_basis": "Semantic review of prompt, every option, mechanism and original explanation; an index pattern alone is not evidence."
+  },
+  {
+    "module": 21,
+    "item": 17,
+    "question": "Какой медиатор может участвовать в метаболической вазодилатации?",
+    "answer": "Аденозин",
+    "review_basis": "Semantic review of prompt, every option, mechanism and original explanation; an index pattern alone is not evidence."
+  },
+  {
+    "module": 21,
+    "item": 18,
+    "question": "Что произойдёт с рассчитанным градиентом при росте КДД левого желудочка при прежнем аортальном ДАД?",
+    "answer": "Уменьшится",
+    "review_basis": "Semantic review of prompt, every option, mechanism and original explanation; an index pattern alone is not evidence."
+  },
+  {
+    "module": 21,
+    "item": 19,
+    "question": "Можно ли по одной скорости Допплера узнать кровоток всего миокарда?",
+    "answer": "Нет, нужны дополнительные данные и контекст",
+    "review_basis": "Semantic review of prompt, every option, mechanism and original explanation; an index pattern alone is not evidence."
+  },
+  {
+    "module": 21,
+    "item": 20,
+    "question": "Почему учебная кривая не диагностирует ишемию?",
+    "answer": "Потому что она не учитывает реальную анатомию, регуляцию и метаболизм",
+    "review_basis": "Semantic review of prompt, every option, mechanism and original explanation; an index pattern alone is not evidence."
+  },
+  {
+    "module": 22,
+    "item": 1,
+    "question": "Что означает CPP?",
+    "answer": "MAP−ICP в упрощённой модели",
+    "review_basis": "Semantic review of prompt, every option, mechanism and original explanation; an index pattern alone is not evidence."
+  },
+  {
+    "module": 22,
+    "item": 2,
+    "question": "Что делает повышение PaCO₂ с мозговыми артериолами в типичных условиях?",
+    "answer": "Способствует расширению",
+    "review_basis": "Semantic review of prompt, every option, mechanism and original explanation; an index pattern alone is not evidence."
+  },
+  {
+    "module": 22,
+    "item": 3,
+    "question": "Что является механизмом поддержания мозгового потока при росте давления?",
+    "answer": "Миогенная вазоконстрикция",
+    "review_basis": "Semantic review of prompt, every option, mechanism and original explanation; an index pattern alone is not evidence."
+  },
+  {
+    "module": 22,
+    "item": 4,
+    "question": "Что составляет основу гематоэнцефалического барьера?",
+    "answer": "Плотные контакты специализированного эндотелия",
+    "review_basis": "Semantic review of prompt, every option, mechanism and original explanation; an index pattern alone is not evidence."
+  },
+  {
+    "module": 22,
+    "item": 5,
+    "question": "Что означает нейроваскулярное сопряжение?",
+    "answer": "Связь активности нейронов с локальным кровотоком",
+    "review_basis": "Semantic review of prompt, every option, mechanism and original explanation; an index pattern alone is not evidence."
+  },
+  {
+    "module": 22,
+    "item": 6,
+    "question": "Как повышение ICP влияет на CPP при том же MAP?",
+    "answer": "Снижает",
+    "review_basis": "Semantic review of prompt, every option, mechanism and original explanation; an index pattern alone is not evidence."
+  },
+  {
+    "module": 22,
+    "item": 7,
+    "question": "Куда поступает большая часть почечного кровотока?",
+    "answer": "В корковое вещество",
+    "review_basis": "Semantic review of prompt, every option, mechanism and original explanation; an index pattern alone is not evidence."
+  },
+  {
+    "module": 22,
+    "item": 8,
+    "question": "Что обозначает GFR?",
+    "answer": "Скорость клубочковой фильтрации",
+    "review_basis": "Semantic review of prompt, every option, mechanism and original explanation; an index pattern alone is not evidence."
+  },
+  {
+    "module": 22,
+    "item": 9,
+    "question": "Что обычно вызывает сильное сужение приносящей артериолы?",
+    "answer": "Снижение RBF и GFR",
+    "review_basis": "Semantic review of prompt, every option, mechanism and original explanation; an index pattern alone is not evidence."
+  },
+  {
+    "module": 22,
+    "item": 10,
+    "question": "Какой аппарат определяет доставку NaCl в дистальном нефроне?",
+    "answer": "Плотное пятно",
+    "review_basis": "Semantic review of prompt, every option, mechanism and original explanation; an index pattern alone is not evidence."
+  },
+  {
+    "module": 22,
+    "item": 11,
+    "question": "Как действует повышение доставки NaCl к macula densa?",
+    "answer": "Обычно сигнал к ограничению GFR",
+    "review_basis": "Semantic review of prompt, every option, mechanism and original explanation; an index pattern alone is not evidence."
+  },
+  {
+    "module": 22,
+    "item": 12,
+    "question": "Как реагирует приносящая артериола на увеличение перфузионного давления?",
+    "answer": "Может сокращаться миогенно",
+    "review_basis": "Semantic review of prompt, every option, mechanism and original explanation; an index pattern alone is not evidence."
+  },
+  {
+    "module": 22,
+    "item": 13,
+    "question": "Что стимулирует ренин?",
+    "answer": "Снижение доставки NaCl к плотному пятну",
+    "review_basis": "Semantic review of prompt, every option, mechanism and original explanation; an index pattern alone is not evidence."
+  },
+  {
+    "module": 22,
+    "item": 14,
+    "question": "Как называется обменная сосудистая сеть мозгового вещества почки?",
+    "answer": "Vasa recta",
+    "review_basis": "Semantic review of prompt, every option, mechanism and original explanation; an index pattern alone is not evidence."
+  },
+  {
+    "module": 22,
+    "item": 15,
+    "question": "Для чего необходим медуллярный осмотический градиент?",
+    "answer": "Для концентрации мочи",
+    "review_basis": "Semantic review of prompt, every option, mechanism and original explanation; an index pattern alone is not evidence."
+  },
+  {
+    "module": 22,
+    "item": 16,
+    "question": "Как отличается основная задача мозговой ауторегуляции?",
+    "answer": "Она поддерживает перфузию нейронной ткани",
+    "review_basis": "Semantic review of prompt, every option, mechanism and original explanation; an index pattern alone is not evidence."
+  },
+  {
+    "module": 22,
+    "item": 17,
+    "question": "Какую величину умножают на Kf для получения GFR в упрощённой модели?",
+    "answer": "Чистое фильтрационное давление",
+    "review_basis": "Semantic review of prompt, every option, mechanism and original explanation; an index pattern alone is not evidence.",
+    "original_question": "Какой показатель влияет на почечную фильтрацию через Kf?"
+  },
+  {
+    "module": 22,
+    "item": 18,
+    "question": "Почему фиксированные границы ауторегуляции не универсальны?",
+    "answer": "Они зависят от состояния и индивидуальных факторов",
+    "review_basis": "Semantic review of prompt, every option, mechanism and original explanation; an index pattern alone is not evidence."
+  },
+  {
+    "module": 22,
+    "item": 19,
+    "question": "Что происходит с онкотическим давлением плазмы вдоль фильтрующего клубочкового капилляра?",
+    "answer": "Обычно увеличивается",
+    "review_basis": "Semantic review of prompt, every option, mechanism and original explanation; an index pattern alone is not evidence."
+  },
+  {
+    "module": 22,
+    "item": 20,
+    "question": "Почему нельзя по синтетической кривой определить реальную безопасность гипервентиляции?",
+    "answer": "Модель не учитывает клинические индивидуальные условия",
+    "review_basis": "Semantic review of prompt, every option, mechanism and original explanation; an index pattern alone is not evidence."
+  }
+]

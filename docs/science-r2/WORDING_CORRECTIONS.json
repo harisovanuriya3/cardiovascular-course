@@ -1,0 +1,23 @@
+[
+  {
+    "file": "data/module-twenty-two.js",
+    "old": "Какой показатель влияет на почечную фильтрацию через Kf?",
+    "new": "Какую величину умножают на Kf для получения GFR в упрощённой модели?",
+    "occurrences": 1,
+    "reason": "GFR=Kf×net filtration pressure; pressure is a separate factor, not a change of Kf."
+  },
+  {
+    "file": "data/module-twenty-two-tests.json",
+    "old": "Какой показатель влияет на почечную фильтрацию через Kf?",
+    "new": "Какую величину умножают на Kf для получения GFR в упрощённой модели?",
+    "occurrences": 1,
+    "reason": "GFR=Kf×net filtration pressure; pressure is a separate factor, not a change of Kf."
+  },
+  {
+    "file": "data/module-eight.js",
+    "old": "МОК = УО × ЧСС =",
+    "new": "МОК (л/мин) = УО (мл) × ЧСС (/мин) / 1000 =",
+    "occurrences": 10,
+    "reason": "Explicit mL to L conversion; numerical answers unchanged."
+  }
+]
