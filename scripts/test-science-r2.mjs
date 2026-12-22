@@ -1,7 +1,6 @@
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import {ecgPaperMetrics,ecgTracePoints,coronaryTeachingValues} from '../app/scientific-values.mjs';
-import {completeModule} from '../data/audit-supplements.js';
 const names={17:'seventeen',18:'eighteen',20:'twenty',21:'twenty-one',22:'twenty-two'};
 const reviewed=JSON.parse(fs.readFileSync('docs/science-r2/REVIEWED_KEYS.json','utf8'));
 const corrections=JSON.parse(fs.readFileSync('docs/science-r2/KEY_CORRECTIONS.json','utf8'));
@@ -64,7 +63,8 @@ assert.equal(coronaryTeachingValues(75,80,12,2).relativeIndex,baseline.relativeI
 const allNames=['one','two','three','four','five','six','seven','eight','nine','ten','eleven','twelve','thirteen','fourteen','fifteen','sixteen','seventeen','eighteen','nineteen','twenty','twenty-one','twenty-two','twenty-three','twenty-four','twenty-five'];
 let sharedCaseChecks=0,totalCases=0;
 for(const [id,name] of allNames.entries()){
- const m=completeModule(Object.values(await import('../data/module-'+name+'.js'))[0],id+1);
+ // Historical R2 source banks remain under regression; active R3 cases have a separate audit.
+ const m=Object.values(await import('../data/module-'+name+'.js'))[0];
  const tests=JSON.parse(fs.readFileSync('data/module-'+name+'-tests.json','utf8'));
  for(const c of m.cases){
   totalCases++;

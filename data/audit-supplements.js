@@ -1,3 +1,4 @@
+import {casesForLanguage} from './cases-r3/index.js';
 // Added in R1. Original module content is preserved. New learning aids are explicit.
 const newData=[
 {summary:["Кровообращение — транспортная и регуляторная система.","Правые камеры обеспечивают лёгочный, левые — системный кровоток.","Средние потоки через два круга в устойчивом состоянии равны.","Q = ΔP/R в стационарном приближении.","МОК = ЧСС × УО."],glossary:[["МОК","Объём крови, выбрасываемый каждым желудочком за минуту."],["УО","Объём крови, изгнанный за одно сокращение."],["Перфузия","Кровоснабжение ткани."],["Сопротивление","Отношение градиента давления к потоку в стационарной модели."],["Малый круг","Кровоток от правого желудочка через лёгкие к левому предсердию."]],intro:"Учебная ситуация: у здорового добровольца оценивают кровообращение в покое и при динамической нагрузке.",steps:[
@@ -45,7 +46,7 @@ const extra={
 13:[["При фиксированном ΔP сопротивление выросло вдвое. Поток?",["Вдвое меньше","Вдвое больше","Такой же"],0,"Q=ΔP/R."],["В модели Пуазейля радиус увеличился вдвое. Сопротивление?",["В 2 раза меньше","В 16 раз меньше","В 4 раза больше"],1,"R пропорционально 1/r⁴ при прочих равных."],["Что происходит с эквивалентным сопротивлением при добавлении параллельной ветви?",["Растёт","Не меняется","Снижается"],2,"Проводимости параллельных ветвей складываются."]]
 };
 const step=([q,choices,correct,why])=>({q,choices,correct,why});
-export function completeModule(l,m){
+function completeModuleR1(l,m){
  const p=newData[m-1];
  if(p)return {...l,references:m===1?[...l.references,{title:"OpenStax — Blood Flow, Blood Pressure, and Resistance",url:"https://openstax.org/books/anatomy-and-physiology-2e/pages/20-2-blood-flow-blood-pressure-and-resistance"}]:l.references,pretest:l.questions.slice(0,3),summary:p.summary,glossary:p.glossary,media:l.references.filter(v=>v.url.includes("openstax")),patient:{intro:p.intro,steps:p.steps.map(step)},progress:[...l.objectives,"Выполнить виртуальную лабораторию и объяснить результаты."]};
  if(extra[m]&&l.patient.steps.length===3)return {...l,patient:{...l.patient,steps:[...l.patient.steps,...extra[m].map(step)]}};
@@ -53,3 +54,6 @@ export function completeModule(l,m){
  if(m===19)return {...l,references:[...l.references,{title:"StatPearls — Physiology, Endothelin",url:"https://www.ncbi.nlm.nih.gov/books/NBK551627/"},{title:"StatPearls — Physiology, Renin Angiotensin System",url:"https://www.ncbi.nlm.nih.gov/books/NBK470410/"}]};
  return l;
 }
+
+// R3 replaces only the active case view; original R2 banks remain in source.
+export function completeModule(l,m){const result=completeModuleR1(l,m),cases=casesForLanguage(m,'RU');return cases?{...result,cases}:result;}

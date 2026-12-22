@@ -8,7 +8,8 @@
     "start": "next start",
     "audit:structure": "node scripts/audit-course.mjs",
     "test:science": "node scripts/test-science-r2.mjs",
-    "verify": "npm run audit:structure && npm run test:science && npm run build"
+    "verify": "npm run audit:structure && npm run test:science && npm run audit:cases && npm run build",
+    "audit:cases": "node scripts/audit-cases-r3.mjs"
   },
   "dependencies": {
     "next": "^15.5.0",

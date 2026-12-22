@@ -24,6 +24,6 @@ for(const path of Object.keys(base.file_sha256).filter(p=>p.startsWith('public/'
  const response=await fetch(origin+'/'+path.slice(7));assert.equal(response.status,200,path);media++;
 }
 const result={origin,checkedRoutes:rows.length,modules:25,sections:17,publicResources:media,errors,rows};
-fs.writeFileSync('docs/science-r2/ROUTE_RESULTS.json',JSON.stringify(result,null,2)+'\n');
+fs.writeFileSync(process.env.AUDIT_REPORT||'docs/science-r2/ROUTE_RESULTS.json',JSON.stringify(result,null,2)+'\n');
 console.log(JSON.stringify({checkedRoutes:rows.length,publicResources:media,errors:errors.length}));
 assert.equal(errors.length,0);
