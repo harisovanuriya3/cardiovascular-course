@@ -10,8 +10,8 @@ import {casesForLanguage} from '../data/cases-r3/index.js';
 const executable=process.env.CHROMIUM||'/usr/bin/chromium';
 const version=spawnSync(executable,['--version'],{encoding:'utf8'});
 if(version.status!==0){
- const result={checkpoint:'R3-CP3',status:'BLOCKED',checks:0,reason:'Chromium executable unavailable',details:(version.stderr||version.error?.message||'').trim()};
- fs.writeFileSync('docs/content-r3/LANGUAGE_UI_CP3.json',JSON.stringify(result,null,2)+'\n');
+ const result={checkpoint:'R3-CP4',status:'BLOCKED',checks:0,reason:'Chromium executable unavailable',details:(version.stderr||version.error?.message||'').trim()};
+ fs.writeFileSync('docs/content-r3/LANGUAGE_UI_CP4.json',JSON.stringify(result,null,2)+'\n');
  console.error(JSON.stringify(result));process.exit(1);
 }
 const profile=fs.mkdtempSync(path.join(os.tmpdir(),'cardio-ui-r3-'));
@@ -32,8 +32,8 @@ try{
  ws=new WebSocket(target.webSocketDebuggerUrl);await new Promise((resolve,reject)=>{ws.onopen=resolve;ws.onerror=reject;});
  ws.onmessage=event=>{const m=JSON.parse(event.data);if(!m.id)return;const p=pending.get(m.id);if(!p)return;pending.delete(m.id);m.error?p.reject(new Error(JSON.stringify(m.error))):p.resolve(m.result);};
  await command('Page.enable');
- for(const module of [7,8]){
-  for(const [section,field] of [[1,'objectives'],[3,'theory'],[4,'summary']]){
+ for(const module of [7,8,9,10]){
+  for(const [section,field] of (lessonTranslations[module]?[[1,'objectives'],[3,'theory'],[4,'summary']]:[])){
    const selector='[data-localized-lesson-r3="'+field+'"]';await navigate(`/lesson/${module}/${section}`,selector);
    for(const language of ['EN','KZ','RU']){
     // Retry clicks until hydration has attached React handlers.
@@ -56,6 +56,6 @@ try{
    rows.push({module,field:'cases',language,answerIdentityPreserved:true});
   }
  }
- const result={browser:'Chromium headless, isolated temporary profile',checkpoint:'R3-CP3',checks:rows.length,errors:0,rows,scope:'Language controls for modules 7–8, objectives/theory/summary and one case per module; not every interactive laboratory or speech output.'};
- fs.writeFileSync('docs/content-r3/LANGUAGE_UI_CP3.json',JSON.stringify(result,null,2)+'\n');console.log(JSON.stringify({checks:rows.length,errors:0}));
+ const result={browser:'Chromium headless, isolated temporary profile',checkpoint:'R3-CP4',checks:rows.length,errors:0,rows,scope:'Language controls for modules 7–9 objectives/theory/summary and one case per module 7–10; not every interactive laboratory or speech output.'};
+ fs.writeFileSync('docs/content-r3/LANGUAGE_UI_CP4.json',JSON.stringify(result,null,2)+'\n');console.log(JSON.stringify({checks:rows.length,errors:0}));
 }finally{if(ws)ws.close();app.kill('SIGTERM');chrome.kill('SIGTERM');await pause();fs.rmSync(profile,{recursive:true,force:true});}

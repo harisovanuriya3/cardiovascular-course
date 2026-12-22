@@ -26,7 +26,7 @@ for(const [module,items] of Object.entries(localizedCaseModules)){
  }
  rows.push({module:+module,activeCases:20,languages:['RU','EN','KZ'],newCases:items.filter(x=>x.origin==='authored-r3').length,rewrittenCases:items.filter(x=>x.origin==='rewritten-r3').length});
 }
-assert.equal(added,78);assert.equal(retained,22);assert.equal(records,160);assert.equal(rewritten,60);
+assert.equal(added,78);assert.equal(retained,22);assert.equal(records,200);assert.equal(rewritten,100);
 // Independent numerical anchors: the correct answer must remain the computed quantity.
 const find=id=>Object.values(localizedCaseModules).flat().find(x=>x.id===id);
 const anchor=(id,index,fragment)=>{const r=find(id);assert.equal(r.correct,index);assert.ok(r.options[1][index].includes(fragment));};
@@ -51,14 +51,22 @@ anchor('CV8-08',1,'4.8');assert.equal(3*20*80/1000,4.8);
 anchor('CV8-11',1,'0.93');assert.ok(Math.abs(100*70*.000133-.93)<.002);
 anchor('CV8-14',2,'95');assert.equal(5+2.5*36,95);assert.equal(5+5*18,95);
 anchor('CV8-17',1,'40');assert.equal(4.8*1000/120,40);
+anchor('CV9-01',2,'75 and 150');assert.equal(60/(20/25),75);assert.equal(60/(20/50),150);
+anchor('CV9-02',0,'1 mV');assert.equal(20/20,1);
+anchor('CV9-03',3,'+0.4');assert.equal(.5-.1,.4);
+anchor('CV9-11',3,'80');assert.equal(8/6*60,80);
+anchor('CV9-17',2,'0.40');assert.ok(Math.abs(.36/Math.sqrt(.81)-.4)<1e-10);
+anchor('CV10-11',0,'10 m/s');assert.equal(.6/.06,10);
+anchor('CV10-13',1,'40 and 20');assert.equal(.04*60/120*1000,20);
+anchor('CV10-14',3,'0.50');assert.equal(.8-.3,.5);
 const translatedText=[];
 for(const [module,languages] of Object.entries(lessonTranslations)){
  for(const L of ['EN','KZ']){
-  const t=languages[L];assert.equal(t.theory.length,10);assert.equal(t.objectives.length,5);assert.equal(t.summary.length,5);
+  const t=languages[L];const expectedTheory=+module===9?12:10;assert.equal(t.theory.length,expectedTheory);assert.equal(t.objectives.length,5);assert.equal(t.summary.length,5);
   assert.ok(t.theory.every(x=>x.h.length>5&&x.p.length>60));
   const content=JSON.stringify(t);if(L==='EN')assert.ok(!/[А-Яа-яӘәҒғҚқҢңӨөҰұҮүІі]/.test(content));
-  assert.equal(new Set(t.theory.map(x=>normalize(x.p))).size,10);
-  translatedText.push({module:+module,language:L,theoryBlocks:10,objectives:5,summaryItems:5});
+  assert.equal(new Set(t.theory.map(x=>normalize(x.p))).size,expectedTheory);
+  translatedText.push({module:+module,language:L,theoryBlocks:expectedTheory,objectives:5,summaryItems:5});
  }
 }
 // All 25 active module banks must remain available after enrichment.
@@ -71,7 +79,7 @@ for(const [i,name] of words.entries()){
  activeCases+=cases.length;remainingTestDerivedCases+=count;remainingByModule.push({module:i+1,remainingTestDerivedCases:count});
 }
 assert.equal(activeCases,500);
-const result={checkpoint:'R3-CP3',newCases:added,retainedCasesTranslated:retained,rewrittenCases:rewritten,trilingualCases:records,localizedCaseVersions:records*3,activeCases,quantitativeCaseShortfalls:0,remainingTestDerivedCases,remainingByModule,translatedText,fullCourseTranslationComplete:false,rows};
+const result={checkpoint:'R3-CP4',newCases:added,retainedCasesTranslated:retained,rewrittenCases:rewritten,trilingualCases:records,localizedCaseVersions:records*3,activeCases,quantitativeCaseShortfalls:0,remainingTestDerivedCases,remainingByModule,translatedText,fullCourseTranslationComplete:false,rows};
 fs.mkdirSync('docs/content-r3',{recursive:true});
 fs.writeFileSync('docs/content-r3/CASE_AUDIT.json',JSON.stringify(result,null,2)+'\n');
 console.log(JSON.stringify(result,null,2));

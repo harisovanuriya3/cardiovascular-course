@@ -1,4 +1,5 @@
-// Complete EN/KZ versions of objectives, theory and summary for modules 7–8.
+import translated9 from './lesson-translations-module-09.js';
+// Complete EN/KZ versions of objectives, theory and summary for modules 7–9.
 // RU remains the preserved source supplied by completeModule.
 export const lessonTranslations={
 7:{
@@ -66,5 +67,6 @@ theory:[
 {h:'10. Физиологиялық бағалау әдістері',p:'Эхокардиография көлемдерді, лақтыру фракциясын және қан ағысына қатысты көрсеткіштерді бағалауға мүмкіндік береді. Жүректің минуттық көлемін бағалаудың әр әдісінің өз шектеулері бар. ЖМК-ні СК × ЖСЖ арқылы есептеу — оқу моделі; ол өздігінен клиникалық диагноз қоймайды.'}
 ],
 summary:['ЖМК = СК × ЖСЖ.','СК = СДК − ССК; ЛФ = СК/СДК × 100%.','Алдын ала жүктеме мен Франк–Старлинг механизмі толуды қанды айдаумен байланыстырады.','Кейінгі жүктеме мен жиырылғыштық соңғы систолалық көлемге әсер етеді.','Өте жоғары ЖСЖ кезінде диастолалық толудың шектелуі минуттық көлемді шектеуі мүмкін.']
-}}
+}},
+9:translated9
 };
