@@ -1,0 +1,231 @@
+[
+  {
+    "id": "openstax",
+    "title": "OpenStax — Anatomy and Physiology 2e",
+    "type": {
+      "RU": "Учебник · EN",
+      "EN": "Textbook · EN",
+      "KZ": "Оқулық · EN"
+    },
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-introduction",
+    "modules": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "purpose": {
+      "RU": "Повторите строение сердца и сопоставьте цели главы со своими результатами обучения.",
+      "EN": "Review heart anatomy and compare the chapter objectives with your learning outcomes.",
+      "KZ": "Жүрек құрылысын қайталап, тарау мақсаттарын оқу нәтижелеріңізбен салыстырыңыз."
+    },
+    "checked": "2026-12-23"
+  },
+  {
+    "id": "cv-route",
+    "title": "Richard E. Klabunde — CV Physiology: Guided Learning",
+    "type": {
+      "RU": "Авторский учебный ресурс · EN",
+      "EN": "Author’s teaching resource · EN",
+      "KZ": "Авторлық оқу ресурсы · EN"
+    },
+    "url": "https://cvphysiology.com/tutorials",
+    "modules": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25
+    ],
+    "purpose": {
+      "RU": "Используйте последовательный маршрут по нормальной физиологии перед переходом к патофизиологии.",
+      "EN": "Follow the normal physiology pathway before studying pathophysiology.",
+      "KZ": "Патофизиологияға көшпес бұрын қалыпты физиологияны ретімен оқыңыз."
+    },
+    "checked": "2026-12-23"
+  },
+  {
+    "id": "cv-electro",
+    "title": "CV Physiology — Cardiac Electrophysiology",
+    "type": {
+      "RU": "Тематическое чтение · EN",
+      "EN": "Topic reading · EN",
+      "KZ": "Тақырыптық оқу · EN"
+    },
+    "url": "https://cvphysiology.com/tutorials/tutorial-cardiac-electrophysiology-rev2011",
+    "modules": [
+      3,
+      4,
+      5,
+      6
+    ],
+    "purpose": {
+      "RU": "Сопоставьте ионные токи, автоматизм и проведение с моделью своего модуля.",
+      "EN": "Relate ionic currents, automaticity and conduction to the model in your module.",
+      "KZ": "Иондық токтарды, автоматияны және өткізуді модуль моделіне сәйкестендіріңіз."
+    },
+    "checked": "2026-12-23"
+  },
+  {
+    "id": "cv-ecg",
+    "title": "CV Physiology — Electrocardiogram",
+    "type": {
+      "RU": "Тематическое чтение · EN",
+      "EN": "Topic reading · EN",
+      "KZ": "Тақырыптық оқу · EN"
+    },
+    "url": "https://cvphysiology.com/tutorials/tutorial-ecg",
+    "modules": [
+      9
+    ],
+    "purpose": {
+      "RU": "Свяжите электрический вектор с полярностью отведения; отделяйте электрические события от механических.",
+      "EN": "Relate the electrical vector to lead polarity; distinguish electrical from mechanical events.",
+      "KZ": "Электр векторын тіркеме полярлығымен байланыстырып, электрлік және механикалық оқиғаларды ажыратыңыз."
+    },
+    "checked": "2026-12-23"
+  },
+  {
+    "id": "cv-pump",
+    "title": "CV Physiology — Cardiac Function",
+    "type": {
+      "RU": "Тематическое чтение · EN",
+      "EN": "Topic reading · EN",
+      "KZ": "Тақырыптық оқу · EN"
+    },
+    "url": "https://cvphysiology.com/tutorials/tutorial-cardiac-function-rev2011",
+    "modules": [
+      7,
+      8,
+      10,
+      11,
+      16,
+      17
+    ],
+    "purpose": {
+      "RU": "Сопоставьте сердечный цикл, преднагрузку, постнагрузку и сократимость.",
+      "EN": "Connect the cardiac cycle with preload, afterload and contractility.",
+      "KZ": "Жүрек циклін алдынғы жүктемемен, кейінгі жүктемемен және жиырылғыштықпен байланыстырыңыз."
+    },
+    "checked": "2026-12-23"
+  },
+  {
+    "id": "cv-pressure",
+    "title": "CV Physiology — Blood Pressure Regulation",
+    "type": {
+      "RU": "Тематическое чтение · EN",
+      "EN": "Topic reading · EN",
+      "KZ": "Тақырыптық оқу · EN"
+    },
+    "url": "https://cvphysiology.com/tutorials/tutorial-blood-pressure-rev2011",
+    "modules": [
+      14,
+      18,
+      19,
+      20,
+      24
+    ],
+    "purpose": {
+      "RU": "Различайте быстрые рефлекторные и длительные механизмы поддержания давления.",
+      "EN": "Distinguish rapid reflex responses from long-term blood pressure regulation.",
+      "KZ": "Қысымды реттеудің жылдам рефлекстік және ұзақ мерзімді механизмдерін ажыратыңыз."
+    },
+    "checked": "2026-12-23"
+  },
+  {
+    "id": "cv-flow",
+    "title": "CV Physiology — Hemodynamics",
+    "type": {
+      "RU": "Тематическое чтение · EN",
+      "EN": "Topic reading · EN",
+      "KZ": "Тақырыптық оқу · EN"
+    },
+    "url": "https://cvphysiology.com/tutorials/tutorial-hemodynamics-rev2011",
+    "modules": [
+      12,
+      13,
+      15,
+      16
+    ],
+    "purpose": {
+      "RU": "Проверяйте единицы измерения и условия применимости связи потока, градиента давления и сопротивления.",
+      "EN": "Check units and assumptions when relating flow, pressure gradient and resistance.",
+      "KZ": "Ағын, қысым айырмасы және кедергі байланысын қолданғанда өлшем бірліктері мен шарттарын тексеріңіз."
+    },
+    "checked": "2026-12-23"
+  },
+  {
+    "id": "cv-regional",
+    "title": "CV Physiology — Blood Flow Regulation",
+    "type": {
+      "RU": "Тематическое чтение · EN",
+      "EN": "Topic reading · EN",
+      "KZ": "Тақырыптық оқу · EN"
+    },
+    "url": "https://cvphysiology.com/tutorials/tutorial-blood-flow-rev2011",
+    "modules": [
+      19,
+      21,
+      22,
+      23,
+      24,
+      25
+    ],
+    "purpose": {
+      "RU": "Сравните местные механизмы регуляции кровотока в разных органах.",
+      "EN": "Compare local blood flow regulation across organs.",
+      "KZ": "Әртүрлі мүшелердегі қан ағымын жергілікті реттеу механизмдерін салыстырыңыз."
+    },
+    "checked": "2026-12-23"
+  },
+  {
+    "id": "msd",
+    "title": "MSD Manual Professional — Cardiovascular Tests and Procedures",
+    "type": {
+      "RU": "Клинический справочник · EN",
+      "EN": "Clinical reference · EN",
+      "KZ": "Клиникалық анықтамалық · EN"
+    },
+    "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/cardiovascular-tests-and-procedures/overview-of-cardiovascular-tests-and-procedures",
+    "modules": [
+      9,
+      10,
+      11,
+      21,
+      25
+    ],
+    "purpose": {
+      "RU": "Уточняйте, какой метод исследует анатомию, электрическую активность или насосную функцию.",
+      "EN": "Identify which methods assess anatomy, electrical activity or pump function.",
+      "KZ": "Қай әдіс анатомияны, электрлік белсенділікті немесе сорғылық қызметті зерттейтінін анықтаңыз."
+    },
+    "checked": "2026-12-23"
+  }
+]

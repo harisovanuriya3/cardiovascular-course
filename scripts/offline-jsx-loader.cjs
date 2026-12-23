@@ -1,0 +1,3 @@
+const swc=require("next/dist/build/swc");
+const fs=require("fs"),path=require("path");
+module.exports=function(source){const done=this.async();swc.transform(source,{filename:this.resourcePath,jsc:{parser:{syntax:"ecmascript",jsx:true},transform:{react:{runtime:"automatic",development:false}},target:"es2020"},module:{type:"es6"}}).then(result=>{const code=result.code.replace(/(["'])(\/assets\/[^"'\n]+)\1/g,(all,quote,asset)=>fs.existsSync(path.join(process.cwd(),"public",asset))&&fs.statSync(path.join(process.cwd(),"public",asset)).isFile()?`globalThis.__CARDIO_ASSET__(${JSON.stringify(asset)})`:all);done(null,code)},done)};

@@ -1,0 +1,23 @@
+{
+  "baseline": "bcb63d3c611d83fb96a1440b81716dda43d91d50",
+  "patientsPreserved": 25,
+  "patientStepsPreserved": 150,
+  "theoryBlocksPreserved": 335,
+  "theoryBlocksUnchanged": 334,
+  "theoryBlocksCorrected": 1,
+  "protectedFilesByteIdentical": [
+    "app/StudyTimer.jsx",
+    "app/lecturer-video.jsx",
+    "app/module-six-interactive.jsx",
+    "app/widgets.jsx",
+    "data/avatar-guide.js",
+    "public/assets/lecturer/author-motion-r716.mp4",
+    "public/assets/lecturer/author-welcome-poster-1-r716.jpg",
+    "public/assets/lecturer/kharissova-full-photo-neutral-r712.webp",
+    "public/assets/lecturer/kharissova-video-full-r69.mp4",
+    "public/assets/lecturer/kharissova-video-full-r69.webp",
+    "public/assets/lecturer/kharissova-video-theory-r69.mp4",
+    "public/assets/lecturer/kharissova-video-theory-r69.webp"
+  ],
+  "originalCaseBanksRetainedInSource": true
+}

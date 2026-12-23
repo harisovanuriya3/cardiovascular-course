@@ -14,7 +14,9 @@
     "audit:anatomy": "node scripts/audit-anatomy-r3.mjs",
     "audit:models": "node scripts/audit-models-cp6.mjs",
     "audit:release": "node scripts/release-readiness-r3.mjs",
-    "release:check": "node scripts/release-readiness-r3.mjs --strict"
+    "release:check": "node scripts/release-readiness-r3.mjs --strict",
+    "build:offline": "node scripts/build-offline.cjs",
+    "test:offline": "node scripts/test-offline.cjs"
   },
   "dependencies": {
     "next": "^15.5.0",
@@ -24,5 +26,8 @@
   "type": "module",
   "overrides": {
     "postcss": "8.5.35"
+  },
+  "devDependencies": {
+    "jsdom": "31.3.0"
   }
 }
