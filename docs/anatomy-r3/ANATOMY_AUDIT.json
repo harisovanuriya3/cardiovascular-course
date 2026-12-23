@@ -1,0 +1,345 @@
+{
+  "checkpoint": "R3-CP5",
+  "uniqueIllustrations": 8,
+  "modulesWithReferences": 25,
+  "moduleSectionPlacements": 75,
+  "keyTerms": 54,
+  "captionLanguages": [
+    "RU",
+    "EN",
+    "KZ"
+  ],
+  "embeddedFigureLabelLanguage": "EN",
+  "bundledLocally": true,
+  "externalImageRequestsRequired": false,
+  "scope": "Eight shared anatomical plates; not 25 unique organ atlases. Specialized brain, renal and hepatic anatomical plates remain pending.",
+  "files": [
+    {
+      "id": "heart-internal",
+      "bytes": 136834,
+      "sha256": "293a15fc5921c97f7d9684f1c01cecd18a365bef064040617999fc5bce8a26b0"
+    },
+    {
+      "id": "heart-surface",
+      "bytes": 190988,
+      "sha256": "d3c141c3aaf9a749f3333c8d5fafd264516c175f4de1e8a8c719989d12c39f66"
+    },
+    {
+      "id": "heart-wall",
+      "bytes": 65957,
+      "sha256": "284edc75e04034595139385e8a1a2e513df4f55e5ba1b20867abae4e4ca26cca"
+    },
+    {
+      "id": "heart-valves",
+      "bytes": 149160,
+      "sha256": "a3a2862c70b04360fac8d39a2b14db036a4c3dbc416885005d1a4dd527c20c57"
+    },
+    {
+      "id": "coronary-vessels",
+      "bytes": 136668,
+      "sha256": "45b9ed63a93d7b2a20ebf55304e8ba33d81af4c7129fb513bfbea106507cd3f0"
+    },
+    {
+      "id": "conduction-system",
+      "bytes": 131598,
+      "sha256": "8af4b47a56917b29c057ee70f5bb4ae553b2d7d8e85467d6f33f31f7b9865a02"
+    },
+    {
+      "id": "vessel-wall",
+      "bytes": 447213,
+      "sha256": "80624ccc2b52861ded8f2ad2a4c71a97b694b6faa1a0b7da8892dfc90d810d25"
+    },
+    {
+      "id": "capillary-types",
+      "bytes": 56668,
+      "sha256": "a729b5fbd697ae880902277b4bff2825b29a0a3a18d555b5a024fd3455cc38bf"
+    }
+  ],
+  "rows": [
+    {
+      "module": 1,
+      "plates": [
+        "heart-internal",
+        "heart-surface"
+      ],
+      "sections": [
+        3,
+        6,
+        13
+      ]
+    },
+    {
+      "module": 2,
+      "plates": [
+        "heart-internal",
+        "heart-surface",
+        "heart-wall",
+        "heart-valves"
+      ],
+      "sections": [
+        3,
+        6,
+        13
+      ]
+    },
+    {
+      "module": 3,
+      "plates": [
+        "heart-wall"
+      ],
+      "sections": [
+        3,
+        6,
+        13
+      ]
+    },
+    {
+      "module": 4,
+      "plates": [
+        "heart-wall"
+      ],
+      "sections": [
+        3,
+        6,
+        13
+      ]
+    },
+    {
+      "module": 5,
+      "plates": [
+        "conduction-system"
+      ],
+      "sections": [
+        3,
+        6,
+        13
+      ]
+    },
+    {
+      "module": 6,
+      "plates": [
+        "heart-wall",
+        "heart-valves"
+      ],
+      "sections": [
+        3,
+        6,
+        13
+      ]
+    },
+    {
+      "module": 7,
+      "plates": [
+        "heart-valves",
+        "heart-internal"
+      ],
+      "sections": [
+        3,
+        6,
+        13
+      ]
+    },
+    {
+      "module": 8,
+      "plates": [
+        "heart-internal"
+      ],
+      "sections": [
+        3,
+        6,
+        13
+      ]
+    },
+    {
+      "module": 9,
+      "plates": [
+        "conduction-system"
+      ],
+      "sections": [
+        3,
+        6,
+        13
+      ]
+    },
+    {
+      "module": 10,
+      "plates": [
+        "heart-valves",
+        "heart-surface"
+      ],
+      "sections": [
+        3,
+        6,
+        13
+      ]
+    },
+    {
+      "module": 11,
+      "plates": [
+        "heart-internal",
+        "heart-valves"
+      ],
+      "sections": [
+        3,
+        6,
+        13
+      ]
+    },
+    {
+      "module": 12,
+      "plates": [
+        "vessel-wall",
+        "capillary-types"
+      ],
+      "sections": [
+        3,
+        6,
+        13
+      ]
+    },
+    {
+      "module": 13,
+      "plates": [
+        "vessel-wall"
+      ],
+      "sections": [
+        3,
+        6,
+        13
+      ]
+    },
+    {
+      "module": 14,
+      "plates": [
+        "vessel-wall"
+      ],
+      "sections": [
+        3,
+        6,
+        13
+      ]
+    },
+    {
+      "module": 15,
+      "plates": [
+        "capillary-types"
+      ],
+      "sections": [
+        3,
+        6,
+        13
+      ]
+    },
+    {
+      "module": 16,
+      "plates": [
+        "vessel-wall"
+      ],
+      "sections": [
+        3,
+        6,
+        13
+      ]
+    },
+    {
+      "module": 17,
+      "plates": [
+        "heart-internal"
+      ],
+      "sections": [
+        3,
+        6,
+        13
+      ]
+    },
+    {
+      "module": 18,
+      "plates": [
+        "conduction-system"
+      ],
+      "sections": [
+        3,
+        6,
+        13
+      ]
+    },
+    {
+      "module": 19,
+      "plates": [
+        "vessel-wall"
+      ],
+      "sections": [
+        3,
+        6,
+        13
+      ]
+    },
+    {
+      "module": 20,
+      "plates": [
+        "vessel-wall"
+      ],
+      "sections": [
+        3,
+        6,
+        13
+      ]
+    },
+    {
+      "module": 21,
+      "plates": [
+        "coronary-vessels"
+      ],
+      "sections": [
+        3,
+        6,
+        13
+      ]
+    },
+    {
+      "module": 22,
+      "plates": [
+        "capillary-types"
+      ],
+      "sections": [
+        3,
+        6,
+        13
+      ]
+    },
+    {
+      "module": 23,
+      "plates": [
+        "capillary-types"
+      ],
+      "sections": [
+        3,
+        6,
+        13
+      ]
+    },
+    {
+      "module": 24,
+      "plates": [
+        "vessel-wall"
+      ],
+      "sections": [
+        3,
+        6,
+        13
+      ]
+    },
+    {
+      "module": 25,
+      "plates": [
+        "heart-internal",
+        "vessel-wall"
+      ],
+      "sections": [
+        3,
+        6,
+        13
+      ]
+    }
+  ]
+}
