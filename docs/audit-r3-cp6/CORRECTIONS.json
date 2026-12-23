@@ -1,0 +1,50 @@
+[
+  {
+    "id": "S01",
+    "module": 11,
+    "file": "data/module-eleven.js",
+    "issue": "Area \u00d7 VTI was named volumetric flow; its dimensions are volume per beat.",
+    "fix": "Corrected theory paragraph with cm\u00b2 \u00d7 cm = cm\u00b3 and explicit CO conversion.",
+    "evidence": "THEORY_CORRECTIONS.json; ASE/EACVI 2017 LVOT SV method."
+  },
+  {
+    "id": "S02",
+    "module": 8,
+    "file": "app/pump-lab.jsx",
+    "issue": "Displayed numeric multiplication omitted explicit /1000 for mL\u2192L.",
+    "fix": "Display now shows (SV \u00d7 HR)/1000; pure tested pump calculation supplies values.",
+    "evidence": "MODEL_RESULTS.json, pump group."
+  },
+  {
+    "id": "S03",
+    "module": 25,
+    "file": "app/integrative-lab.jsx",
+    "issue": "Displayed DO2 formula omitted factor 10 for CO in L/min and CaO2 in mL/dL; actual computation already included it.",
+    "fix": "Made factor 10 explicit; numerical output unchanged.",
+    "evidence": "MODEL_RESULTS.json, integrative group."
+  },
+  {
+    "id": "S04",
+    "module": 22,
+    "file": "app/lesson/[module]/[section]/page.jsx",
+    "issue": "Media description promised autoregulation despite the lab explicitly not modeling feedback or a plateau.",
+    "fix": "Description now identifies isolated perfusion gradients and states that autoregulatory feedback/plateau are not computed.",
+    "evidence": "Actual formula and explanatory text in app/brain-kidney-lab.jsx."
+  },
+  {
+    "id": "T01",
+    "module": 22,
+    "file": "data/module-twenty-two.js",
+    "issue": "Incorrect source section URL returned HTTP 404.",
+    "fix": "Replaced with official 25.5 Physiology of Urine Formation, verified HTTP 200.",
+    "evidence": "REFERENCE_CORRECTIONS.json and REFERENCE_HTTP.json."
+  },
+  {
+    "id": "E01",
+    "module": 11,
+    "file": "app/echo-lab.jsx",
+    "issue": "Pedagogical enhancement, not a newly corrected numeric error.",
+    "fix": "Display now relates angle-projected VTI to the corresponding uncorrected stroke-volume estimate; inputs and calculations tested through shared pure function.",
+    "evidence": "MODEL_RESULTS.json, Doppler group."
+  }
+]

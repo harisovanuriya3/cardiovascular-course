@@ -1,0 +1,10 @@
+{
+  "checkpoint": "R3-CP6",
+  "atlasStatus": 200,
+  "atlasIllustrations": 8,
+  "bundledImagesServedIntact": 8,
+  "moduleSectionPlacements": 75,
+  "homeLinkPresent": true,
+  "errors": 0,
+  "interactionTest": "Not performed: Chromium binary unavailable; HTTP and source/data checks only."
+}

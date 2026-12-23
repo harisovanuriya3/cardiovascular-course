@@ -1,0 +1,8 @@
+{
+  "date": "2026-12-23",
+  "command": "/usr/bin/chromium --version",
+  "exitCode": 127,
+  "stderr": "/usr/bin/chromium: 9: [: 5225697280: unexpected operator\n/usr/bin/chromium: 153: exec: /usr/lib/chromium/chromium: not found\n",
+  "status": "BLOCKED",
+  "scope": "Interactive browser execution and device speech playback were not verified."
+}

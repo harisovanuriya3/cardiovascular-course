@@ -1,4 +1,14 @@
 // Deterministic teaching models. No patient measurements or diagnostic claims.
+export function pumpTeachingValues(hr,edv,esv){
+ if(![hr,edv,esv].every(Number.isFinite)||hr<=0||edv<=0||esv<0||esv>edv)throw new RangeError('Invalid pump inputs');
+ const sv=edv-esv;return {sv,co:sv*hr/1000,ef:100*sv/edv};
+}
+export function dopplerTeachingValues(edv,esv,diameter,vti,angle){
+ const {sv,ef}=pumpTeachingValues(60,edv,esv);
+ if(![diameter,vti,angle].every(Number.isFinite)||diameter<=0||vti<0||angle<0||angle>90)throw new RangeError('Invalid Doppler inputs');
+ const area=Math.PI*diameter*diameter/4,projectedVti=angle===90?0:vti*Math.cos(angle*Math.PI/180);
+ return {sv,ef,area,theoreticalStrokeVolume:area*vti,projectedVti,projectedStrokeVolume:area*projectedVti};
+}
 export function ecgPaperMetrics(hr,speed){
  if(!Number.isFinite(hr)||hr<=0||![25,50].includes(speed))throw new RangeError('Invalid ECG calibration');
  const rr=60/hr,pixelsPerMm=10,pixelsPerSecond=speed*pixelsPerMm;

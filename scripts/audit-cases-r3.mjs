@@ -79,7 +79,7 @@ for(const [i,name] of words.entries()){
  activeCases+=cases.length;remainingTestDerivedCases+=count;remainingByModule.push({module:i+1,remainingTestDerivedCases:count});
 }
 assert.equal(activeCases,500);
-const result={checkpoint:'R3-CP4',newCases:added,retainedCasesTranslated:retained,rewrittenCases:rewritten,trilingualCases:records,localizedCaseVersions:records*3,activeCases,quantitativeCaseShortfalls:0,remainingTestDerivedCases,remainingByModule,translatedText,fullCourseTranslationComplete:false,rows};
+const result={checkpoint:'R3-CP6',newCases:added,retainedCasesTranslated:retained,rewrittenCases:rewritten,trilingualCases:records,localizedCaseVersions:records*3,activeCases,quantitativeCaseShortfalls:0,remainingTestDerivedCases,remainingByModule,translatedText,fullCourseTranslationComplete:false,rows};
 fs.mkdirSync('docs/content-r3',{recursive:true});
 fs.writeFileSync('docs/content-r3/CASE_AUDIT.json',JSON.stringify(result,null,2)+'\n');
 console.log(JSON.stringify(result,null,2));

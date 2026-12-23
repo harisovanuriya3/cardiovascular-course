@@ -1,0 +1,72 @@
+{
+  "checkpoint": "R3-CP6",
+  "groups": 16,
+  "passed": true,
+  "cases": [
+    {
+      "name": "Pump: volume balance, EF and mL→L conversion",
+      "status": "PASS"
+    },
+    {
+      "name": "Doppler: diameter-squared error and angle projection",
+      "status": "PASS"
+    },
+    {
+      "name": "Hemodynamics: radius, viscosity and parallel paths",
+      "status": "PASS"
+    },
+    {
+      "name": "Vascular network: equivalent resistance",
+      "status": "PASS"
+    },
+    {
+      "name": "Microcirculation: revised Starling directions and lymph balance",
+      "status": "PASS"
+    },
+    {
+      "name": "Venous return: pressure gradient and finite forward-flow clamp",
+      "status": "PASS"
+    },
+    {
+      "name": "Endothelial model: mediator directions",
+      "status": "PASS"
+    },
+    {
+      "name": "Baroreflex: pressure rise reduces sympathetic drive and HR",
+      "status": "PASS"
+    },
+    {
+      "name": "Pressure regulation: baro afferents, renal salt balance",
+      "status": "PASS"
+    },
+    {
+      "name": "Brain/kidney: gradient and isolated CO2/afferent influences",
+      "status": "PASS"
+    },
+    {
+      "name": "Regional model: pulmonary hypoxia, hepatic compensation and heat",
+      "status": "PASS"
+    },
+    {
+      "name": "Adaptation: exercise and orthostatic filling changes",
+      "status": "PASS"
+    },
+    {
+      "name": "Intrinsic regulation: preload and load-limited model index",
+      "status": "PASS"
+    },
+    {
+      "name": "Integrative: CO, MAP, oxygen content and 10 dL/L",
+      "status": "PASS"
+    },
+    {
+      "name": "Arterial pressure: pulse and mean pressure arithmetic",
+      "status": "PASS"
+    },
+    {
+      "name": "Cycle lab: stroke-volume identity independent of rate",
+      "status": "PASS"
+    }
+  ],
+  "scope": "Actual calculation prefixes and pure model functions; qualitative assumptions remain educational, not validated patient simulators. Existing ECG/coronary/cardiac-cycle regressions run separately."
+}

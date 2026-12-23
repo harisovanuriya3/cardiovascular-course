@@ -1,0 +1,27 @@
+{
+  "releaseReady": false,
+  "blockers": [
+    {
+      "type": "case_repetition",
+      "remaining": 280
+    },
+    {
+      "type": "case_translation",
+      "remaining": 300
+    },
+    {
+      "type": "translation_gaps_by_category",
+      "moduleLanguageCategories": 562
+    },
+    {
+      "type": "interactive_browser_audit",
+      "status": "BLOCKED",
+      "reason": "Chromium launcher has no browser executable in this environment."
+    },
+    {
+      "type": "exhaustive_scientific_source_review",
+      "status": "PENDING",
+      "reason": "500 question/key pairs plausibility-reviewed; not every theory sentence, distractor and localized text independently revalidated against primary sources."
+    }
+  ]
+}

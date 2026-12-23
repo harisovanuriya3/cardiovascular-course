@@ -1,0 +1,110 @@
+[
+  {
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-introduction",
+    "status": 200,
+    "result": "available",
+    "error": ""
+  },
+  {
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-introduction",
+    "status": 200,
+    "result": "available",
+    "error": ""
+  },
+  {
+    "url": "https://www.elsevier.com/",
+    "status": 403,
+    "result": "access_restricted_or_unconfirmed",
+    "error": ""
+  },
+  {
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-2-blood-flow-blood-pressure-and-resistance",
+    "status": 200,
+    "result": "available",
+    "error": ""
+  },
+  {
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy",
+    "status": 200,
+    "result": "available",
+    "error": ""
+  },
+  {
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-2-cardiac-muscle-and-electrical-activity",
+    "status": 200,
+    "result": "available",
+    "error": ""
+  },
+  {
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-3-cardiac-cycle",
+    "status": 200,
+    "result": "available",
+    "error": ""
+  },
+  {
+    "url": "https://www.elsevier.com/books/guyton-and-hall-textbook-of-medical-physiology/hall/978-0-323-59712-8",
+    "status": 403,
+    "result": "access_restricted_or_unconfirmed",
+    "error": ""
+  },
+  {
+    "url": "/lesson/10/12",
+    "status": 0,
+    "result": "access_restricted_or_unconfirmed",
+    "error": "curl: (3) URL rejected: No host part in the URL\n"
+  },
+  {
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-1-structure-and-function-of-blood-vessels",
+    "status": 200,
+    "result": "available",
+    "error": ""
+  },
+  {
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-3-capillary-exchange",
+    "status": 200,
+    "result": "available",
+    "error": ""
+  },
+  {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6341886/",
+    "status": 203,
+    "result": "available",
+    "error": ""
+  },
+  {
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-4-homeostatic-regulation-of-the-vascular-system",
+    "status": 200,
+    "result": "available",
+    "error": ""
+  },
+  {
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK551627/",
+    "status": 200,
+    "result": "available",
+    "error": ""
+  },
+  {
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK470410/",
+    "status": 200,
+    "result": "available",
+    "error": ""
+  },
+  {
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-4-physiology-of-urine-formation-glomerular-filtration",
+    "status": 404,
+    "result": "review_required",
+    "error": ""
+  },
+  {
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-6-accessory-organs-in-digestion-the-liver-pancreas-and-gallbladder",
+    "status": 200,
+    "result": "available",
+    "error": ""
+  },
+  {
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-4-cardiac-physiology",
+    "status": 200,
+    "result": "available",
+    "error": ""
+  }
+]

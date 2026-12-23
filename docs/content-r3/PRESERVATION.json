@@ -3,6 +3,8 @@
   "patientsPreserved": 25,
   "patientStepsPreserved": 150,
   "theoryBlocksPreserved": 335,
+  "theoryBlocksUnchanged": 334,
+  "theoryBlocksCorrected": 1,
   "protectedFilesByteIdentical": [
     "app/StudyTimer.jsx",
     "app/lecturer-video.jsx",
