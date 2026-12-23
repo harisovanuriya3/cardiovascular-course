@@ -9,7 +9,7 @@ const oldImport=async f=>Object.values(await import('data:text/javascript;base64
 const oldComplete=await oldImport('data/audit-supplements.js');
 const hash=s=>createHash('sha256').update(s).digest('hex');
 const words=['one','two','three','four','five','six','seven','eight','nine','ten','eleven','twelve','thirteen','fourteen','fifteen','sixteen','seventeen','eighteen','nineteen','twenty','twenty-one','twenty-two','twenty-three','twenty-four','twenty-five'];
-const corrections=JSON.parse(fs.readFileSync('docs/audit-r3-cp6/THEORY_CORRECTIONS.json'));
+const corrections=['docs/audit-r3-cp6/THEORY_CORRECTIONS.json','docs/audit-r3-cp9/THEORY_CORRECTIONS.json'].flatMap(file=>JSON.parse(fs.readFileSync(file))); 
 let patients=0,steps=0,theory=0,corrected=0;
 for(const [i,name] of words.entries()){
  const path='data/module-'+name+'.js',before=oldComplete(await oldImport(path),i+1),after=completeModule(Object.values(await import('../'+path))[0],i+1);
