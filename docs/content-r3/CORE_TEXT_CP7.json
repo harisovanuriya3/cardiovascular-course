@@ -1,0 +1,14 @@
+{
+  "module": 11,
+  "reason": "Clarify volume per beat versus volume per minute consistently with the theory correction in CP6; no theory block changed here.",
+  "changes": [
+    {
+      "old": "Рассчитывать УО, ФВ, поток по VTI в учебной модели.",
+      "new": "Рассчитывать УО, ФВ и МОК по объёмам и VTI в учебной модели."
+    },
+    {
+      "old": "Площадь × VTI даёт учебную оценку объёма потока.",
+      "new": "Площадь LVOT × VTI даёт учебную оценку объёма крови за один выброс."
+    }
+  ]
+}

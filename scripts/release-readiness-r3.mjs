@@ -1,6 +1,6 @@
 import fs from 'node:fs';
 const bank=JSON.parse(fs.readFileSync('docs/content-r3/CASE_AUDIT.json'));
-const coverage=JSON.parse(fs.readFileSync('docs/content-r3/LANGUAGE_COVERAGE_CP6.json'));
+const coverage=JSON.parse(fs.readFileSync('docs/content-r3/LANGUAGE_COVERAGE_CP7.json'));
 const blockers=[];
 if(bank.remainingTestDerivedCases)blockers.push({type:'case_repetition',remaining:bank.remainingTestDerivedCases});
 if(bank.trilingualCases<bank.activeCases)blockers.push({type:'case_translation',remaining:bank.activeCases-bank.trilingualCases});
@@ -9,7 +9,7 @@ for(const row of coverage.rows)for(const language of ['EN','KZ'])for(const [cate
 if(incomplete.length)blockers.push({type:'translation_gaps_by_category',moduleLanguageCategories:incomplete.length});
 blockers.push({type:'interactive_browser_audit',status:'BLOCKED',reason:'Chromium launcher has no browser executable in this environment.'});
 blockers.push({type:'exhaustive_scientific_source_review',status:'PENDING',reason:'500 question/key pairs plausibility-reviewed; not every theory sentence, distractor and localized text independently revalidated against primary sources.'});
-const result={checkpoint:'R3-CP6',releaseReady:false,blockers,incompleteTranslations:incomplete,publicationAuthorized:false};
-fs.writeFileSync('docs/audit-r3-cp6/RELEASE_READINESS.json',JSON.stringify(result,null,2)+'\n');
+const result={checkpoint:'R3-CP7',releaseReady:false,blockers,incompleteTranslations:incomplete,publicationAuthorized:false};
+fs.writeFileSync('docs/content-r3/RELEASE_READINESS_CP7.json',JSON.stringify(result,null,2)+'\n');
 console.log(JSON.stringify({releaseReady:false,blockers},null,2));
 if(process.argv.includes('--strict'))process.exitCode=1;

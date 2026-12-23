@@ -1,13 +1,13 @@
 {
-  "checkpoint": "R3-CP6",
+  "checkpoint": "R3-CP7",
   "newCases": 78,
   "retainedCasesTranslated": 22,
-  "rewrittenCases": 100,
-  "trilingualCases": 200,
-  "localizedCaseVersions": 600,
+  "rewrittenCases": 140,
+  "trilingualCases": 240,
+  "localizedCaseVersions": 720,
   "activeCases": 500,
   "quantitativeCaseShortfalls": 0,
-  "remainingTestDerivedCases": 280,
+  "remainingTestDerivedCases": 240,
   "remainingByModule": [
     {
       "module": 1,
@@ -51,11 +51,11 @@
     },
     {
       "module": 11,
-      "remainingTestDerivedCases": 20
+      "remainingTestDerivedCases": 0
     },
     {
       "module": 12,
-      "remainingTestDerivedCases": 20
+      "remainingTestDerivedCases": 0
     },
     {
       "module": 13,
@@ -148,6 +148,20 @@
     },
     {
       "module": 9,
+      "language": "KZ",
+      "theoryBlocks": 12,
+      "objectives": 5,
+      "summaryItems": 5
+    },
+    {
+      "module": 11,
+      "language": "EN",
+      "theoryBlocks": 12,
+      "objectives": 5,
+      "summaryItems": 5
+    },
+    {
+      "module": 11,
       "language": "KZ",
       "theoryBlocks": 12,
       "objectives": 5,
@@ -246,6 +260,28 @@
     },
     {
       "module": 10,
+      "activeCases": 20,
+      "languages": [
+        "RU",
+        "EN",
+        "KZ"
+      ],
+      "newCases": 0,
+      "rewrittenCases": 20
+    },
+    {
+      "module": 11,
+      "activeCases": 20,
+      "languages": [
+        "RU",
+        "EN",
+        "KZ"
+      ],
+      "newCases": 0,
+      "rewrittenCases": 20
+    },
+    {
+      "module": 12,
       "activeCases": 20,
       "languages": [
         "RU",

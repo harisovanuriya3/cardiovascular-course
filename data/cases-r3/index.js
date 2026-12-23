@@ -3,6 +3,8 @@ import reworked7 from './module-07.js';
 import reworked8 from './module-08.js';
 import reworked9 from './module-09.js';
 import reworked10 from './module-10.js';
+import reworked11 from './module-11.js';
+import reworked12 from './module-12.js';
 import {moduleOne} from '../module-one.js';
 import {moduleTwo} from '../module-two.js';
 import {moduleThree} from '../module-three.js';
@@ -25,7 +27,7 @@ const foundationModules=Object.fromEntries(originals.map((source,index)=>{
  });
  return [module,[...retained,...additions[index].map(x=>({...x,origin:'authored-r3'}))]];
 }));
-export const localizedCaseModules={...foundationModules,7:reworked7.map(x=>({...x,origin:'rewritten-r3'})),8:reworked8.map(x=>({...x,origin:'rewritten-r3'})),9:reworked9.map(x=>({...x,origin:'rewritten-r3'})),10:reworked10.map(x=>({...x,origin:'rewritten-r3'})),23:reworked23.map(x=>({...x,origin:'rewritten-r3'}))};
+export const localizedCaseModules={...foundationModules,7:reworked7.map(x=>({...x,origin:'rewritten-r3'})),8:reworked8.map(x=>({...x,origin:'rewritten-r3'})),9:reworked9.map(x=>({...x,origin:'rewritten-r3'})),10:reworked10.map(x=>({...x,origin:'rewritten-r3'})),11:reworked11.map(x=>({...x,origin:'rewritten-r3'})),12:reworked12.map(x=>({...x,origin:'rewritten-r3'})),23:reworked23.map(x=>({...x,origin:'rewritten-r3'}))};
 export function casesForLanguage(module,language='RU'){
  const records=localizedCaseModules[module];
  return records?records.map(x=>localizedCase(x,language)):null;
