@@ -1,0 +1,3645 @@
+{
+  "checkpoint": "R3-CP9",
+  "coverageSource": "LANGUAGE_COVERAGE_CP9.json",
+  "offlineDOM": "docs/audit-r3-cp9/OFFLINE_DOM.json",
+  "releaseReady": false,
+  "blockers": [
+    {
+      "type": "case_repetition",
+      "remaining": 240
+    },
+    {
+      "type": "case_translation",
+      "remaining": 260
+    },
+    {
+      "type": "translation_gaps_by_category",
+      "moduleLanguageCategories": 516
+    },
+    {
+      "type": "interactive_browser_audit",
+      "status": "BLOCKED",
+      "reason": "Chromium launcher has no browser executable in this environment."
+    },
+    {
+      "type": "exhaustive_scientific_source_review",
+      "status": "PENDING",
+      "reason": "500 question/key pairs plausibility-reviewed; not every theory sentence, distractor and localized text independently revalidated against primary sources."
+    }
+  ],
+  "incompleteTranslations": [
+    {
+      "module": 1,
+      "language": "EN",
+      "category": "objectives",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 1,
+      "language": "EN",
+      "category": "pretest",
+      "available": 0,
+      "sourceItems": 3
+    },
+    {
+      "module": 1,
+      "language": "EN",
+      "category": "theory",
+      "available": 0,
+      "sourceItems": 7
+    },
+    {
+      "module": 1,
+      "language": "EN",
+      "category": "summary",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 1,
+      "language": "EN",
+      "category": "clinical",
+      "available": 0,
+      "sourceItems": 1
+    },
+    {
+      "module": 1,
+      "language": "EN",
+      "category": "practice",
+      "available": 0,
+      "sourceItems": 3
+    },
+    {
+      "module": 1,
+      "language": "EN",
+      "category": "tests",
+      "available": 0,
+      "sourceItems": 20
+    },
+    {
+      "module": 1,
+      "language": "EN",
+      "category": "questions",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 1,
+      "language": "EN",
+      "category": "patientSteps",
+      "available": 0,
+      "sourceItems": 6
+    },
+    {
+      "module": 1,
+      "language": "EN",
+      "category": "glossary",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 1,
+      "language": "EN",
+      "category": "progress",
+      "available": 0,
+      "sourceItems": 6
+    },
+    {
+      "module": 1,
+      "language": "KZ",
+      "category": "objectives",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 1,
+      "language": "KZ",
+      "category": "pretest",
+      "available": 0,
+      "sourceItems": 3
+    },
+    {
+      "module": 1,
+      "language": "KZ",
+      "category": "theory",
+      "available": 0,
+      "sourceItems": 7
+    },
+    {
+      "module": 1,
+      "language": "KZ",
+      "category": "summary",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 1,
+      "language": "KZ",
+      "category": "clinical",
+      "available": 0,
+      "sourceItems": 1
+    },
+    {
+      "module": 1,
+      "language": "KZ",
+      "category": "practice",
+      "available": 0,
+      "sourceItems": 3
+    },
+    {
+      "module": 1,
+      "language": "KZ",
+      "category": "tests",
+      "available": 0,
+      "sourceItems": 20
+    },
+    {
+      "module": 1,
+      "language": "KZ",
+      "category": "questions",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 1,
+      "language": "KZ",
+      "category": "patientSteps",
+      "available": 0,
+      "sourceItems": 6
+    },
+    {
+      "module": 1,
+      "language": "KZ",
+      "category": "glossary",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 1,
+      "language": "KZ",
+      "category": "progress",
+      "available": 0,
+      "sourceItems": 6
+    },
+    {
+      "module": 2,
+      "language": "EN",
+      "category": "objectives",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 2,
+      "language": "EN",
+      "category": "pretest",
+      "available": 0,
+      "sourceItems": 3
+    },
+    {
+      "module": 2,
+      "language": "EN",
+      "category": "theory",
+      "available": 0,
+      "sourceItems": 8
+    },
+    {
+      "module": 2,
+      "language": "EN",
+      "category": "summary",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 2,
+      "language": "EN",
+      "category": "clinical",
+      "available": 0,
+      "sourceItems": 1
+    },
+    {
+      "module": 2,
+      "language": "EN",
+      "category": "practice",
+      "available": 0,
+      "sourceItems": 3
+    },
+    {
+      "module": 2,
+      "language": "EN",
+      "category": "tests",
+      "available": 0,
+      "sourceItems": 20
+    },
+    {
+      "module": 2,
+      "language": "EN",
+      "category": "questions",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 2,
+      "language": "EN",
+      "category": "patientSteps",
+      "available": 0,
+      "sourceItems": 6
+    },
+    {
+      "module": 2,
+      "language": "EN",
+      "category": "glossary",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 2,
+      "language": "EN",
+      "category": "progress",
+      "available": 0,
+      "sourceItems": 6
+    },
+    {
+      "module": 2,
+      "language": "KZ",
+      "category": "objectives",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 2,
+      "language": "KZ",
+      "category": "pretest",
+      "available": 0,
+      "sourceItems": 3
+    },
+    {
+      "module": 2,
+      "language": "KZ",
+      "category": "theory",
+      "available": 0,
+      "sourceItems": 8
+    },
+    {
+      "module": 2,
+      "language": "KZ",
+      "category": "summary",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 2,
+      "language": "KZ",
+      "category": "clinical",
+      "available": 0,
+      "sourceItems": 1
+    },
+    {
+      "module": 2,
+      "language": "KZ",
+      "category": "practice",
+      "available": 0,
+      "sourceItems": 3
+    },
+    {
+      "module": 2,
+      "language": "KZ",
+      "category": "tests",
+      "available": 0,
+      "sourceItems": 20
+    },
+    {
+      "module": 2,
+      "language": "KZ",
+      "category": "questions",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 2,
+      "language": "KZ",
+      "category": "patientSteps",
+      "available": 0,
+      "sourceItems": 6
+    },
+    {
+      "module": 2,
+      "language": "KZ",
+      "category": "glossary",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 2,
+      "language": "KZ",
+      "category": "progress",
+      "available": 0,
+      "sourceItems": 6
+    },
+    {
+      "module": 3,
+      "language": "EN",
+      "category": "objectives",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 3,
+      "language": "EN",
+      "category": "pretest",
+      "available": 0,
+      "sourceItems": 3
+    },
+    {
+      "module": 3,
+      "language": "EN",
+      "category": "theory",
+      "available": 0,
+      "sourceItems": 8
+    },
+    {
+      "module": 3,
+      "language": "EN",
+      "category": "summary",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 3,
+      "language": "EN",
+      "category": "clinical",
+      "available": 0,
+      "sourceItems": 1
+    },
+    {
+      "module": 3,
+      "language": "EN",
+      "category": "practice",
+      "available": 0,
+      "sourceItems": 3
+    },
+    {
+      "module": 3,
+      "language": "EN",
+      "category": "tests",
+      "available": 0,
+      "sourceItems": 20
+    },
+    {
+      "module": 3,
+      "language": "EN",
+      "category": "questions",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 3,
+      "language": "EN",
+      "category": "patientSteps",
+      "available": 0,
+      "sourceItems": 6
+    },
+    {
+      "module": 3,
+      "language": "EN",
+      "category": "glossary",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 3,
+      "language": "EN",
+      "category": "progress",
+      "available": 0,
+      "sourceItems": 6
+    },
+    {
+      "module": 3,
+      "language": "KZ",
+      "category": "objectives",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 3,
+      "language": "KZ",
+      "category": "pretest",
+      "available": 0,
+      "sourceItems": 3
+    },
+    {
+      "module": 3,
+      "language": "KZ",
+      "category": "theory",
+      "available": 0,
+      "sourceItems": 8
+    },
+    {
+      "module": 3,
+      "language": "KZ",
+      "category": "summary",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 3,
+      "language": "KZ",
+      "category": "clinical",
+      "available": 0,
+      "sourceItems": 1
+    },
+    {
+      "module": 3,
+      "language": "KZ",
+      "category": "practice",
+      "available": 0,
+      "sourceItems": 3
+    },
+    {
+      "module": 3,
+      "language": "KZ",
+      "category": "tests",
+      "available": 0,
+      "sourceItems": 20
+    },
+    {
+      "module": 3,
+      "language": "KZ",
+      "category": "questions",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 3,
+      "language": "KZ",
+      "category": "patientSteps",
+      "available": 0,
+      "sourceItems": 6
+    },
+    {
+      "module": 3,
+      "language": "KZ",
+      "category": "glossary",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 3,
+      "language": "KZ",
+      "category": "progress",
+      "available": 0,
+      "sourceItems": 6
+    },
+    {
+      "module": 4,
+      "language": "EN",
+      "category": "objectives",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 4,
+      "language": "EN",
+      "category": "pretest",
+      "available": 0,
+      "sourceItems": 3
+    },
+    {
+      "module": 4,
+      "language": "EN",
+      "category": "theory",
+      "available": 0,
+      "sourceItems": 8
+    },
+    {
+      "module": 4,
+      "language": "EN",
+      "category": "summary",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 4,
+      "language": "EN",
+      "category": "clinical",
+      "available": 0,
+      "sourceItems": 1
+    },
+    {
+      "module": 4,
+      "language": "EN",
+      "category": "practice",
+      "available": 0,
+      "sourceItems": 3
+    },
+    {
+      "module": 4,
+      "language": "EN",
+      "category": "tests",
+      "available": 0,
+      "sourceItems": 20
+    },
+    {
+      "module": 4,
+      "language": "EN",
+      "category": "questions",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 4,
+      "language": "EN",
+      "category": "patientSteps",
+      "available": 0,
+      "sourceItems": 6
+    },
+    {
+      "module": 4,
+      "language": "EN",
+      "category": "glossary",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 4,
+      "language": "EN",
+      "category": "progress",
+      "available": 0,
+      "sourceItems": 6
+    },
+    {
+      "module": 4,
+      "language": "KZ",
+      "category": "objectives",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 4,
+      "language": "KZ",
+      "category": "pretest",
+      "available": 0,
+      "sourceItems": 3
+    },
+    {
+      "module": 4,
+      "language": "KZ",
+      "category": "theory",
+      "available": 0,
+      "sourceItems": 8
+    },
+    {
+      "module": 4,
+      "language": "KZ",
+      "category": "summary",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 4,
+      "language": "KZ",
+      "category": "clinical",
+      "available": 0,
+      "sourceItems": 1
+    },
+    {
+      "module": 4,
+      "language": "KZ",
+      "category": "practice",
+      "available": 0,
+      "sourceItems": 3
+    },
+    {
+      "module": 4,
+      "language": "KZ",
+      "category": "tests",
+      "available": 0,
+      "sourceItems": 20
+    },
+    {
+      "module": 4,
+      "language": "KZ",
+      "category": "questions",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 4,
+      "language": "KZ",
+      "category": "patientSteps",
+      "available": 0,
+      "sourceItems": 6
+    },
+    {
+      "module": 4,
+      "language": "KZ",
+      "category": "glossary",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 4,
+      "language": "KZ",
+      "category": "progress",
+      "available": 0,
+      "sourceItems": 6
+    },
+    {
+      "module": 5,
+      "language": "EN",
+      "category": "objectives",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 5,
+      "language": "EN",
+      "category": "pretest",
+      "available": 0,
+      "sourceItems": 3
+    },
+    {
+      "module": 5,
+      "language": "EN",
+      "category": "theory",
+      "available": 0,
+      "sourceItems": 10
+    },
+    {
+      "module": 5,
+      "language": "EN",
+      "category": "summary",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 5,
+      "language": "EN",
+      "category": "clinical",
+      "available": 0,
+      "sourceItems": 1
+    },
+    {
+      "module": 5,
+      "language": "EN",
+      "category": "practice",
+      "available": 0,
+      "sourceItems": 3
+    },
+    {
+      "module": 5,
+      "language": "EN",
+      "category": "tests",
+      "available": 0,
+      "sourceItems": 20
+    },
+    {
+      "module": 5,
+      "language": "EN",
+      "category": "questions",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 5,
+      "language": "EN",
+      "category": "patientSteps",
+      "available": 0,
+      "sourceItems": 6
+    },
+    {
+      "module": 5,
+      "language": "EN",
+      "category": "glossary",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 5,
+      "language": "EN",
+      "category": "progress",
+      "available": 0,
+      "sourceItems": 6
+    },
+    {
+      "module": 5,
+      "language": "KZ",
+      "category": "objectives",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 5,
+      "language": "KZ",
+      "category": "pretest",
+      "available": 0,
+      "sourceItems": 3
+    },
+    {
+      "module": 5,
+      "language": "KZ",
+      "category": "theory",
+      "available": 0,
+      "sourceItems": 10
+    },
+    {
+      "module": 5,
+      "language": "KZ",
+      "category": "summary",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 5,
+      "language": "KZ",
+      "category": "clinical",
+      "available": 0,
+      "sourceItems": 1
+    },
+    {
+      "module": 5,
+      "language": "KZ",
+      "category": "practice",
+      "available": 0,
+      "sourceItems": 3
+    },
+    {
+      "module": 5,
+      "language": "KZ",
+      "category": "tests",
+      "available": 0,
+      "sourceItems": 20
+    },
+    {
+      "module": 5,
+      "language": "KZ",
+      "category": "questions",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 5,
+      "language": "KZ",
+      "category": "patientSteps",
+      "available": 0,
+      "sourceItems": 6
+    },
+    {
+      "module": 5,
+      "language": "KZ",
+      "category": "glossary",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 5,
+      "language": "KZ",
+      "category": "progress",
+      "available": 0,
+      "sourceItems": 6
+    },
+    {
+      "module": 6,
+      "language": "EN",
+      "category": "objectives",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 6,
+      "language": "EN",
+      "category": "pretest",
+      "available": 0,
+      "sourceItems": 3
+    },
+    {
+      "module": 6,
+      "language": "EN",
+      "category": "theory",
+      "available": 0,
+      "sourceItems": 10
+    },
+    {
+      "module": 6,
+      "language": "EN",
+      "category": "summary",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 6,
+      "language": "EN",
+      "category": "clinical",
+      "available": 0,
+      "sourceItems": 1
+    },
+    {
+      "module": 6,
+      "language": "EN",
+      "category": "practice",
+      "available": 0,
+      "sourceItems": 3
+    },
+    {
+      "module": 6,
+      "language": "EN",
+      "category": "cases",
+      "available": 0,
+      "sourceItems": 20
+    },
+    {
+      "module": 6,
+      "language": "EN",
+      "category": "tests",
+      "available": 0,
+      "sourceItems": 20
+    },
+    {
+      "module": 6,
+      "language": "EN",
+      "category": "questions",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 6,
+      "language": "EN",
+      "category": "patientSteps",
+      "available": 0,
+      "sourceItems": 6
+    },
+    {
+      "module": 6,
+      "language": "EN",
+      "category": "glossary",
+      "available": 0,
+      "sourceItems": 7
+    },
+    {
+      "module": 6,
+      "language": "EN",
+      "category": "progress",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 6,
+      "language": "KZ",
+      "category": "objectives",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 6,
+      "language": "KZ",
+      "category": "pretest",
+      "available": 0,
+      "sourceItems": 3
+    },
+    {
+      "module": 6,
+      "language": "KZ",
+      "category": "theory",
+      "available": 0,
+      "sourceItems": 10
+    },
+    {
+      "module": 6,
+      "language": "KZ",
+      "category": "summary",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 6,
+      "language": "KZ",
+      "category": "clinical",
+      "available": 0,
+      "sourceItems": 1
+    },
+    {
+      "module": 6,
+      "language": "KZ",
+      "category": "practice",
+      "available": 0,
+      "sourceItems": 3
+    },
+    {
+      "module": 6,
+      "language": "KZ",
+      "category": "cases",
+      "available": 0,
+      "sourceItems": 20
+    },
+    {
+      "module": 6,
+      "language": "KZ",
+      "category": "tests",
+      "available": 0,
+      "sourceItems": 20
+    },
+    {
+      "module": 6,
+      "language": "KZ",
+      "category": "questions",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 6,
+      "language": "KZ",
+      "category": "patientSteps",
+      "available": 0,
+      "sourceItems": 6
+    },
+    {
+      "module": 6,
+      "language": "KZ",
+      "category": "glossary",
+      "available": 0,
+      "sourceItems": 7
+    },
+    {
+      "module": 6,
+      "language": "KZ",
+      "category": "progress",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 7,
+      "language": "EN",
+      "category": "pretest",
+      "available": 0,
+      "sourceItems": 3
+    },
+    {
+      "module": 7,
+      "language": "EN",
+      "category": "clinical",
+      "available": 0,
+      "sourceItems": 1
+    },
+    {
+      "module": 7,
+      "language": "EN",
+      "category": "practice",
+      "available": 0,
+      "sourceItems": 3
+    },
+    {
+      "module": 7,
+      "language": "EN",
+      "category": "tests",
+      "available": 0,
+      "sourceItems": 20
+    },
+    {
+      "module": 7,
+      "language": "EN",
+      "category": "questions",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 7,
+      "language": "EN",
+      "category": "patientSteps",
+      "available": 0,
+      "sourceItems": 6
+    },
+    {
+      "module": 7,
+      "language": "EN",
+      "category": "glossary",
+      "available": 0,
+      "sourceItems": 6
+    },
+    {
+      "module": 7,
+      "language": "EN",
+      "category": "progress",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 7,
+      "language": "KZ",
+      "category": "pretest",
+      "available": 0,
+      "sourceItems": 3
+    },
+    {
+      "module": 7,
+      "language": "KZ",
+      "category": "clinical",
+      "available": 0,
+      "sourceItems": 1
+    },
+    {
+      "module": 7,
+      "language": "KZ",
+      "category": "practice",
+      "available": 0,
+      "sourceItems": 3
+    },
+    {
+      "module": 7,
+      "language": "KZ",
+      "category": "tests",
+      "available": 0,
+      "sourceItems": 20
+    },
+    {
+      "module": 7,
+      "language": "KZ",
+      "category": "questions",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 7,
+      "language": "KZ",
+      "category": "patientSteps",
+      "available": 0,
+      "sourceItems": 6
+    },
+    {
+      "module": 7,
+      "language": "KZ",
+      "category": "glossary",
+      "available": 0,
+      "sourceItems": 6
+    },
+    {
+      "module": 7,
+      "language": "KZ",
+      "category": "progress",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 8,
+      "language": "EN",
+      "category": "pretest",
+      "available": 0,
+      "sourceItems": 3
+    },
+    {
+      "module": 8,
+      "language": "EN",
+      "category": "clinical",
+      "available": 0,
+      "sourceItems": 1
+    },
+    {
+      "module": 8,
+      "language": "EN",
+      "category": "practice",
+      "available": 0,
+      "sourceItems": 3
+    },
+    {
+      "module": 8,
+      "language": "EN",
+      "category": "tests",
+      "available": 0,
+      "sourceItems": 20
+    },
+    {
+      "module": 8,
+      "language": "EN",
+      "category": "questions",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 8,
+      "language": "EN",
+      "category": "patientSteps",
+      "available": 0,
+      "sourceItems": 6
+    },
+    {
+      "module": 8,
+      "language": "EN",
+      "category": "glossary",
+      "available": 0,
+      "sourceItems": 7
+    },
+    {
+      "module": 8,
+      "language": "EN",
+      "category": "progress",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 8,
+      "language": "KZ",
+      "category": "pretest",
+      "available": 0,
+      "sourceItems": 3
+    },
+    {
+      "module": 8,
+      "language": "KZ",
+      "category": "clinical",
+      "available": 0,
+      "sourceItems": 1
+    },
+    {
+      "module": 8,
+      "language": "KZ",
+      "category": "practice",
+      "available": 0,
+      "sourceItems": 3
+    },
+    {
+      "module": 8,
+      "language": "KZ",
+      "category": "tests",
+      "available": 0,
+      "sourceItems": 20
+    },
+    {
+      "module": 8,
+      "language": "KZ",
+      "category": "questions",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 8,
+      "language": "KZ",
+      "category": "patientSteps",
+      "available": 0,
+      "sourceItems": 6
+    },
+    {
+      "module": 8,
+      "language": "KZ",
+      "category": "glossary",
+      "available": 0,
+      "sourceItems": 7
+    },
+    {
+      "module": 8,
+      "language": "KZ",
+      "category": "progress",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 9,
+      "language": "EN",
+      "category": "pretest",
+      "available": 0,
+      "sourceItems": 3
+    },
+    {
+      "module": 9,
+      "language": "EN",
+      "category": "clinical",
+      "available": 0,
+      "sourceItems": 1
+    },
+    {
+      "module": 9,
+      "language": "EN",
+      "category": "practice",
+      "available": 0,
+      "sourceItems": 3
+    },
+    {
+      "module": 9,
+      "language": "EN",
+      "category": "tests",
+      "available": 0,
+      "sourceItems": 20
+    },
+    {
+      "module": 9,
+      "language": "EN",
+      "category": "questions",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 9,
+      "language": "EN",
+      "category": "patientSteps",
+      "available": 0,
+      "sourceItems": 6
+    },
+    {
+      "module": 9,
+      "language": "EN",
+      "category": "glossary",
+      "available": 0,
+      "sourceItems": 9
+    },
+    {
+      "module": 9,
+      "language": "EN",
+      "category": "progress",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 9,
+      "language": "KZ",
+      "category": "pretest",
+      "available": 0,
+      "sourceItems": 3
+    },
+    {
+      "module": 9,
+      "language": "KZ",
+      "category": "clinical",
+      "available": 0,
+      "sourceItems": 1
+    },
+    {
+      "module": 9,
+      "language": "KZ",
+      "category": "practice",
+      "available": 0,
+      "sourceItems": 3
+    },
+    {
+      "module": 9,
+      "language": "KZ",
+      "category": "tests",
+      "available": 0,
+      "sourceItems": 20
+    },
+    {
+      "module": 9,
+      "language": "KZ",
+      "category": "questions",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 9,
+      "language": "KZ",
+      "category": "patientSteps",
+      "available": 0,
+      "sourceItems": 6
+    },
+    {
+      "module": 9,
+      "language": "KZ",
+      "category": "glossary",
+      "available": 0,
+      "sourceItems": 9
+    },
+    {
+      "module": 9,
+      "language": "KZ",
+      "category": "progress",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 10,
+      "language": "EN",
+      "category": "objectives",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 10,
+      "language": "EN",
+      "category": "pretest",
+      "available": 0,
+      "sourceItems": 3
+    },
+    {
+      "module": 10,
+      "language": "EN",
+      "category": "theory",
+      "available": 0,
+      "sourceItems": 12
+    },
+    {
+      "module": 10,
+      "language": "EN",
+      "category": "summary",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 10,
+      "language": "EN",
+      "category": "clinical",
+      "available": 0,
+      "sourceItems": 1
+    },
+    {
+      "module": 10,
+      "language": "EN",
+      "category": "practice",
+      "available": 0,
+      "sourceItems": 3
+    },
+    {
+      "module": 10,
+      "language": "EN",
+      "category": "tests",
+      "available": 0,
+      "sourceItems": 20
+    },
+    {
+      "module": 10,
+      "language": "EN",
+      "category": "questions",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 10,
+      "language": "EN",
+      "category": "patientSteps",
+      "available": 0,
+      "sourceItems": 6
+    },
+    {
+      "module": 10,
+      "language": "EN",
+      "category": "glossary",
+      "available": 0,
+      "sourceItems": 7
+    },
+    {
+      "module": 10,
+      "language": "EN",
+      "category": "progress",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 10,
+      "language": "KZ",
+      "category": "objectives",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 10,
+      "language": "KZ",
+      "category": "pretest",
+      "available": 0,
+      "sourceItems": 3
+    },
+    {
+      "module": 10,
+      "language": "KZ",
+      "category": "theory",
+      "available": 0,
+      "sourceItems": 12
+    },
+    {
+      "module": 10,
+      "language": "KZ",
+      "category": "summary",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 10,
+      "language": "KZ",
+      "category": "clinical",
+      "available": 0,
+      "sourceItems": 1
+    },
+    {
+      "module": 10,
+      "language": "KZ",
+      "category": "practice",
+      "available": 0,
+      "sourceItems": 3
+    },
+    {
+      "module": 10,
+      "language": "KZ",
+      "category": "tests",
+      "available": 0,
+      "sourceItems": 20
+    },
+    {
+      "module": 10,
+      "language": "KZ",
+      "category": "questions",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 10,
+      "language": "KZ",
+      "category": "patientSteps",
+      "available": 0,
+      "sourceItems": 6
+    },
+    {
+      "module": 10,
+      "language": "KZ",
+      "category": "glossary",
+      "available": 0,
+      "sourceItems": 7
+    },
+    {
+      "module": 10,
+      "language": "KZ",
+      "category": "progress",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 11,
+      "language": "EN",
+      "category": "pretest",
+      "available": 0,
+      "sourceItems": 3
+    },
+    {
+      "module": 11,
+      "language": "EN",
+      "category": "clinical",
+      "available": 0,
+      "sourceItems": 1
+    },
+    {
+      "module": 11,
+      "language": "EN",
+      "category": "practice",
+      "available": 0,
+      "sourceItems": 3
+    },
+    {
+      "module": 11,
+      "language": "EN",
+      "category": "tests",
+      "available": 0,
+      "sourceItems": 20
+    },
+    {
+      "module": 11,
+      "language": "EN",
+      "category": "questions",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 11,
+      "language": "EN",
+      "category": "patientSteps",
+      "available": 0,
+      "sourceItems": 6
+    },
+    {
+      "module": 11,
+      "language": "EN",
+      "category": "glossary",
+      "available": 0,
+      "sourceItems": 8
+    },
+    {
+      "module": 11,
+      "language": "EN",
+      "category": "progress",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 11,
+      "language": "KZ",
+      "category": "pretest",
+      "available": 0,
+      "sourceItems": 3
+    },
+    {
+      "module": 11,
+      "language": "KZ",
+      "category": "clinical",
+      "available": 0,
+      "sourceItems": 1
+    },
+    {
+      "module": 11,
+      "language": "KZ",
+      "category": "practice",
+      "available": 0,
+      "sourceItems": 3
+    },
+    {
+      "module": 11,
+      "language": "KZ",
+      "category": "tests",
+      "available": 0,
+      "sourceItems": 20
+    },
+    {
+      "module": 11,
+      "language": "KZ",
+      "category": "questions",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 11,
+      "language": "KZ",
+      "category": "patientSteps",
+      "available": 0,
+      "sourceItems": 6
+    },
+    {
+      "module": 11,
+      "language": "KZ",
+      "category": "glossary",
+      "available": 0,
+      "sourceItems": 8
+    },
+    {
+      "module": 11,
+      "language": "KZ",
+      "category": "progress",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 12,
+      "language": "EN",
+      "category": "objectives",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 12,
+      "language": "EN",
+      "category": "pretest",
+      "available": 0,
+      "sourceItems": 3
+    },
+    {
+      "module": 12,
+      "language": "EN",
+      "category": "theory",
+      "available": 0,
+      "sourceItems": 12
+    },
+    {
+      "module": 12,
+      "language": "EN",
+      "category": "summary",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 12,
+      "language": "EN",
+      "category": "clinical",
+      "available": 0,
+      "sourceItems": 1
+    },
+    {
+      "module": 12,
+      "language": "EN",
+      "category": "practice",
+      "available": 0,
+      "sourceItems": 3
+    },
+    {
+      "module": 12,
+      "language": "EN",
+      "category": "tests",
+      "available": 0,
+      "sourceItems": 20
+    },
+    {
+      "module": 12,
+      "language": "EN",
+      "category": "questions",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 12,
+      "language": "EN",
+      "category": "patientSteps",
+      "available": 0,
+      "sourceItems": 6
+    },
+    {
+      "module": 12,
+      "language": "EN",
+      "category": "glossary",
+      "available": 0,
+      "sourceItems": 7
+    },
+    {
+      "module": 12,
+      "language": "EN",
+      "category": "progress",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 12,
+      "language": "KZ",
+      "category": "objectives",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 12,
+      "language": "KZ",
+      "category": "pretest",
+      "available": 0,
+      "sourceItems": 3
+    },
+    {
+      "module": 12,
+      "language": "KZ",
+      "category": "theory",
+      "available": 0,
+      "sourceItems": 12
+    },
+    {
+      "module": 12,
+      "language": "KZ",
+      "category": "summary",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 12,
+      "language": "KZ",
+      "category": "clinical",
+      "available": 0,
+      "sourceItems": 1
+    },
+    {
+      "module": 12,
+      "language": "KZ",
+      "category": "practice",
+      "available": 0,
+      "sourceItems": 3
+    },
+    {
+      "module": 12,
+      "language": "KZ",
+      "category": "tests",
+      "available": 0,
+      "sourceItems": 20
+    },
+    {
+      "module": 12,
+      "language": "KZ",
+      "category": "questions",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 12,
+      "language": "KZ",
+      "category": "patientSteps",
+      "available": 0,
+      "sourceItems": 6
+    },
+    {
+      "module": 12,
+      "language": "KZ",
+      "category": "glossary",
+      "available": 0,
+      "sourceItems": 7
+    },
+    {
+      "module": 12,
+      "language": "KZ",
+      "category": "progress",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 13,
+      "language": "EN",
+      "category": "cases",
+      "available": 0,
+      "sourceItems": 20
+    },
+    {
+      "module": 13,
+      "language": "EN",
+      "category": "tests",
+      "available": 0,
+      "sourceItems": 20
+    },
+    {
+      "module": 13,
+      "language": "EN",
+      "category": "patientSteps",
+      "available": 0,
+      "sourceItems": 6
+    },
+    {
+      "module": 13,
+      "language": "KZ",
+      "category": "cases",
+      "available": 0,
+      "sourceItems": 20
+    },
+    {
+      "module": 13,
+      "language": "KZ",
+      "category": "tests",
+      "available": 0,
+      "sourceItems": 20
+    },
+    {
+      "module": 13,
+      "language": "KZ",
+      "category": "patientSteps",
+      "available": 0,
+      "sourceItems": 6
+    },
+    {
+      "module": 14,
+      "language": "EN",
+      "category": "objectives",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 14,
+      "language": "EN",
+      "category": "pretest",
+      "available": 0,
+      "sourceItems": 3
+    },
+    {
+      "module": 14,
+      "language": "EN",
+      "category": "theory",
+      "available": 0,
+      "sourceItems": 17
+    },
+    {
+      "module": 14,
+      "language": "EN",
+      "category": "summary",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 14,
+      "language": "EN",
+      "category": "clinical",
+      "available": 0,
+      "sourceItems": 1
+    },
+    {
+      "module": 14,
+      "language": "EN",
+      "category": "practice",
+      "available": 0,
+      "sourceItems": 3
+    },
+    {
+      "module": 14,
+      "language": "EN",
+      "category": "cases",
+      "available": 0,
+      "sourceItems": 20
+    },
+    {
+      "module": 14,
+      "language": "EN",
+      "category": "tests",
+      "available": 0,
+      "sourceItems": 20
+    },
+    {
+      "module": 14,
+      "language": "EN",
+      "category": "questions",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 14,
+      "language": "EN",
+      "category": "patientSteps",
+      "available": 0,
+      "sourceItems": 6
+    },
+    {
+      "module": 14,
+      "language": "EN",
+      "category": "glossary",
+      "available": 0,
+      "sourceItems": 8
+    },
+    {
+      "module": 14,
+      "language": "EN",
+      "category": "progress",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 14,
+      "language": "KZ",
+      "category": "objectives",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 14,
+      "language": "KZ",
+      "category": "pretest",
+      "available": 0,
+      "sourceItems": 3
+    },
+    {
+      "module": 14,
+      "language": "KZ",
+      "category": "theory",
+      "available": 0,
+      "sourceItems": 17
+    },
+    {
+      "module": 14,
+      "language": "KZ",
+      "category": "summary",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 14,
+      "language": "KZ",
+      "category": "clinical",
+      "available": 0,
+      "sourceItems": 1
+    },
+    {
+      "module": 14,
+      "language": "KZ",
+      "category": "practice",
+      "available": 0,
+      "sourceItems": 3
+    },
+    {
+      "module": 14,
+      "language": "KZ",
+      "category": "cases",
+      "available": 0,
+      "sourceItems": 20
+    },
+    {
+      "module": 14,
+      "language": "KZ",
+      "category": "tests",
+      "available": 0,
+      "sourceItems": 20
+    },
+    {
+      "module": 14,
+      "language": "KZ",
+      "category": "questions",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 14,
+      "language": "KZ",
+      "category": "patientSteps",
+      "available": 0,
+      "sourceItems": 6
+    },
+    {
+      "module": 14,
+      "language": "KZ",
+      "category": "glossary",
+      "available": 0,
+      "sourceItems": 8
+    },
+    {
+      "module": 14,
+      "language": "KZ",
+      "category": "progress",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 15,
+      "language": "EN",
+      "category": "cases",
+      "available": 0,
+      "sourceItems": 20
+    },
+    {
+      "module": 15,
+      "language": "EN",
+      "category": "tests",
+      "available": 0,
+      "sourceItems": 20
+    },
+    {
+      "module": 15,
+      "language": "EN",
+      "category": "patientSteps",
+      "available": 0,
+      "sourceItems": 6
+    },
+    {
+      "module": 15,
+      "language": "KZ",
+      "category": "cases",
+      "available": 0,
+      "sourceItems": 20
+    },
+    {
+      "module": 15,
+      "language": "KZ",
+      "category": "tests",
+      "available": 0,
+      "sourceItems": 20
+    },
+    {
+      "module": 15,
+      "language": "KZ",
+      "category": "patientSteps",
+      "available": 0,
+      "sourceItems": 6
+    },
+    {
+      "module": 16,
+      "language": "EN",
+      "category": "objectives",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 16,
+      "language": "EN",
+      "category": "pretest",
+      "available": 0,
+      "sourceItems": 3
+    },
+    {
+      "module": 16,
+      "language": "EN",
+      "category": "theory",
+      "available": 0,
+      "sourceItems": 17
+    },
+    {
+      "module": 16,
+      "language": "EN",
+      "category": "summary",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 16,
+      "language": "EN",
+      "category": "clinical",
+      "available": 0,
+      "sourceItems": 1
+    },
+    {
+      "module": 16,
+      "language": "EN",
+      "category": "practice",
+      "available": 0,
+      "sourceItems": 3
+    },
+    {
+      "module": 16,
+      "language": "EN",
+      "category": "cases",
+      "available": 0,
+      "sourceItems": 20
+    },
+    {
+      "module": 16,
+      "language": "EN",
+      "category": "tests",
+      "available": 0,
+      "sourceItems": 20
+    },
+    {
+      "module": 16,
+      "language": "EN",
+      "category": "questions",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 16,
+      "language": "EN",
+      "category": "patientSteps",
+      "available": 0,
+      "sourceItems": 6
+    },
+    {
+      "module": 16,
+      "language": "EN",
+      "category": "glossary",
+      "available": 0,
+      "sourceItems": 7
+    },
+    {
+      "module": 16,
+      "language": "EN",
+      "category": "progress",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 16,
+      "language": "KZ",
+      "category": "objectives",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 16,
+      "language": "KZ",
+      "category": "pretest",
+      "available": 0,
+      "sourceItems": 3
+    },
+    {
+      "module": 16,
+      "language": "KZ",
+      "category": "theory",
+      "available": 0,
+      "sourceItems": 17
+    },
+    {
+      "module": 16,
+      "language": "KZ",
+      "category": "summary",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 16,
+      "language": "KZ",
+      "category": "clinical",
+      "available": 0,
+      "sourceItems": 1
+    },
+    {
+      "module": 16,
+      "language": "KZ",
+      "category": "practice",
+      "available": 0,
+      "sourceItems": 3
+    },
+    {
+      "module": 16,
+      "language": "KZ",
+      "category": "cases",
+      "available": 0,
+      "sourceItems": 20
+    },
+    {
+      "module": 16,
+      "language": "KZ",
+      "category": "tests",
+      "available": 0,
+      "sourceItems": 20
+    },
+    {
+      "module": 16,
+      "language": "KZ",
+      "category": "questions",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 16,
+      "language": "KZ",
+      "category": "patientSteps",
+      "available": 0,
+      "sourceItems": 6
+    },
+    {
+      "module": 16,
+      "language": "KZ",
+      "category": "glossary",
+      "available": 0,
+      "sourceItems": 7
+    },
+    {
+      "module": 16,
+      "language": "KZ",
+      "category": "progress",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 17,
+      "language": "EN",
+      "category": "objectives",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 17,
+      "language": "EN",
+      "category": "pretest",
+      "available": 0,
+      "sourceItems": 3
+    },
+    {
+      "module": 17,
+      "language": "EN",
+      "category": "theory",
+      "available": 0,
+      "sourceItems": 17
+    },
+    {
+      "module": 17,
+      "language": "EN",
+      "category": "summary",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 17,
+      "language": "EN",
+      "category": "clinical",
+      "available": 0,
+      "sourceItems": 1
+    },
+    {
+      "module": 17,
+      "language": "EN",
+      "category": "practice",
+      "available": 0,
+      "sourceItems": 3
+    },
+    {
+      "module": 17,
+      "language": "EN",
+      "category": "cases",
+      "available": 0,
+      "sourceItems": 20
+    },
+    {
+      "module": 17,
+      "language": "EN",
+      "category": "tests",
+      "available": 0,
+      "sourceItems": 20
+    },
+    {
+      "module": 17,
+      "language": "EN",
+      "category": "questions",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 17,
+      "language": "EN",
+      "category": "patientSteps",
+      "available": 0,
+      "sourceItems": 6
+    },
+    {
+      "module": 17,
+      "language": "EN",
+      "category": "glossary",
+      "available": 0,
+      "sourceItems": 8
+    },
+    {
+      "module": 17,
+      "language": "EN",
+      "category": "progress",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 17,
+      "language": "KZ",
+      "category": "objectives",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 17,
+      "language": "KZ",
+      "category": "pretest",
+      "available": 0,
+      "sourceItems": 3
+    },
+    {
+      "module": 17,
+      "language": "KZ",
+      "category": "theory",
+      "available": 0,
+      "sourceItems": 17
+    },
+    {
+      "module": 17,
+      "language": "KZ",
+      "category": "summary",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 17,
+      "language": "KZ",
+      "category": "clinical",
+      "available": 0,
+      "sourceItems": 1
+    },
+    {
+      "module": 17,
+      "language": "KZ",
+      "category": "practice",
+      "available": 0,
+      "sourceItems": 3
+    },
+    {
+      "module": 17,
+      "language": "KZ",
+      "category": "cases",
+      "available": 0,
+      "sourceItems": 20
+    },
+    {
+      "module": 17,
+      "language": "KZ",
+      "category": "tests",
+      "available": 0,
+      "sourceItems": 20
+    },
+    {
+      "module": 17,
+      "language": "KZ",
+      "category": "questions",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 17,
+      "language": "KZ",
+      "category": "patientSteps",
+      "available": 0,
+      "sourceItems": 6
+    },
+    {
+      "module": 17,
+      "language": "KZ",
+      "category": "glossary",
+      "available": 0,
+      "sourceItems": 8
+    },
+    {
+      "module": 17,
+      "language": "KZ",
+      "category": "progress",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 18,
+      "language": "EN",
+      "category": "objectives",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 18,
+      "language": "EN",
+      "category": "pretest",
+      "available": 0,
+      "sourceItems": 3
+    },
+    {
+      "module": 18,
+      "language": "EN",
+      "category": "theory",
+      "available": 0,
+      "sourceItems": 17
+    },
+    {
+      "module": 18,
+      "language": "EN",
+      "category": "summary",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 18,
+      "language": "EN",
+      "category": "clinical",
+      "available": 0,
+      "sourceItems": 1
+    },
+    {
+      "module": 18,
+      "language": "EN",
+      "category": "practice",
+      "available": 0,
+      "sourceItems": 3
+    },
+    {
+      "module": 18,
+      "language": "EN",
+      "category": "cases",
+      "available": 0,
+      "sourceItems": 20
+    },
+    {
+      "module": 18,
+      "language": "EN",
+      "category": "tests",
+      "available": 0,
+      "sourceItems": 20
+    },
+    {
+      "module": 18,
+      "language": "EN",
+      "category": "questions",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 18,
+      "language": "EN",
+      "category": "patientSteps",
+      "available": 0,
+      "sourceItems": 6
+    },
+    {
+      "module": 18,
+      "language": "EN",
+      "category": "glossary",
+      "available": 0,
+      "sourceItems": 8
+    },
+    {
+      "module": 18,
+      "language": "EN",
+      "category": "progress",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 18,
+      "language": "KZ",
+      "category": "objectives",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 18,
+      "language": "KZ",
+      "category": "pretest",
+      "available": 0,
+      "sourceItems": 3
+    },
+    {
+      "module": 18,
+      "language": "KZ",
+      "category": "theory",
+      "available": 0,
+      "sourceItems": 17
+    },
+    {
+      "module": 18,
+      "language": "KZ",
+      "category": "summary",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 18,
+      "language": "KZ",
+      "category": "clinical",
+      "available": 0,
+      "sourceItems": 1
+    },
+    {
+      "module": 18,
+      "language": "KZ",
+      "category": "practice",
+      "available": 0,
+      "sourceItems": 3
+    },
+    {
+      "module": 18,
+      "language": "KZ",
+      "category": "cases",
+      "available": 0,
+      "sourceItems": 20
+    },
+    {
+      "module": 18,
+      "language": "KZ",
+      "category": "tests",
+      "available": 0,
+      "sourceItems": 20
+    },
+    {
+      "module": 18,
+      "language": "KZ",
+      "category": "questions",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 18,
+      "language": "KZ",
+      "category": "patientSteps",
+      "available": 0,
+      "sourceItems": 6
+    },
+    {
+      "module": 18,
+      "language": "KZ",
+      "category": "glossary",
+      "available": 0,
+      "sourceItems": 8
+    },
+    {
+      "module": 18,
+      "language": "KZ",
+      "category": "progress",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 19,
+      "language": "EN",
+      "category": "objectives",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 19,
+      "language": "EN",
+      "category": "pretest",
+      "available": 0,
+      "sourceItems": 3
+    },
+    {
+      "module": 19,
+      "language": "EN",
+      "category": "theory",
+      "available": 0,
+      "sourceItems": 17
+    },
+    {
+      "module": 19,
+      "language": "EN",
+      "category": "summary",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 19,
+      "language": "EN",
+      "category": "clinical",
+      "available": 0,
+      "sourceItems": 1
+    },
+    {
+      "module": 19,
+      "language": "EN",
+      "category": "practice",
+      "available": 0,
+      "sourceItems": 3
+    },
+    {
+      "module": 19,
+      "language": "EN",
+      "category": "cases",
+      "available": 0,
+      "sourceItems": 20
+    },
+    {
+      "module": 19,
+      "language": "EN",
+      "category": "tests",
+      "available": 0,
+      "sourceItems": 20
+    },
+    {
+      "module": 19,
+      "language": "EN",
+      "category": "questions",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 19,
+      "language": "EN",
+      "category": "patientSteps",
+      "available": 0,
+      "sourceItems": 6
+    },
+    {
+      "module": 19,
+      "language": "EN",
+      "category": "glossary",
+      "available": 0,
+      "sourceItems": 9
+    },
+    {
+      "module": 19,
+      "language": "EN",
+      "category": "progress",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 19,
+      "language": "KZ",
+      "category": "objectives",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 19,
+      "language": "KZ",
+      "category": "pretest",
+      "available": 0,
+      "sourceItems": 3
+    },
+    {
+      "module": 19,
+      "language": "KZ",
+      "category": "theory",
+      "available": 0,
+      "sourceItems": 17
+    },
+    {
+      "module": 19,
+      "language": "KZ",
+      "category": "summary",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 19,
+      "language": "KZ",
+      "category": "clinical",
+      "available": 0,
+      "sourceItems": 1
+    },
+    {
+      "module": 19,
+      "language": "KZ",
+      "category": "practice",
+      "available": 0,
+      "sourceItems": 3
+    },
+    {
+      "module": 19,
+      "language": "KZ",
+      "category": "cases",
+      "available": 0,
+      "sourceItems": 20
+    },
+    {
+      "module": 19,
+      "language": "KZ",
+      "category": "tests",
+      "available": 0,
+      "sourceItems": 20
+    },
+    {
+      "module": 19,
+      "language": "KZ",
+      "category": "questions",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 19,
+      "language": "KZ",
+      "category": "patientSteps",
+      "available": 0,
+      "sourceItems": 6
+    },
+    {
+      "module": 19,
+      "language": "KZ",
+      "category": "glossary",
+      "available": 0,
+      "sourceItems": 9
+    },
+    {
+      "module": 19,
+      "language": "KZ",
+      "category": "progress",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 20,
+      "language": "EN",
+      "category": "objectives",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 20,
+      "language": "EN",
+      "category": "pretest",
+      "available": 0,
+      "sourceItems": 3
+    },
+    {
+      "module": 20,
+      "language": "EN",
+      "category": "theory",
+      "available": 0,
+      "sourceItems": 17
+    },
+    {
+      "module": 20,
+      "language": "EN",
+      "category": "summary",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 20,
+      "language": "EN",
+      "category": "clinical",
+      "available": 0,
+      "sourceItems": 1
+    },
+    {
+      "module": 20,
+      "language": "EN",
+      "category": "practice",
+      "available": 0,
+      "sourceItems": 3
+    },
+    {
+      "module": 20,
+      "language": "EN",
+      "category": "cases",
+      "available": 0,
+      "sourceItems": 20
+    },
+    {
+      "module": 20,
+      "language": "EN",
+      "category": "tests",
+      "available": 0,
+      "sourceItems": 20
+    },
+    {
+      "module": 20,
+      "language": "EN",
+      "category": "questions",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 20,
+      "language": "EN",
+      "category": "patientSteps",
+      "available": 0,
+      "sourceItems": 6
+    },
+    {
+      "module": 20,
+      "language": "EN",
+      "category": "glossary",
+      "available": 0,
+      "sourceItems": 8
+    },
+    {
+      "module": 20,
+      "language": "EN",
+      "category": "progress",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 20,
+      "language": "KZ",
+      "category": "objectives",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 20,
+      "language": "KZ",
+      "category": "pretest",
+      "available": 0,
+      "sourceItems": 3
+    },
+    {
+      "module": 20,
+      "language": "KZ",
+      "category": "theory",
+      "available": 0,
+      "sourceItems": 17
+    },
+    {
+      "module": 20,
+      "language": "KZ",
+      "category": "summary",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 20,
+      "language": "KZ",
+      "category": "clinical",
+      "available": 0,
+      "sourceItems": 1
+    },
+    {
+      "module": 20,
+      "language": "KZ",
+      "category": "practice",
+      "available": 0,
+      "sourceItems": 3
+    },
+    {
+      "module": 20,
+      "language": "KZ",
+      "category": "cases",
+      "available": 0,
+      "sourceItems": 20
+    },
+    {
+      "module": 20,
+      "language": "KZ",
+      "category": "tests",
+      "available": 0,
+      "sourceItems": 20
+    },
+    {
+      "module": 20,
+      "language": "KZ",
+      "category": "questions",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 20,
+      "language": "KZ",
+      "category": "patientSteps",
+      "available": 0,
+      "sourceItems": 6
+    },
+    {
+      "module": 20,
+      "language": "KZ",
+      "category": "glossary",
+      "available": 0,
+      "sourceItems": 8
+    },
+    {
+      "module": 20,
+      "language": "KZ",
+      "category": "progress",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 21,
+      "language": "EN",
+      "category": "objectives",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 21,
+      "language": "EN",
+      "category": "pretest",
+      "available": 0,
+      "sourceItems": 3
+    },
+    {
+      "module": 21,
+      "language": "EN",
+      "category": "theory",
+      "available": 0,
+      "sourceItems": 17
+    },
+    {
+      "module": 21,
+      "language": "EN",
+      "category": "summary",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 21,
+      "language": "EN",
+      "category": "clinical",
+      "available": 0,
+      "sourceItems": 1
+    },
+    {
+      "module": 21,
+      "language": "EN",
+      "category": "practice",
+      "available": 0,
+      "sourceItems": 3
+    },
+    {
+      "module": 21,
+      "language": "EN",
+      "category": "cases",
+      "available": 0,
+      "sourceItems": 20
+    },
+    {
+      "module": 21,
+      "language": "EN",
+      "category": "tests",
+      "available": 0,
+      "sourceItems": 20
+    },
+    {
+      "module": 21,
+      "language": "EN",
+      "category": "questions",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 21,
+      "language": "EN",
+      "category": "patientSteps",
+      "available": 0,
+      "sourceItems": 6
+    },
+    {
+      "module": 21,
+      "language": "EN",
+      "category": "glossary",
+      "available": 0,
+      "sourceItems": 7
+    },
+    {
+      "module": 21,
+      "language": "EN",
+      "category": "progress",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 21,
+      "language": "KZ",
+      "category": "objectives",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 21,
+      "language": "KZ",
+      "category": "pretest",
+      "available": 0,
+      "sourceItems": 3
+    },
+    {
+      "module": 21,
+      "language": "KZ",
+      "category": "theory",
+      "available": 0,
+      "sourceItems": 17
+    },
+    {
+      "module": 21,
+      "language": "KZ",
+      "category": "summary",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 21,
+      "language": "KZ",
+      "category": "clinical",
+      "available": 0,
+      "sourceItems": 1
+    },
+    {
+      "module": 21,
+      "language": "KZ",
+      "category": "practice",
+      "available": 0,
+      "sourceItems": 3
+    },
+    {
+      "module": 21,
+      "language": "KZ",
+      "category": "cases",
+      "available": 0,
+      "sourceItems": 20
+    },
+    {
+      "module": 21,
+      "language": "KZ",
+      "category": "tests",
+      "available": 0,
+      "sourceItems": 20
+    },
+    {
+      "module": 21,
+      "language": "KZ",
+      "category": "questions",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 21,
+      "language": "KZ",
+      "category": "patientSteps",
+      "available": 0,
+      "sourceItems": 6
+    },
+    {
+      "module": 21,
+      "language": "KZ",
+      "category": "glossary",
+      "available": 0,
+      "sourceItems": 7
+    },
+    {
+      "module": 21,
+      "language": "KZ",
+      "category": "progress",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 22,
+      "language": "EN",
+      "category": "objectives",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 22,
+      "language": "EN",
+      "category": "pretest",
+      "available": 0,
+      "sourceItems": 3
+    },
+    {
+      "module": 22,
+      "language": "EN",
+      "category": "theory",
+      "available": 0,
+      "sourceItems": 17
+    },
+    {
+      "module": 22,
+      "language": "EN",
+      "category": "summary",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 22,
+      "language": "EN",
+      "category": "clinical",
+      "available": 0,
+      "sourceItems": 1
+    },
+    {
+      "module": 22,
+      "language": "EN",
+      "category": "practice",
+      "available": 0,
+      "sourceItems": 3
+    },
+    {
+      "module": 22,
+      "language": "EN",
+      "category": "cases",
+      "available": 0,
+      "sourceItems": 20
+    },
+    {
+      "module": 22,
+      "language": "EN",
+      "category": "tests",
+      "available": 0,
+      "sourceItems": 20
+    },
+    {
+      "module": 22,
+      "language": "EN",
+      "category": "questions",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 22,
+      "language": "EN",
+      "category": "patientSteps",
+      "available": 0,
+      "sourceItems": 6
+    },
+    {
+      "module": 22,
+      "language": "EN",
+      "category": "glossary",
+      "available": 0,
+      "sourceItems": 8
+    },
+    {
+      "module": 22,
+      "language": "EN",
+      "category": "progress",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 22,
+      "language": "KZ",
+      "category": "objectives",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 22,
+      "language": "KZ",
+      "category": "pretest",
+      "available": 0,
+      "sourceItems": 3
+    },
+    {
+      "module": 22,
+      "language": "KZ",
+      "category": "theory",
+      "available": 0,
+      "sourceItems": 17
+    },
+    {
+      "module": 22,
+      "language": "KZ",
+      "category": "summary",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 22,
+      "language": "KZ",
+      "category": "clinical",
+      "available": 0,
+      "sourceItems": 1
+    },
+    {
+      "module": 22,
+      "language": "KZ",
+      "category": "practice",
+      "available": 0,
+      "sourceItems": 3
+    },
+    {
+      "module": 22,
+      "language": "KZ",
+      "category": "cases",
+      "available": 0,
+      "sourceItems": 20
+    },
+    {
+      "module": 22,
+      "language": "KZ",
+      "category": "tests",
+      "available": 0,
+      "sourceItems": 20
+    },
+    {
+      "module": 22,
+      "language": "KZ",
+      "category": "questions",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 22,
+      "language": "KZ",
+      "category": "patientSteps",
+      "available": 0,
+      "sourceItems": 6
+    },
+    {
+      "module": 22,
+      "language": "KZ",
+      "category": "glossary",
+      "available": 0,
+      "sourceItems": 8
+    },
+    {
+      "module": 22,
+      "language": "KZ",
+      "category": "progress",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 23,
+      "language": "EN",
+      "category": "objectives",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 23,
+      "language": "EN",
+      "category": "pretest",
+      "available": 0,
+      "sourceItems": 3
+    },
+    {
+      "module": 23,
+      "language": "EN",
+      "category": "theory",
+      "available": 0,
+      "sourceItems": 17
+    },
+    {
+      "module": 23,
+      "language": "EN",
+      "category": "summary",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 23,
+      "language": "EN",
+      "category": "clinical",
+      "available": 0,
+      "sourceItems": 1
+    },
+    {
+      "module": 23,
+      "language": "EN",
+      "category": "practice",
+      "available": 0,
+      "sourceItems": 3
+    },
+    {
+      "module": 23,
+      "language": "EN",
+      "category": "tests",
+      "available": 0,
+      "sourceItems": 20
+    },
+    {
+      "module": 23,
+      "language": "EN",
+      "category": "questions",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 23,
+      "language": "EN",
+      "category": "patientSteps",
+      "available": 0,
+      "sourceItems": 6
+    },
+    {
+      "module": 23,
+      "language": "EN",
+      "category": "glossary",
+      "available": 0,
+      "sourceItems": 8
+    },
+    {
+      "module": 23,
+      "language": "EN",
+      "category": "progress",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 23,
+      "language": "KZ",
+      "category": "objectives",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 23,
+      "language": "KZ",
+      "category": "pretest",
+      "available": 0,
+      "sourceItems": 3
+    },
+    {
+      "module": 23,
+      "language": "KZ",
+      "category": "theory",
+      "available": 0,
+      "sourceItems": 17
+    },
+    {
+      "module": 23,
+      "language": "KZ",
+      "category": "summary",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 23,
+      "language": "KZ",
+      "category": "clinical",
+      "available": 0,
+      "sourceItems": 1
+    },
+    {
+      "module": 23,
+      "language": "KZ",
+      "category": "practice",
+      "available": 0,
+      "sourceItems": 3
+    },
+    {
+      "module": 23,
+      "language": "KZ",
+      "category": "tests",
+      "available": 0,
+      "sourceItems": 20
+    },
+    {
+      "module": 23,
+      "language": "KZ",
+      "category": "questions",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 23,
+      "language": "KZ",
+      "category": "patientSteps",
+      "available": 0,
+      "sourceItems": 6
+    },
+    {
+      "module": 23,
+      "language": "KZ",
+      "category": "glossary",
+      "available": 0,
+      "sourceItems": 8
+    },
+    {
+      "module": 23,
+      "language": "KZ",
+      "category": "progress",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 24,
+      "language": "EN",
+      "category": "objectives",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 24,
+      "language": "EN",
+      "category": "pretest",
+      "available": 0,
+      "sourceItems": 3
+    },
+    {
+      "module": 24,
+      "language": "EN",
+      "category": "theory",
+      "available": 0,
+      "sourceItems": 17
+    },
+    {
+      "module": 24,
+      "language": "EN",
+      "category": "summary",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 24,
+      "language": "EN",
+      "category": "clinical",
+      "available": 0,
+      "sourceItems": 1
+    },
+    {
+      "module": 24,
+      "language": "EN",
+      "category": "practice",
+      "available": 0,
+      "sourceItems": 3
+    },
+    {
+      "module": 24,
+      "language": "EN",
+      "category": "cases",
+      "available": 0,
+      "sourceItems": 20
+    },
+    {
+      "module": 24,
+      "language": "EN",
+      "category": "tests",
+      "available": 0,
+      "sourceItems": 20
+    },
+    {
+      "module": 24,
+      "language": "EN",
+      "category": "questions",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 24,
+      "language": "EN",
+      "category": "patientSteps",
+      "available": 0,
+      "sourceItems": 6
+    },
+    {
+      "module": 24,
+      "language": "EN",
+      "category": "glossary",
+      "available": 0,
+      "sourceItems": 8
+    },
+    {
+      "module": 24,
+      "language": "EN",
+      "category": "progress",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 24,
+      "language": "KZ",
+      "category": "objectives",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 24,
+      "language": "KZ",
+      "category": "pretest",
+      "available": 0,
+      "sourceItems": 3
+    },
+    {
+      "module": 24,
+      "language": "KZ",
+      "category": "theory",
+      "available": 0,
+      "sourceItems": 17
+    },
+    {
+      "module": 24,
+      "language": "KZ",
+      "category": "summary",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 24,
+      "language": "KZ",
+      "category": "clinical",
+      "available": 0,
+      "sourceItems": 1
+    },
+    {
+      "module": 24,
+      "language": "KZ",
+      "category": "practice",
+      "available": 0,
+      "sourceItems": 3
+    },
+    {
+      "module": 24,
+      "language": "KZ",
+      "category": "cases",
+      "available": 0,
+      "sourceItems": 20
+    },
+    {
+      "module": 24,
+      "language": "KZ",
+      "category": "tests",
+      "available": 0,
+      "sourceItems": 20
+    },
+    {
+      "module": 24,
+      "language": "KZ",
+      "category": "questions",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 24,
+      "language": "KZ",
+      "category": "patientSteps",
+      "available": 0,
+      "sourceItems": 6
+    },
+    {
+      "module": 24,
+      "language": "KZ",
+      "category": "glossary",
+      "available": 0,
+      "sourceItems": 8
+    },
+    {
+      "module": 24,
+      "language": "KZ",
+      "category": "progress",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 25,
+      "language": "EN",
+      "category": "objectives",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 25,
+      "language": "EN",
+      "category": "pretest",
+      "available": 0,
+      "sourceItems": 3
+    },
+    {
+      "module": 25,
+      "language": "EN",
+      "category": "theory",
+      "available": 0,
+      "sourceItems": 17
+    },
+    {
+      "module": 25,
+      "language": "EN",
+      "category": "summary",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 25,
+      "language": "EN",
+      "category": "clinical",
+      "available": 0,
+      "sourceItems": 1
+    },
+    {
+      "module": 25,
+      "language": "EN",
+      "category": "practice",
+      "available": 0,
+      "sourceItems": 3
+    },
+    {
+      "module": 25,
+      "language": "EN",
+      "category": "cases",
+      "available": 0,
+      "sourceItems": 20
+    },
+    {
+      "module": 25,
+      "language": "EN",
+      "category": "tests",
+      "available": 0,
+      "sourceItems": 20
+    },
+    {
+      "module": 25,
+      "language": "EN",
+      "category": "questions",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 25,
+      "language": "EN",
+      "category": "patientSteps",
+      "available": 0,
+      "sourceItems": 6
+    },
+    {
+      "module": 25,
+      "language": "EN",
+      "category": "glossary",
+      "available": 0,
+      "sourceItems": 9
+    },
+    {
+      "module": 25,
+      "language": "EN",
+      "category": "progress",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 25,
+      "language": "KZ",
+      "category": "objectives",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 25,
+      "language": "KZ",
+      "category": "pretest",
+      "available": 0,
+      "sourceItems": 3
+    },
+    {
+      "module": 25,
+      "language": "KZ",
+      "category": "theory",
+      "available": 0,
+      "sourceItems": 17
+    },
+    {
+      "module": 25,
+      "language": "KZ",
+      "category": "summary",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 25,
+      "language": "KZ",
+      "category": "clinical",
+      "available": 0,
+      "sourceItems": 1
+    },
+    {
+      "module": 25,
+      "language": "KZ",
+      "category": "practice",
+      "available": 0,
+      "sourceItems": 3
+    },
+    {
+      "module": 25,
+      "language": "KZ",
+      "category": "cases",
+      "available": 0,
+      "sourceItems": 20
+    },
+    {
+      "module": 25,
+      "language": "KZ",
+      "category": "tests",
+      "available": 0,
+      "sourceItems": 20
+    },
+    {
+      "module": 25,
+      "language": "KZ",
+      "category": "questions",
+      "available": 0,
+      "sourceItems": 5
+    },
+    {
+      "module": 25,
+      "language": "KZ",
+      "category": "patientSteps",
+      "available": 0,
+      "sourceItems": 6
+    },
+    {
+      "module": 25,
+      "language": "KZ",
+      "category": "glossary",
+      "available": 0,
+      "sourceItems": 9
+    },
+    {
+      "module": 25,
+      "language": "KZ",
+      "category": "progress",
+      "available": 0,
+      "sourceItems": 5
+    }
+  ],
+  "publicationAuthorized": false
+}

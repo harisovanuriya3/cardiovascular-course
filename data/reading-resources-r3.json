@@ -227,5 +227,44 @@
       "KZ": "Қай әдіс анатомияны, электрлік белсенділікті немесе сорғылық қызметті зерттейтінін анықтаңыз."
     },
     "checked": "2026-12-23"
+  },
+  {
+    "id": "starling2010",
+    "title": "Levick & Michel (2010) — Microvascular fluid exchange and the revised Starling principle",
+    "type": {
+      "RU": "Научный обзор · EN",
+      "EN": "Scientific review · EN",
+      "KZ": "Ғылыми шолу · EN"
+    },
+    "url": "https://doi.org/10.1093/cvr/cvq062",
+    "modules": [
+      15
+    ],
+    "purpose": {
+      "RU": "Уточните роль гликокаликса, лимфы и различие переходного и устойчивого обмена жидкости.",
+      "EN": "Review glycocalyx and lymph function and distinguish transient from steady fluid exchange.",
+      "KZ": "Гликокаликс пен лимфаның рөлін нақтылап, сұйықтық алмасуының өтпелі және тұрақталған күйлерін ажыратыңыз."
+    },
+    "checked": "2026-12-23"
+  },
+  {
+    "id": "starling2020",
+    "title": "Michel, Woodcock & Curry (2020) — Understanding and extending the Starling principle",
+    "type": {
+      "RU": "Научный обзор · EN",
+      "EN": "Scientific review · EN",
+      "KZ": "Ғылыми шолу · EN"
+    },
+    "url": "https://doi.org/10.1111/aas.13603",
+    "modules": [
+      15,
+      22
+    ],
+    "purpose": {
+      "RU": "Разберите исключения для почечного и кишечного русла и пределы независимого задания онкотических давлений.",
+      "EN": "Examine renal and intestinal exceptions and the limits of prescribing oncotic pressures independently.",
+      "KZ": "Бүйрек пен ішек арнасындағы ерекшеліктерді және онкотикалық қысымдарды тәуелсіз берудің шектеулерін талдаңыз."
+    },
+    "checked": "2026-12-23"
   }
 ]

@@ -1,0 +1,287 @@
+{
+  "checkpoint": "R3-CP9",
+  "passed": true,
+  "pressure": [
+    {
+      "stiff": 0,
+      "estimate": 93.33333333333333,
+      "waveMean": 90.35307117820706,
+      "independentQuadrature": 90.35307027372512
+    },
+    {
+      "stiff": 50,
+      "estimate": 93.33333333333333,
+      "waveMean": 88.19524757190628,
+      "independentQuadrature": 88.19524725151446
+    },
+    {
+      "stiff": 100,
+      "estimate": 93.33333333333333,
+      "waveMean": 85.91270662216182,
+      "independentQuadrature": 85.91270661039012
+    }
+  ],
+  "microcirculation": [
+    "baseline NFP 13",
+    "negative snapshot NFP -12",
+    "no oncotic reflection at sigma 0",
+    "arbitrary lymph balance zero"
+  ],
+  "translationCategories": 36,
+  "translatedItems": 198,
+  "translations": [
+    {
+      "module": 13,
+      "language": "EN",
+      "field": "objectives",
+      "sourceItems": 5,
+      "translatedItems": 5
+    },
+    {
+      "module": 13,
+      "language": "EN",
+      "field": "pretest",
+      "sourceItems": 3,
+      "translatedItems": 3
+    },
+    {
+      "module": 13,
+      "language": "EN",
+      "field": "theory",
+      "sourceItems": 12,
+      "translatedItems": 12
+    },
+    {
+      "module": 13,
+      "language": "EN",
+      "field": "summary",
+      "sourceItems": 5,
+      "translatedItems": 5
+    },
+    {
+      "module": 13,
+      "language": "EN",
+      "field": "clinical",
+      "sourceItems": 1,
+      "translatedItems": 1
+    },
+    {
+      "module": 13,
+      "language": "EN",
+      "field": "practice",
+      "sourceItems": 3,
+      "translatedItems": 3
+    },
+    {
+      "module": 13,
+      "language": "EN",
+      "field": "questions",
+      "sourceItems": 5,
+      "translatedItems": 5
+    },
+    {
+      "module": 13,
+      "language": "EN",
+      "field": "glossary",
+      "sourceItems": 7,
+      "translatedItems": 7
+    },
+    {
+      "module": 13,
+      "language": "EN",
+      "field": "progress",
+      "sourceItems": 5,
+      "translatedItems": 5
+    },
+    {
+      "module": 13,
+      "language": "KZ",
+      "field": "objectives",
+      "sourceItems": 5,
+      "translatedItems": 5
+    },
+    {
+      "module": 13,
+      "language": "KZ",
+      "field": "pretest",
+      "sourceItems": 3,
+      "translatedItems": 3
+    },
+    {
+      "module": 13,
+      "language": "KZ",
+      "field": "theory",
+      "sourceItems": 12,
+      "translatedItems": 12
+    },
+    {
+      "module": 13,
+      "language": "KZ",
+      "field": "summary",
+      "sourceItems": 5,
+      "translatedItems": 5
+    },
+    {
+      "module": 13,
+      "language": "KZ",
+      "field": "clinical",
+      "sourceItems": 1,
+      "translatedItems": 1
+    },
+    {
+      "module": 13,
+      "language": "KZ",
+      "field": "practice",
+      "sourceItems": 3,
+      "translatedItems": 3
+    },
+    {
+      "module": 13,
+      "language": "KZ",
+      "field": "questions",
+      "sourceItems": 5,
+      "translatedItems": 5
+    },
+    {
+      "module": 13,
+      "language": "KZ",
+      "field": "glossary",
+      "sourceItems": 7,
+      "translatedItems": 7
+    },
+    {
+      "module": 13,
+      "language": "KZ",
+      "field": "progress",
+      "sourceItems": 5,
+      "translatedItems": 5
+    },
+    {
+      "module": 15,
+      "language": "EN",
+      "field": "objectives",
+      "sourceItems": 5,
+      "translatedItems": 5
+    },
+    {
+      "module": 15,
+      "language": "EN",
+      "field": "pretest",
+      "sourceItems": 3,
+      "translatedItems": 3
+    },
+    {
+      "module": 15,
+      "language": "EN",
+      "field": "theory",
+      "sourceItems": 17,
+      "translatedItems": 17
+    },
+    {
+      "module": 15,
+      "language": "EN",
+      "field": "summary",
+      "sourceItems": 5,
+      "translatedItems": 5
+    },
+    {
+      "module": 15,
+      "language": "EN",
+      "field": "clinical",
+      "sourceItems": 1,
+      "translatedItems": 1
+    },
+    {
+      "module": 15,
+      "language": "EN",
+      "field": "practice",
+      "sourceItems": 3,
+      "translatedItems": 3
+    },
+    {
+      "module": 15,
+      "language": "EN",
+      "field": "questions",
+      "sourceItems": 5,
+      "translatedItems": 5
+    },
+    {
+      "module": 15,
+      "language": "EN",
+      "field": "glossary",
+      "sourceItems": 9,
+      "translatedItems": 9
+    },
+    {
+      "module": 15,
+      "language": "EN",
+      "field": "progress",
+      "sourceItems": 5,
+      "translatedItems": 5
+    },
+    {
+      "module": 15,
+      "language": "KZ",
+      "field": "objectives",
+      "sourceItems": 5,
+      "translatedItems": 5
+    },
+    {
+      "module": 15,
+      "language": "KZ",
+      "field": "pretest",
+      "sourceItems": 3,
+      "translatedItems": 3
+    },
+    {
+      "module": 15,
+      "language": "KZ",
+      "field": "theory",
+      "sourceItems": 17,
+      "translatedItems": 17
+    },
+    {
+      "module": 15,
+      "language": "KZ",
+      "field": "summary",
+      "sourceItems": 5,
+      "translatedItems": 5
+    },
+    {
+      "module": 15,
+      "language": "KZ",
+      "field": "clinical",
+      "sourceItems": 1,
+      "translatedItems": 1
+    },
+    {
+      "module": 15,
+      "language": "KZ",
+      "field": "practice",
+      "sourceItems": 3,
+      "translatedItems": 3
+    },
+    {
+      "module": 15,
+      "language": "KZ",
+      "field": "questions",
+      "sourceItems": 5,
+      "translatedItems": 5
+    },
+    {
+      "module": 15,
+      "language": "KZ",
+      "field": "glossary",
+      "sourceItems": 9,
+      "translatedItems": 9
+    },
+    {
+      "module": 15,
+      "language": "KZ",
+      "field": "progress",
+      "sourceItems": 5,
+      "translatedItems": 5
+    }
+  ],
+  "scope": "Actual model expressions and translation structure, not independent professional validation of every translation or clinical model."
+}

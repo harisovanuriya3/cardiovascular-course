@@ -1,0 +1,26 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> cardiovascular-course@0.1.0 test:offline
+> node scripts/test-offline.cjs
+
+{
+  "checkpoint": "R3-CP9",
+  "status": "PASS",
+  "environment": "jsdom 31.3.0 DOM execution; not a real browser",
+  "lessonRoutes": 425,
+  "checks": 469,
+  "embeddedAssetHashes": 15,
+  "errors": [],
+  "stubs": [
+    "URL.createObjectURL",
+    "scrollTo",
+    "canvas.getContext",
+    "media.play/pause",
+    "requestAnimationFrame"
+  ],
+  "notVerified": [
+    "Real browser layout/mobile download and file opening",
+    "Audio playback, installed device voices, video decoding",
+    "Canvas drawing pixels and visual fidelity"
+  ]
+}

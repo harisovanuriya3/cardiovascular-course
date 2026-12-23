@@ -1,5 +1,5 @@
 {
-  "checkpoint": "R3-CP7",
+  "checkpoint": "R3-CP9",
   "newCases": 78,
   "retainedCasesTranslated": 22,
   "rewrittenCases": 140,
@@ -164,6 +164,34 @@
       "module": 11,
       "language": "KZ",
       "theoryBlocks": 12,
+      "objectives": 5,
+      "summaryItems": 5
+    },
+    {
+      "module": 13,
+      "language": "EN",
+      "theoryBlocks": 12,
+      "objectives": 5,
+      "summaryItems": 5
+    },
+    {
+      "module": 13,
+      "language": "KZ",
+      "theoryBlocks": 12,
+      "objectives": 5,
+      "summaryItems": 5
+    },
+    {
+      "module": 15,
+      "language": "EN",
+      "theoryBlocks": 17,
+      "objectives": 5,
+      "summaryItems": 5
+    },
+    {
+      "module": 15,
+      "language": "KZ",
+      "theoryBlocks": 17,
       "objectives": 5,
       "summaryItems": 5
     }

@@ -1,0 +1,32 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> cardiovascular-course@0.1.0 release:check
+> node scripts/release-readiness-r3.mjs --strict
+
+{
+  "releaseReady": false,
+  "blockers": [
+    {
+      "type": "case_repetition",
+      "remaining": 240
+    },
+    {
+      "type": "case_translation",
+      "remaining": 260
+    },
+    {
+      "type": "translation_gaps_by_category",
+      "moduleLanguageCategories": 516
+    },
+    {
+      "type": "interactive_browser_audit",
+      "status": "BLOCKED",
+      "reason": "Chromium launcher has no browser executable in this environment."
+    },
+    {
+      "type": "exhaustive_scientific_source_review",
+      "status": "PENDING",
+      "reason": "500 question/key pairs plausibility-reviewed; not every theory sentence, distractor and localized text independently revalidated against primary sources."
+    }
+  ]
+}

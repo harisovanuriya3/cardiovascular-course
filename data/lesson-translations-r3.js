@@ -1,6 +1,8 @@
+import translated13 from './lesson-translations-module-13.js';
+import translated15 from './lesson-translations-module-15.js';
 import translated9 from './lesson-translations-module-09.js';
 import translated11 from './lesson-translations-module-11.js';
-// Complete EN/KZ versions of objectives, theory and summary for modules 7–9 and 11.
+// Complete EN/KZ versions of objectives, theory and summary for modules 7–9, 11, 13 and 15.
 // RU remains the preserved source supplied by completeModule.
 export const lessonTranslations={
 7:{
@@ -70,5 +72,7 @@ theory:[
 summary:['ЖМК = СК × ЖСЖ.','СК = СДК − ССК; ЛФ = СК/СДК × 100%.','Алдын ала жүктеме мен Франк–Старлинг механизмі толуды қанды айдаумен байланыстырады.','Кейінгі жүктеме мен жиырылғыштық соңғы систолалық көлемге әсер етеді.','Өте жоғары ЖСЖ кезінде диастолалық толудың шектелуі минуттық көлемді шектеуі мүмкін.']
 }},
 9:translated9,
-11:translated11
+11:translated11,
+13:translated13,
+15:translated15
 };
