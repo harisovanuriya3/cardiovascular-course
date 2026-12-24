@@ -1,8 +1,8 @@
 {
   "framework": null,
-  "buildCommand": "node releases/cp9y/build.cjs",
+  "buildCommand": "node releases/cp9z/build.cjs",
   "installCommand": "",
-  "outputDirectory": "releases/cp9y/dist",
+  "outputDirectory": "releases/cp9z/dist",
   "headers": [
     {
       "source": "/(.*)",

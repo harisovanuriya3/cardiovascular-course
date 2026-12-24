@@ -1,0 +1,11 @@
+/* CP9-Z: accessible, responsive narration transport. */
+.cp9z-transport{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.cp9z-transport button{min-height:40px}
+.cp9z-playback{display:flex;flex-direction:column;gap:5px;margin:10px 0}
+.cp9z-state{margin:3px 0;font-size:.9rem;line-height:1.45;color:var(--text,#152f48);overflow-wrap:anywhere}
+.cp9z-voice{border:1px solid #b7c9db;border-radius:10px;background:#f4f8fc;padding:12px;margin:12px 0}
+.cp9z-voice .cp9z-playback{margin-bottom:0}
+.cp9z-voice .cp9z-state{color:#29445c}
+.cp9z-transport button:disabled{opacity:.48;cursor:not-allowed}
+.cp9z-transport button:focus-visible,.author-actions button:focus-visible{outline:3px solid #246da3;outline-offset:3px}
+@media(max-width:520px){.cp9z-transport button{flex:1 1 140px;white-space:normal}.cp9z-voice{padding:9px}.author-actions button{white-space:normal}}
