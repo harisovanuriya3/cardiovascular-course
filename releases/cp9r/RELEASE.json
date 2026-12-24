@@ -1,0 +1,162 @@
+{
+  "checkpoint": "CP9-R",
+  "date": "2026-12-24",
+  "sourceCheckpointCommit": "93f89c297ab4df87ead4f5cb30776507ee7def72",
+  "standaloneHtmlSha256": "3d7940ea7e7df8c8d3d965e0c8da6e2e842e0c1ed55c8826b9a4a95ca46cdae4",
+  "validatedRoutes": 1275,
+  "modelStates": 12825,
+  "mediaFiles": 22,
+  "localizationGaps": 0,
+  "artifactFiles": [
+    {
+      "path": "releases/cp9r/dist/style.css",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b1d05d0886e8155e417f3c917ba08ed9c8842e38"
+    },
+    {
+      "path": "releases/cp9r/dist/course.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5042fb0d638803a6996148f009547a7130e29e90"
+    },
+    {
+      "path": "releases/cp9r/dist/assets/anatomy/capillary-types.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c311f6b2d48b2407e132df7109a4398b6f8c81ab"
+    },
+    {
+      "path": "releases/cp9r/dist/assets/anatomy/conduction-system.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8bbb429a700f326d96f6ebed01512c4231ba5b1e"
+    },
+    {
+      "path": "releases/cp9r/dist/assets/anatomy/coronary-vessels.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6c7e1aff1dc0dfe6d41beea0acf5b15be0f600be"
+    },
+    {
+      "path": "releases/cp9r/dist/assets/anatomy/heart-internal.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bf40a1e2140a254ba702f733ac04edf3fceaff61"
+    },
+    {
+      "path": "releases/cp9r/dist/assets/anatomy/heart-surface.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d602a9a998172fdeac79fc87ccaeecafd79ed26d"
+    },
+    {
+      "path": "releases/cp9r/dist/assets/anatomy/heart-valves.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c989d4f49bf3baacc25e5d34959ae2ecff06542e"
+    },
+    {
+      "path": "releases/cp9r/dist/assets/anatomy/heart-wall.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0cc8b94fd08bcd5ddad9b85a543fb679ba10b5c6"
+    },
+    {
+      "path": "releases/cp9r/dist/assets/anatomy/vessel-wall.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b6dcf4e181d9584e885f9111aeb75b9c4517a401"
+    },
+    {
+      "path": "releases/cp9r/dist/assets/lecturer/author-motion-r716.mp4",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "506f03816f63b6c9525b6bbb41cb9bc99cb4735a"
+    },
+    {
+      "path": "releases/cp9r/dist/assets/lecturer/author-welcome-poster-1-r716.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c5dd3a9c5b56057eaaf9a306e9cbfd06cde47c03"
+    },
+    {
+      "path": "releases/cp9r/dist/assets/lecturer/kharissova-full-photo-neutral-r712.webp",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "28ff087044005d81f572b3ea61dc5d26dbd08b41"
+    },
+    {
+      "path": "releases/cp9r/dist/assets/lecturer/kharissova-video-full-r69.mp4",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e66574b1f30ab3d4ad576ca53ff450404e9e1ea4"
+    },
+    {
+      "path": "releases/cp9r/dist/assets/lecturer/kharissova-video-full-r69.webp",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "96a3977a883c0ea893071d63c3c7595563d16860"
+    },
+    {
+      "path": "releases/cp9r/dist/assets/lecturer/kharissova-video-theory-r69.mp4",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "32e4f6d57e7d43f85b79007dadea2893ba6df229"
+    },
+    {
+      "path": "releases/cp9r/dist/assets/lecturer/kharissova-video-theory-r69.webp",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "929db1202028b6f9095470a646a9a35fb30dbf1e"
+    },
+    {
+      "path": "releases/cp9r/dist/assets/lecturer/kz-m06.mp3",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ec0b43a03586fb3bd01dd87a9be87aa7009d0d93"
+    },
+    {
+      "path": "releases/cp9r/dist/assets/lecturer/kz-m07.mp3",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "375bfea61ea0277ece205e87418120b53a7f6b1d"
+    },
+    {
+      "path": "releases/cp9r/dist/assets/lecturer/kz-m08.mp3",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f18fda4e534659a3f3e81efaca7ee659a74a9ccf"
+    },
+    {
+      "path": "releases/cp9r/dist/assets/lecturer/kz-m09.mp3",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e0e36cb1fb7a9d663580b49baedf81b2747fbe7d"
+    },
+    {
+      "path": "releases/cp9r/dist/assets/lecturer/kz-m12.mp3",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c327e35fce6654b37e043f22352a8c4d14c598e8"
+    },
+    {
+      "path": "releases/cp9r/dist/assets/lecturer/kz-m19.mp3",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "96d45959f4e6235b7a7627514c058fe2f828345e"
+    },
+    {
+      "path": "releases/cp9r/dist/assets/lecturer/kz-m21.mp3",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6143be3bbffe811393f3b78c4469a2ccff12d8c1"
+    },
+    {
+      "path": "releases/cp9r/dist/index.html",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7ed9a6c5b4c21347d4b7dc25a36915b3516bbb20"
+    }
+  ]
+}

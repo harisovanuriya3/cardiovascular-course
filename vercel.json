@@ -1,0 +1,76 @@
+{
+  "framework": null,
+  "buildCommand": "",
+  "installCommand": "",
+  "outputDirectory": "releases/cp9r/dist",
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        },
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        }
+      ]
+    },
+    {
+      "source": "/assets/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=86400"
+        }
+      ]
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/lesson/:module/:section",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/anatomy",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/drawing",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/sources",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/modules",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/labs",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/patients",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/media",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/cases",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/exam",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/checkpoints",
+      "destination": "/index.html"
+    }
+  ]
+}
