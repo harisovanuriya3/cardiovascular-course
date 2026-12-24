@@ -1,0 +1,12 @@
+{
+  "course": "607e3f6bc266ae8e956db3908da2fbcc4b402f21cf51c4506482f8916a756fd5",
+  "html": "9191a37f36a4afbc5e716d5ff59c456e3e25ee634d27f0303be3476390d03f0b",
+  "css": "f2019cac364c27525b22725c4ea975a71ea059fe28cb5243db81b7fb99504663",
+  "index": "4de53c3792c10b8ce03e206cc85e4e37c86c381077b76ea1a8da61e0d5fffebd",
+  "assets": 29,
+  "recordings": {
+    "/assets/lecturer/kz-m01-r4.mp3": "ba63fe923661524a21e6bb45a3c983034db7c4d0c59cfa44bd5acb758e73bcc9",
+    "/assets/lecturer/kz-m05-r4.mp3": "42d26f1a3c5b9ca9e47c153fdc8ee1c9c3088918d9a5c42a522421e4792aeba1",
+    "/assets/lecturer/kz-m18-r4.mp3": "669c4eeb7509b2dada5804d333f4f3ba1e02c3262eb13bac52af71d1324baa4f"
+  }
+}

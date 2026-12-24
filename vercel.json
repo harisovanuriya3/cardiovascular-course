@@ -1,8 +1,8 @@
 {
   "framework": null,
-  "buildCommand": "node releases/cp9z/build.cjs",
+  "buildCommand": "node releases/r4cp1/build.cjs",
   "installCommand": "",
-  "outputDirectory": "releases/cp9z/dist",
+  "outputDirectory": "releases/r4cp1/dist",
   "headers": [
     {
       "source": "/(.*)",
