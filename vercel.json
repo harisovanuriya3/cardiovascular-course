@@ -1,8 +1,8 @@
 {
   "framework": null,
-  "buildCommand": "",
+  "buildCommand": "node releases/cp9y/build.cjs",
   "installCommand": "",
-  "outputDirectory": "releases/cp9r/dist",
+  "outputDirectory": "releases/cp9y/dist",
   "headers": [
     {
       "source": "/(.*)",
@@ -23,6 +23,15 @@
         {
           "key": "Cache-Control",
           "value": "public, max-age=86400"
+        }
+      ]
+    },
+    {
+      "source": "/course.js",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
         }
       ]
     }

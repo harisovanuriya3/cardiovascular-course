@@ -1,0 +1,17 @@
+const fs=require('node:fs'),path=require('node:path'),zlib=require('node:zlib'),crypto=require('node:crypto'),assert=require('node:assert/strict');
+const here=__dirname,base=path.join(here,'../cp9r/dist'),dist=path.join(here,'dist');
+const sha=x=>crypto.createHash('sha256').update(x).digest('hex');
+const old=fs.readFileSync(path.join(base,'course.js'));
+const chunks=fs.readdirSync(here).filter(x=>/^delta-\d+\.gzpart$/.test(x)).sort();
+assert(chunks.length>0,'No delta parts');
+const d=JSON.parse(zlib.gunzipSync(Buffer.concat(chunks.map(x=>fs.readFileSync(path.join(here,x))))));
+assert.equal(sha(old),d.baseSha256,'Unexpected CP9R base');
+const course=Buffer.concat(d.ops.map(o=>Array.isArray(o)?old.subarray(o[0],o[0]+o[1]):Buffer.from(o,'base64')));
+assert.equal(sha(course),d.expectedSha256,'Reconstructed program checksum differs');
+fs.mkdirSync(dist,{recursive:true});
+fs.cpSync(path.join(base,'assets'),path.join(dist,'assets'),{recursive:true});
+fs.cpSync(path.join(here,'illustrations'),path.join(dist,'assets/illustrations'),{recursive:true});
+for(const [asset,hash] of Object.entries(JSON.parse(fs.readFileSync(path.join(here,'assets.json')))))assert.equal(sha(fs.readFileSync(path.join(dist,asset))),hash,asset);
+for(const filename of ['index.html','style.css'])fs.copyFileSync(path.join(here,filename),path.join(dist,filename));
+fs.writeFileSync(path.join(dist,'course.js'),course);
+console.log('CP9-Y verified '+sha(course)+'; output '+dist);
