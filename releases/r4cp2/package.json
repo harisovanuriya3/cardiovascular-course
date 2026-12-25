@@ -1,0 +1,10 @@
+{
+  "private": true,
+  "name": "cardiovascular-integrated-final",
+  "version": "1.0.0",
+  "devDependencies": {
+    "acorn": "8.19.2",
+    "jsdom": "31.3.0",
+    "terser": "5.51.4"
+  }
+}

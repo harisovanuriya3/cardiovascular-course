@@ -1,85 +1,24 @@
 {
-  "framework": null,
-  "buildCommand": "node releases/cp9z/build.cjs",
-  "installCommand": "",
-  "outputDirectory": "releases/cp9z/dist",
-  "headers": [
-    {
-      "source": "/(.*)",
-      "headers": [
-        {
-          "key": "X-Robots-Tag",
-          "value": "noindex, nofollow"
-        },
-        {
-          "key": "X-Content-Type-Options",
-          "value": "nosniff"
-        }
-      ]
-    },
-    {
-      "source": "/assets/(.*)",
-      "headers": [
-        {
-          "key": "Cache-Control",
-          "value": "public, max-age=86400"
-        }
-      ]
-    },
-    {
-      "source": "/course.js",
-      "headers": [
-        {
-          "key": "Cache-Control",
-          "value": "public, max-age=0, must-revalidate"
-        }
-      ]
-    }
-  ],
-  "rewrites": [
-    {
-      "source": "/lesson/:module/:section",
-      "destination": "/index.html"
-    },
-    {
-      "source": "/anatomy",
-      "destination": "/index.html"
-    },
-    {
-      "source": "/drawing",
-      "destination": "/index.html"
-    },
-    {
-      "source": "/sources",
-      "destination": "/index.html"
-    },
-    {
-      "source": "/modules",
-      "destination": "/index.html"
-    },
-    {
-      "source": "/labs",
-      "destination": "/index.html"
-    },
-    {
-      "source": "/patients",
-      "destination": "/index.html"
-    },
-    {
-      "source": "/media",
-      "destination": "/index.html"
-    },
-    {
-      "source": "/cases",
-      "destination": "/index.html"
-    },
-    {
-      "source": "/exam",
-      "destination": "/index.html"
-    },
-    {
-      "source": "/checkpoints",
-      "destination": "/index.html"
-    }
-  ]
+ "framework":null,
+ "buildCommand":"node releases/r4cp2/restore.cjs",
+ "installCommand":"",
+ "outputDirectory":"releases/r4cp2/dist",
+ "headers":[
+  {"source":"/(.*)","headers":[{"key":"X-Robots-Tag","value":"noindex, nofollow"},{"key":"X-Content-Type-Options","value":"nosniff"}]},
+  {"source":"/assets/(.*)","headers":[{"key":"Cache-Control","value":"public, max-age=86400"}]},
+  {"source":"/course.js","headers":[{"key":"Cache-Control","value":"public, max-age=0, must-revalidate"}]}
+ ],
+ "rewrites":[
+  {"source":"/lesson/:module/:section","destination":"/index.html"},
+  {"source":"/anatomy","destination":"/index.html"},
+  {"source":"/drawing","destination":"/index.html"},
+  {"source":"/sources","destination":"/index.html"},
+  {"source":"/modules","destination":"/index.html"},
+  {"source":"/labs","destination":"/index.html"},
+  {"source":"/patients","destination":"/index.html"},
+  {"source":"/media","destination":"/index.html"},
+  {"source":"/cases","destination":"/index.html"},
+  {"source":"/exam","destination":"/index.html"},
+  {"source":"/checkpoints","destination":"/index.html"}
+ ]
 }

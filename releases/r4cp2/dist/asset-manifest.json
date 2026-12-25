@@ -1,0 +1,167 @@
+{
+  "/assets/anatomy/capillary-types.jpg": {
+    "bytes": 56668,
+    "sha256": "a729b5fbd697ae880902277b4bff2825b29a0a3a18d555b5a024fd3455cc38bf",
+    "type": "image/jpeg"
+  },
+  "/assets/anatomy/conduction-system.jpg": {
+    "bytes": 131598,
+    "sha256": "8af4b47a56917b29c057ee70f5bb4ae553b2d7d8e85467d6f33f31f7b9865a02",
+    "type": "image/jpeg"
+  },
+  "/assets/anatomy/coronary-vessels.jpg": {
+    "bytes": 136668,
+    "sha256": "45b9ed63a93d7b2a20ebf55304e8ba33d81af4c7129fb513bfbea106507cd3f0",
+    "type": "image/jpeg"
+  },
+  "/assets/anatomy/heart-internal.jpg": {
+    "bytes": 136834,
+    "sha256": "293a15fc5921c97f7d9684f1c01cecd18a365bef064040617999fc5bce8a26b0",
+    "type": "image/jpeg"
+  },
+  "/assets/anatomy/heart-surface.jpg": {
+    "bytes": 190988,
+    "sha256": "d3c141c3aaf9a749f3333c8d5fafd264516c175f4de1e8a8c719989d12c39f66",
+    "type": "image/jpeg"
+  },
+  "/assets/anatomy/heart-valves.jpg": {
+    "bytes": 149160,
+    "sha256": "a3a2862c70b04360fac8d39a2b14db036a4c3dbc416885005d1a4dd527c20c57",
+    "type": "image/jpeg"
+  },
+  "/assets/anatomy/heart-wall.jpg": {
+    "bytes": 65957,
+    "sha256": "284edc75e04034595139385e8a1a2e513df4f55e5ba1b20867abae4e4ca26cca",
+    "type": "image/jpeg"
+  },
+  "/assets/anatomy/vessel-wall.jpg": {
+    "bytes": 447213,
+    "sha256": "80624ccc2b52861ded8f2ad2a4c71a97b694b6faa1a0b7da8892dfc90d810d25",
+    "type": "image/jpeg"
+  },
+  "/assets/illustrations/cardio-thorax.webp": {
+    "bytes": 75274,
+    "sha256": "982016bda604fcc9859b5c0ac862d0a58362e52879154c94545de659c25a857b",
+    "type": "image/webp"
+  },
+  "/assets/illustrations/microvascular-bed.webp": {
+    "bytes": 151138,
+    "sha256": "13cc59ac2d03d7d5d07ca2df39ad0e8c9a3a8c315cdabee8dd34b8c6a231a7ed",
+    "type": "image/webp"
+  },
+  "/assets/illustrations/myocardial-tissue.webp": {
+    "bytes": 135216,
+    "sha256": "038152251169fe36668f221b9923a7120e616fd1f7c5787bcae2ee78bb78533b",
+    "type": "image/webp"
+  },
+  "/assets/lecturer/author-motion-r716.mp4": {
+    "bytes": 93615,
+    "sha256": "ebdd6741bdb85054d8dbdb4be6ec43b111874c33ae31e6ee69f5b5bfbf939be7",
+    "type": "video/mp4"
+  },
+  "/assets/lecturer/author-welcome-poster-1-r716.jpg": {
+    "bytes": 7619,
+    "sha256": "9f58868de11a62a4323ddebf65cedb6a8706fa54abacf8a443737ef1c4923703",
+    "type": "image/jpeg"
+  },
+  "/assets/lecturer/kharissova-full-photo-neutral-r712.webp": {
+    "bytes": 26280,
+    "sha256": "a31b47a81e0019cadec3bf63789d6a9875948cf4bc348e5648c2ab5774bd4f4d",
+    "type": "image/webp"
+  },
+  "/assets/lecturer/kharissova-video-full-r69.mp4": {
+    "bytes": 225684,
+    "sha256": "9bb8b2cab356e26b69b1080119e740b6ff1fad1d39958aa0bbb3b0ef03a695c6",
+    "type": "video/mp4"
+  },
+  "/assets/lecturer/kharissova-video-full-r69.webp": {
+    "bytes": 7356,
+    "sha256": "e976cbcc3fb0a4e115430b92a108be2c9f1732ac931f53e85c1ead2eaa33d601",
+    "type": "image/webp"
+  },
+  "/assets/lecturer/kharissova-video-theory-r69.mp4": {
+    "bytes": 290607,
+    "sha256": "2defa571781073b476edbefcc64ed25e7ae3623a8c1c6f2b782845c7d88fb62f",
+    "type": "video/mp4"
+  },
+  "/assets/lecturer/kharissova-video-theory-r69.webp": {
+    "bytes": 8164,
+    "sha256": "d2cd263298b3d48a976b5cda0f95f78b20a64de362fa79ab058d7eb6dfe5087a",
+    "type": "image/webp"
+  },
+  "/assets/lecturer/kz-m01-r4.mp3": {
+    "bytes": 200684,
+    "sha256": "ba63fe923661524a21e6bb45a3c983034db7c4d0c59cfa44bd5acb758e73bcc9",
+    "type": "audio/mpeg"
+  },
+  "/assets/lecturer/kz-m05-r4.mp3": {
+    "bytes": 192620,
+    "sha256": "42d26f1a3c5b9ca9e47c153fdc8ee1c9c3088918d9a5c42a522421e4792aeba1",
+    "type": "audio/mpeg"
+  },
+  "/assets/lecturer/kz-m06.mp3": {
+    "bytes": 168690,
+    "sha256": "360bd02270d04675dbea57aed01b0973f6855e717b99f8fde4e70c70190704de",
+    "type": "audio/mpeg"
+  },
+  "/assets/lecturer/kz-m07.mp3": {
+    "bytes": 136089,
+    "sha256": "7b288b0b50d47fdc3166040e566ebfe46ec888d44408ff6bac092137948f7431",
+    "type": "audio/mpeg"
+  },
+  "/assets/lecturer/kz-m08.mp3": {
+    "bytes": 181229,
+    "sha256": "aa650c30f6d61b2026f4ba1f060285f569f1a27531d5ce76f01570de378e3f98",
+    "type": "audio/mpeg"
+  },
+  "/assets/lecturer/kz-m09.mp3": {
+    "bytes": 154270,
+    "sha256": "446e6209f5a7eec965bb82e64aa3f252925cb69799988ff0a893f679b2d16975",
+    "type": "audio/mpeg"
+  },
+  "/assets/lecturer/kz-m12.mp3": {
+    "bytes": 163048,
+    "sha256": "548260d477b21f118867497b1443de161d84c2dacaa2dfef81f4d4c8db21fa03",
+    "type": "audio/mpeg"
+  },
+  "/assets/lecturer/kz-m18-r4.mp3": {
+    "bytes": 208748,
+    "sha256": "669c4eeb7509b2dada5804d333f4f3ba1e02c3262eb13bac52af71d1324baa4f",
+    "type": "audio/mpeg"
+  },
+  "/assets/lecturer/kz-m19.mp3": {
+    "bytes": 163988,
+    "sha256": "eaa9be5f48e047724100507b08668d6e5912e0d7f788f04acf02d42087a1dec2",
+    "type": "audio/mpeg"
+  },
+  "/assets/lecturer/kz-m21.mp3": {
+    "bytes": 230130,
+    "sha256": "7c8cb3266aebb4ef435af63665c166642a93790cef2e8b990edd3d89bdf20032",
+    "type": "audio/mpeg"
+  },
+  "/assets/lecturer/welcome-author-en.mp4": {
+    "bytes": 2462651,
+    "sha256": "0ea187c3d92515891dcb9810b06d75485386dcd48280ac047d820bf2d9d43388",
+    "type": "video/mp4"
+  },
+  "/assets/lecturer/welcome-author-kk.mp4": {
+    "bytes": 3060533,
+    "sha256": "497e471e0134fdb05aa57c87b45d651f5ee8abd1ecb8390554333ba232a6f9bd",
+    "type": "video/mp4"
+  },
+  "/assets/lecturer/welcome-author-ru.mp4": {
+    "bytes": 2667884,
+    "sha256": "03c985b08d0de6ea95053da86fc83d8860b6867fa14636cb708a7b27bd885fb1",
+    "type": "video/mp4"
+  },
+  "/assets/lecturer/welcome-kk-cp9z.mp3": {
+    "bytes": 280748,
+    "sha256": "c5e0e0eb3398515884b8cf883e7714a8dd972192f4f00c644e9041896dfff0f4",
+    "type": "audio/mpeg"
+  },
+  "/assets/patients/patient-portraits.png": {
+    "bytes": 2672029,
+    "sha256": "88cb41617fdb27d51d004746e48a99bbc1a1c59f392ce6270cdf78daf3a804b1",
+    "type": "image/png"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "version": "R4-CP2",
+  "baseline": "CP10C",
+  "scientificMergeCommit": "596a29670528b451cd88f81dd1cfc60afc4c14bd",
+  "checks": {
+    "exactScientificRevisions": 69,
+    "originalAssetManifestFormat": "object",
+    "originalMediaPreserved": 26,
+    "totalAssets": 33,
+    "content": {
+      "modules": 25,
+      "sectionsPerModule": 17,
+      "testsPerLanguage": 500,
+      "casesPerLanguage": 600,
+      "patientStagesPerLanguage": 150,
+      "anatomyImages": 8
+    },
+    "javascriptParses": true,
+    "renderedRoutes": 1275,
+    "patientViews": 75,
+    "welcomeLanguages": 3,
+    "patientStageInteractions": 450,
+    "consoleErrors": [],
+    "englishCyrillicReviewFlags": 0
+  },
+  "limitations": [
+    "Route and data checks do not constitute a complete expert scientific review of every paragraph.",
+    "Native browser playback and responsive visual checks are reported separately.",
+    "Lesson TTS depends on installed device voices; precise lip synchronization is limited to original welcome videos."
+  ],
+  "status": "PASS"
+}

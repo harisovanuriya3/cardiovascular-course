@@ -1,0 +1,9 @@
+/* R4: item voice controls / voice availability and fallback. */
+.cp9r4-item-audio{padding:4px 0;margin:7px 0 10px;background:transparent;border:0}
+.cp9r4-item-audio .cp9z-transport{gap:6px}
+.cp9r4-item-audio button.cp9r4-speak{font-size:.86rem;min-height:38px;border:1px solid #99b6cc;background:#eef5fb;color:#214964}
+.cp9r4-voice-help{margin:4px 0 8px;font-size:.9rem;line-height:1.45}
+.cp9r4-voice-help summary{cursor:pointer;color:#245574;font-weight:600}
+.cp9r4-record-link{display:inline-block;margin:2px 0 8px}
+@media (max-width:520px){.cp9r4-item-audio .cp9z-transport button{flex:1 1 130px}}
+
